@@ -1,0 +1,64 @@
+# MinerU
+
+**Converts complex PDFs with tables, formulas and columns into clean Markdown – locally, with a web UI.**
+
+MinerU extracts PDFs and Office files and turns them into well-structured Markdown you can pass straight to a language model. Tables, formulas, footnotes and multi-column layouts are preserved. Run `mineru-kit webui` to launch a browser-based interface that shows the PDF and the result side by side. The basic tier already runs on a regular CPU – all you need is Python 3.11 to 3.14.
+
+- **Level:** Some experience
+- **Hardware:** CPU is enough (2 GB RAM or more, basic tier) · 8 GB RAM for the standard tier, GPU/Apple Silicon is faster
+- **License:** MinerU Open Source License (Apache 2.0 with additional terms)
+- **Links:** [GitHub](https://github.com/opendatalab/MinerU)
+
+## Install
+
+### Linux
+
+```bash
+# Install uv and create a Python 3.12 environment
+pip install uv
+uv venv .mineru --python 3.12
+# Activate the environment
+source .mineru/bin/activate
+# Install MinerU
+uv pip install -U "mineru>=4.0,<5"
+# Convert a PDF straight to Markdown
+mineru-kit parse document.pdf -o document.md --tier standard
+# Or launch the web UI in your browser
+mineru-kit webui
+```
+
+### macOS
+
+```bash
+# Install uv and create a Python 3.12 environment
+pip install uv
+uv venv .mineru --python 3.12
+# Activate the environment
+source .mineru/bin/activate
+# Install MinerU
+uv pip install -U "mineru>=4.0,<5"
+# Convert a PDF straight to Markdown
+mineru-kit parse document.pdf -o document.md --tier standard
+# Or launch the web UI in your browser
+mineru-kit webui
+```
+
+### Windows
+
+```powershell
+# Install uv and create a Python 3.12 environment
+pip install uv
+uv venv .mineru --python 3.12
+# Activate the environment (PowerShell)
+.\.mineru\Scripts\Activate.ps1
+# Install MinerU
+uv pip install -U "mineru>=4.0,<5"
+# Convert a PDF straight to Markdown
+mineru-kit parse document.pdf -o document.md --tier standard
+# Or launch the web UI in your browser
+mineru-kit webui
+```
+
+Full guide with use cases, tips and common pitfalls: https://tokenstrom.com/tools/mineru/
+
+[Back to the list](../README.md)
