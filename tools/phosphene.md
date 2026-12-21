@@ -1,11 +1,11 @@
 # Phosphene
 
-**A Mac app for AI video with sound, images, voices and songs – runs fully offline once the models are downloaded.**
+**Mac app for AI video with sound, images, voices and songs — runs fully offline once the models are downloaded.**
 
-Phosphene turns text or a still image into video clips with sound (LTX-2.5, MiniMax/Hailuo H3). It also does image generation and editing (e.g. FLUX, Qwen-Image-Edit), text-to-speech and songs from lyrics (YuE2). There's a storyboard, an editor, lip sync and LoRA training right on your Mac. Since version 5.0 you install it with a regular installer, no Terminal required. No watermarks, credits or API keys. Note: the models have their own licenses, some allow only non-commercial use, and Hailuo H3 isn't licensed for use in the EU.
+Phosphene turns text or a still image into video clips with sound (LTX-2.5, MiniMax/Hailuo H3). It also does image generation and editing (e.g. FLUX, Qwen-Image-Edit), text-to-speech and songs from lyrics (YuE2). There's a storyboard, an editor, lip-sync and LoRA training right on your Mac. Since version 5.0 you install it with a regular installer, no Terminal needed. No watermarks, credits or API keys. Heads-up: the models have their own licenses, some are non-commercial only, and Hailuo H3 isn't licensed for use in the EU.
 
 - **Level:** Beginner
-- **Hardware:** Mac with Apple silicon only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · about 40 GB free storage
+- **Hardware:** Apple Silicon Macs only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · about 40 GB free storage
 - **License:** MIT (app); models have their own licenses
 - **Links:** [Website](https://phosphene.video) · [GitHub](https://github.com/mrbizarro/phosphene)
 
@@ -16,7 +16,7 @@ Phosphene turns text or a still image into video clips with sound (LTX-2.5, Mini
 ```bash
 # 1. Download the installer from https://phosphene.video/download/
 # 2. Open the download, drag Phosphene into the "Applications" folder and launch it
-# 3. On first launch the app sets itself up – choose the models and let them download (video model about 27.5 GB)
+# 3. On first launch the app sets itself up — pick the models and let them download (video model approx. 27.5 GB)
 
 # Alternative via Pinokio (https://pinokio.co):
 # Discover → Download from URL → paste https://github.com/mrbizarro/phosphene
