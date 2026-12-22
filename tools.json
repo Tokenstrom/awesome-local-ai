@@ -307,12 +307,12 @@
     "added": null,
     "colab": true,
     "en": {
-      "tagline": "Remove photo backgrounds automatically.",
-      "description": "rembg cuts out people, products and animals and saves a PNG with a transparent background. No graphics card required.",
+      "tagline": "Automatically remove the background from photos.",
+      "description": "rembg cuts out people, products and animals and saves them as a PNG with a transparent background. It even runs without a graphics card.",
       "hardware": "CPU is enough",
-      "linux": "# One-time: install uv (a Python package manager, no sudo needed)\ncurl -LsSf https://astral.sh/uv/install.sh | sh && source $HOME/.local/bin/env\nuvx --python 3.12 --from \"rembg[cpu,cli]\" rembg i -m birefnet-general foto.jpg foto_freigestellt.png\n# Result: foto_freigestellt.png with a transparent background (first run downloads a ~1 GB model)",
-      "mac": "# One-time: install uv (a Python package manager, no sudo needed)\ncurl -LsSf https://astral.sh/uv/install.sh | sh && source $HOME/.local/bin/env\nuvx --python 3.12 --from \"rembg[cpu,cli]\" rembg i -m birefnet-general foto.jpg foto_freigestellt.png\n# Result: foto_freigestellt.png with a transparent background (first run downloads a ~1 GB model)",
-      "windows": "# One-time: install uv (a Python package manager)\npowershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"\n$env:Path = \"$HOME\\.local\\bin;$env:Path\"\nuvx --python 3.12 --from \"rembg[cpu,cli]\" rembg i -m birefnet-general foto.jpg foto_freigestellt.png\n# Result: foto_freigestellt.png with a transparent background (first run downloads a ~1 GB model)",
+      "linux": "# One-time setup: install uv (Python package manager, no sudo needed)\ncurl -LsSf https://astral.sh/uv/install.sh | sh && source $HOME/.local/bin/env\nuvx --python 3.12 --from \"rembg[cpu,cli]\" rembg i -m birefnet-general foto.jpg foto_freigestellt.png\n# Result: foto_freigestellt.png with a transparent background (first run downloads a model of about 1 GB)",
+      "mac": "# One-time setup: install uv (Python package manager, no sudo needed)\ncurl -LsSf https://astral.sh/uv/install.sh | sh && source $HOME/.local/bin/env\nuvx --python 3.12 --from \"rembg[cpu,cli]\" rembg i -m birefnet-general foto.jpg foto_freigestellt.png\n# Result: foto_freigestellt.png with a transparent background (first run downloads a model of about 1 GB)",
+      "windows": "# One-time setup: install uv (Python package manager)\npowershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"\n$env:Path = \"$HOME\\.local\\bin;$env:Path\"\nuvx --python 3.12 --from \"rembg[cpu,cli]\" rembg i -m birefnet-general foto.jpg foto_freigestellt.png\n# Result: foto_freigestellt.png with a transparent background (first run downloads a model of about 1 GB)",
       "category": "Image editing",
       "guide": "https://tokenstrom.com/tools/rembg/"
     },
@@ -764,11 +764,11 @@
     "added": "2026-11-07",
     "colab": false,
     "en": {
-      "tagline": "A local interface that doesn't just run language models but lets you fine-tune them on your own data",
-      "description": "Unsloth Studio is the web interface for the popular Unsloth project. You use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also exposes an OpenAI-compatible API, so other programs can use your local models.",
+      "tagline": "A local interface that lets you not only run language models but also fine-tune them on your own data",
+      "description": "Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
       "hardware": "CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel)",
-      "linux": "# Run the official install script (works under WSL too)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
-      "mac": "# Install via the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install as an app via Homebrew\n# brew install --cask unsloth",
+      "linux": "# Run the official install script (also works under WSL)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
+      "mac": "# Install using the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install as an app via Homebrew\n# brew install --cask unsloth",
       "windows": "# Run in PowerShell: installs Unsloth\nirm https://unsloth.ai/install.ps1 | iex\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/unsloth-studio/"
@@ -821,7 +821,7 @@
     "name": "LTX Desktop",
     "category": "video",
     "level": "intermediate",
-    "license": "Apache-2.0 (app); model weights under a separate LTX Community License",
+    "license": "Apache-2.0 (app); model weights under a separate LTX community license",
     "links": {
       "website": "https://ltx.io",
       "github": "Lightricks/LTX-Desktop"
@@ -829,11 +829,11 @@
     "added": "2026-11-07",
     "colab": false,
     "en": {
-      "tagline": "Lightricks' open-source app: generate videos with sound locally using LTX-2.5 and cut them right in the built-in editor.",
-      "description": "LTX Desktop is the official desktop app for the open LTX video models. The default model is LTX 2.5 Fast, which generates clips with matching audio. You install the app with a regular installer, sign in to Hugging Face on first launch (the 2.5 weights are gated) and download the model. Cloud features are optional: in local mode, all your data stays on your machine.",
-      "hardware": "NVIDIA GPU with CUDA, 24 GB VRAM minimum (32 GB recommended), 32 GB RAM, 100 GB+ free disk space · Mac: Apple Silicon with macOS 26 or later, 48 GB+ RAM for full local generation",
+      "tagline": "Open-source app from Lightricks: generate videos with sound locally using LTX-2.5 and cut them right in the editor.",
+      "description": "LTX Desktop is the official desktop app for the open LTX video models. The default model is LTX 2.5 Fast, which generates clips with matching sound. You install the app with an installer, sign in to Hugging Face on first launch (the 2.5 weights are gated) and download the model. Cloud features are optional: in local mode, all data stays on your computer.",
+      "hardware": "NVIDIA GPU with CUDA and at least 24 GB VRAM (32 GB recommended), 32 GB RAM, 100 GB+ free storage · Mac: Apple Silicon with macOS 26 or later, 48 GB+ RAM for full local generation",
       "linux": "# 1. Download from https://github.com/Lightricks/LTX-Desktop/releases/latest:\n#    x64: LTX-Desktop-x86_64.AppImage or LTX-Desktop-amd64.deb\n#    ARM: LTX-Desktop-arm64.AppImage or LTX-Desktop-arm64.deb\n# 2. Launch it. On the setup screen, sign in to Hugging Face and download the model (LTX 2.5 Fast)\n# Requirement: Ubuntu 22.04+ or similar with an NVIDIA driver",
-      "mac": "# 1. Download LTX-Desktop-arm64.dmg from https://github.com/Lightricks/LTX-Desktop/releases/latest\n# 2. Install and launch the app, sign in to Hugging Face during setup and download the model\n# Note: local generation requires macOS 26 and Apple Silicon; 32 GB limits you to 540p/5 s, under 24 GB only via the (paid) API",
+      "mac": "# 1. Download LTX-Desktop-arm64.dmg from https://github.com/Lightricks/LTX-Desktop/releases/latest\n# 2. Install and launch the app, sign in to Hugging Face during setup and download the model\n# Note: Local generation requires macOS 26 or later and Apple Silicon; 32 GB is limited to 540p/5 s, below 24 GB only via the (paid) API",
       "windows": "# 1. Download LTX-Desktop-Setup.exe from https://github.com/Lightricks/LTX-Desktop/releases/latest\n# 2. Install and launch it\n# 3. On the setup screen, sign in to Hugging Face and download the model (LTX 2.5 Fast)",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/ltx-desktop/"
@@ -1155,12 +1155,12 @@
     "added": "2026-11-13",
     "colab": false,
     "en": {
-      "tagline": "An AI agent with its own computer: it handles tasks on real websites for you and asks before acting.",
-      "description": "Nod is a desktop app from the n8n team. Inside it, a personal agent works in an isolated environment with its own browser. It follows up on unpaid invoices, prepares for meetings or cancels free trials – and asks you before doing anything important. You choose the language model: an API key (OpenAI, Anthropic, Gemini, OpenRouter …), your ChatGPT Plus subscription or a local model via Ollama or LM Studio. Heads-up: by default, Nod sends usage data to n8n. Turn it off under Settings → Privacy & data → Share usage data.",
-      "hardware": "Any normal PC will do with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · local LLM needs a powerful GPU",
-      "linux": "# Preview as Flatpak (64-bit Intel/AMD, GNOME Keyring or KWallet required)\n# 1. Add Flathub (install Flatpak via your package manager first)\nflatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo\n# 2. From https://github.com/n8n-io/nod/releases, download all nod-linux-x64.flatpak.partNN files\n#    and SHA256SUMS-linux-x64 into an empty folder, then run this there:\ncat nod-linux-x64.flatpak.part[0-9][0-9] > nod-linux-x64.flatpak && sha256sum --check SHA256SUMS-linux-x64 && flatpak install --user ./nod-linux-x64.flatpak\n# 3. Launch (or use the application menu)\nflatpak run io.n8n.Nod",
-      "mac": "# macOS 14 or newer\n# Apple Silicon (M chip): https://github.com/n8n-io/nod/releases/latest/download/nod-arm64.dmg\n# Intel Mac: https://github.com/n8n-io/nod/releases/latest/download/nod-x64.dmg\n# Open the DMG, drag Nod into the Applications folder and launch it\n# On launch, choose \"Get started\" (local) or \"Connect to a server\"",
-      "windows": "# Windows 11 x64 (preview). The local agent needs WSL 2 and at least 20 GB of free space\n# Download and run the installer:\n# https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe\n# SmartScreen may warn you about new versions\n# Then choose \"Get started\" and follow the WSL setup instructions",
+      "tagline": "An AI agent with its own computer: it gets things done for you on real websites and asks first.",
+      "description": "Nod is a desktop app from the n8n team. In it, a personal agent works in an isolated environment with its own browser. It chases unpaid invoices, prepares you for meetings or cancels free trials, and asks you before doing anything important. You choose the language model: an API key (OpenAI, Anthropic, Gemini, OpenRouter …), your ChatGPT Plus subscription or a local model via Ollama or LM Studio. Note: Nod sends usage data to n8n by default. You can turn this off under Settings → Privacy & data → Share usage data.",
+      "hardware": "An ordinary PC is enough with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · a local LLM needs a powerful GPU",
+      "linux": "# Preview as a Flatpak (64-bit Intel/AMD, GNOME Keyring or KWallet required)\n# 1. Add Flathub (install Flatpak through your package manager first)\nflatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo\n# 2. From https://github.com/n8n-io/nod/releases, download all nod-linux-x64.flatpak.partNN files\n#    and SHA256SUMS-linux-x64 into an empty folder, then run this there:\ncat nod-linux-x64.flatpak.part[0-9][0-9] > nod-linux-x64.flatpak && sha256sum --check SHA256SUMS-linux-x64 && flatpak install --user ./nod-linux-x64.flatpak\n# 3. Launch it (or use the application menu)\nflatpak run io.n8n.Nod",
+      "mac": "# macOS 14 or later\n# Apple Silicon (M-series chip): https://github.com/n8n-io/nod/releases/latest/download/nod-arm64.dmg\n# Intel Mac: https://github.com/n8n-io/nod/releases/latest/download/nod-x64.dmg\n# Open the DMG, drag Nod to the Applications folder and launch it\n# On launch, choose \"Get started\" (local) or \"Connect to a server\"",
+      "windows": "# Windows 11 x64 (preview). The local agent needs WSL 2 and at least 20 GB of free storage\n# Download and run the installer:\n# https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe\n# SmartScreen may show a warning for new versions\n# Then choose \"Get started\" and follow the instructions for setting up WSL",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/nod-n8n/"
     },
@@ -1417,11 +1417,11 @@
     "colab": false,
     "en": {
       "tagline": "Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link.",
-      "description": "Paste a video link, pick your platform (TikTok, Reels, YouTube Shorts …) and you get up to ten ranked clips. Each one comes with subtitles, a thumbnail, a title, a description and hashtags. Cutting and rendering happen on your own machine. Whisper can generate the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud API key. There are ready-made installers for macOS (Apple Silicon) and Windows. On Linux, it runs via Docker.",
-      "hardware": "CPU is enough · a GPU speeds up transcription and local models",
+      "description": "Paste a video link, pick a platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. Each comes with subtitles, a thumbnail, a title, a description and hashtags. Cutting and rendering happen on your own machine. Whisper can generate the subtitles locally, and if you prefer, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux it runs via Docker.",
+      "hardware": "CPU is enough · GPU speeds up transcription and local models",
       "linux": "# No desktop package for Linux – run it via Docker (requires Docker with Compose v2)\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000\n\n# Only if you get permission errors on the folders:\ndocker compose run --rm --no-deps --user root --entrypoint sh autoclip -c 'chown -R autoclip:autoclip /app/data /app/logs /app/uploads'\ndocker compose up -d",
-      "mac": "# Apple Silicon: download the .dmg from the latest release and install it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If Gatekeeper blocks it: System Settings → Privacy & Security → \"Open Anyway\"\n\n# Intel Macs: run it via Docker\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000",
-      "windows": "# Windows 10/11 (x64): download the \"-setup.exe\" file from the latest release and run it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If SmartScreen appears: \"More info\" → \"Run anyway\"\n# Python and FFmpeg are already bundled with the installer",
+      "mac": "# Apple Silicon: download the .dmg from the latest release and install it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If Gatekeeper blocks it: System Settings → Privacy & Security → “Open Anyway”\n\n# Intel Macs: run it via Docker\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000",
+      "windows": "# Windows 10/11 (x64): download the “-setup.exe” file from the latest release and run it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If SmartScreen appears: “More info” → “Run anyway”\n# Python and FFmpeg are already included in the installer",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/autoclip/"
     },
@@ -1611,12 +1611,12 @@
     "added": "2026-11-23",
     "colab": false,
     "en": {
-      "tagline": "Generates AI video clips with MiniMax H3 on your own machine, with as little as 8 GB of VRAM.",
-      "description": "FreeVideo is a launcher for the MiniMax H3 video model, running in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, double-clicking an .exe is all it takes; there's an AppImage for Linux and a preview build for Apple Silicon Macs. Videos are about 768 pixels on the short edge.",
-      "hardware": "NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Apple Silicon Mac (preview, tested with 24 GB)",
-      "linux": "# Option 1: download the AppImage, make it executable and launch it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install from the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
-      "mac": "# Apple Silicon only, preview build:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it on first launch.\n# How to allow it is explained in docs/Mac.md in the repository.",
-      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Launch it, pick an existing ComfyUI folder or let it install a new one\n# 3. Click \"Install & launch\"",
+      "tagline": "Generates AI video clips with MiniMax H3 on your own machine, starting at just 8 GB of VRAM.",
+      "description": "FreeVideo is a launcher for the MiniMax H3 video model, running in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file; there's an AppImage for Linux and a preview version for Apple Silicon Macs. Videos measure about 768 pixels on the short edge.",
+      "hardware": "NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB)",
+      "linux": "# Option 1: download the AppImage, make it executable and run it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: Already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
+      "mac": "# Apple Silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it on first launch.\n# See docs/Mac.md in the repository for how to allow it.",
+      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Run it, then choose a ComfyUI folder or have it do a fresh install\n# 3. Click \"Install & launch\"",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/freevideo/"
     },
@@ -2317,6 +2317,39 @@
       "windows": "# Einzeiler aus der offiziellen Anleitung (PowerShell)\nirm https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.ps1 | iex\n\n# Alternativ die Desktop-App: ACE-Music-Windows-x64-setup.exe von der Release-Seite laden und ausführen\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n# Beim ersten Start führt dich die App durch Hardware-Erkennung und Modell-Download, dann auf \"Start\" klicken\n\n# Im Terminal einrichten und Dienst starten (Pfad zu deinem Modellordner anpassen)\nacemusic setup\nacemusic service start --models C:\\path\\to\\models\n\n# Song erzeugen\nacemusic run \"Warm jazz piano\" -o piano.flac",
       "category": "Musik",
       "guide": "https://tokenstrom.de/werkzeugkasten/ace-music-v1-flash/"
+    }
+  },
+  {
+    "id": "anarlog",
+    "name": "Anarlog",
+    "category": "stt",
+    "level": "beginner",
+    "license": "MIT (enterprise parts are commercial)",
+    "links": {
+      "website": "https://anarlog.so",
+      "github": "fastrepl/anarlog"
+    },
+    "added": "2026-12-22",
+    "colab": false,
+    "en": {
+      "tagline": "AI notepad for meetings: records, transcribes and summarizes – with no bot in the call.",
+      "description": "Anarlog records meetings directly on your computer, converts them to text and stores everything in a local database – no account needed. Live on-device transcription is only available on Macs with Apple Silicon; on Windows and Linux (both in beta), Whisper transcribes the recording afterwards. For local summaries, connect Ollama or LM Studio; cloud features (Anarlog Pro) are optional.",
+      "hardware": "Mac with macOS 15 or later (live only with Apple Silicon) · Windows/Linux: x64 CPU with AVX2",
+      "linux": "# Debian/Ubuntu (beta): set up the repository key\nsudo install -d -m 0755 /etc/apt/keyrings\ncurl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc \\\n  | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null\nsudo chmod a+r /etc/apt/keyrings/anarlog.asc\n\n# Add the repository\nsudo tee /etc/apt/sources.list.d/anarlog.sources > /dev/null <<'EOF'\nTypes: deb\nURIs: https://anarlog.so/apt\nSuites: stable\nComponents: main\nSigned-By: /etc/apt/keyrings/anarlog.asc\nEOF\n\n# Install\nsudo apt update && sudo apt install anarlog\n\n# Other distributions: download the AppImage from https://anarlog.so/download, then:\n# chmod +x ./anarlog-*.AppImage\n# ./anarlog-*.AppImage",
+      "mac": "# Requires macOS 15 or later and Homebrew\nbrew install --cask anarlog\n\n# Alternative without Homebrew: download the DMG from https://anarlog.so/download\n# and drag Anarlog into the \"Applications\" folder",
+      "windows": "# No command needed (beta, 64-bit Windows)\n# 1. Download the installer (EXE): https://anarlog.so/download\n#    or get it from the Microsoft Store: https://apps.microsoft.com/detail/XPDLN196NKSW10\n# 2. Run the installer and follow the steps\n# 3. Open Anarlog and allow access to the microphone and system audio",
+      "category": "Speech to text",
+      "guide": "https://tokenstrom.com/tools/anarlog/"
+    },
+    "de": {
+      "tagline": "KI-Notizblock für Besprechungen: nimmt auf, tippt ab und fasst zusammen – ohne Bot im Meeting.",
+      "description": "Anarlog nimmt Besprechungen direkt an deinem Rechner auf, wandelt sie in Text um und speichert alles in einer lokalen Datenbank – ohne Konto. Live-Mitschrift auf dem Gerät gibt es nur auf Macs mit Apple Silicon; unter Windows und Linux (beide Beta) tippt Whisper die Aufnahme danach ab. Für lokale Zusammenfassungen verbindest du Ollama oder LM Studio; Cloud-Funktionen (Anarlog Pro) sind optional.",
+      "hardware": "Mac ab macOS 15 (live nur mit Apple Silicon) · Windows/Linux: x64-CPU mit AVX2",
+      "linux": "# Debian/Ubuntu (Beta): Schlüssel der Paketquelle einrichten\nsudo install -d -m 0755 /etc/apt/keyrings\ncurl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc \\\n  | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null\nsudo chmod a+r /etc/apt/keyrings/anarlog.asc\n\n# Paketquelle eintragen\nsudo tee /etc/apt/sources.list.d/anarlog.sources > /dev/null <<'EOF'\nTypes: deb\nURIs: https://anarlog.so/apt\nSuites: stable\nComponents: main\nSigned-By: /etc/apt/keyrings/anarlog.asc\nEOF\n\n# Installieren\nsudo apt update && sudo apt install anarlog\n\n# Andere Distributionen: AppImage von https://anarlog.so/download laden, dann:\n# chmod +x ./anarlog-*.AppImage\n# ./anarlog-*.AppImage",
+      "mac": "# Benötigt macOS 15 oder neuer und Homebrew\nbrew install --cask anarlog\n\n# Alternative ohne Homebrew: DMG von https://anarlog.so/download laden\n# und Anarlog in den Ordner \"Programme\" ziehen",
+      "windows": "# Kein Befehl nötig (Beta, 64-Bit-Windows)\n# 1. Installer (EXE) laden: https://anarlog.so/download\n#    oder über den Microsoft Store: https://apps.microsoft.com/detail/XPDLN196NKSW10\n# 2. Installer starten und den Schritten folgen\n# 3. Anarlog öffnen und Zugriff auf Mikrofon und Systemton erlauben",
+      "category": "Sprache zu Text",
+      "guide": "https://tokenstrom.de/werkzeugkasten/anarlog/"
     }
   }
 ]

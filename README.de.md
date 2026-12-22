@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Eine kuratierte Liste von 71 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
+Eine kuratierte Liste von 72 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
 
 Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar und läuft lokal; das meiste ist Open Source, die Lizenzspalte zeigt, was was ist. Zu jedem Tool gibt es eine Seite mit Kurzbeschreibung, Hardwarebedarf und den Befehlen zum Starten. Gepflegt wird die Liste von [Tokenstrom](https://tokenstrom.de). Dort hat jedes Tool zusätzlich eine längere Anleitung mit Anwendungen, Tipps und typischen Stolpersteinen.
 
@@ -14,12 +14,12 @@ Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar
 - [Bilder bearbeiten](#bilder-bearbeiten) (2)
 - [Video](#video) (7)
 - [Text zu Sprache](#text-zu-sprache) (5)
-- [Sprache zu Text](#sprache-zu-text) (10)
+- [Sprache zu Text](#sprache-zu-text) (11)
 - [Musik](#musik) (2)
 - [Dokumente](#dokumente) (4)
 - [Ohne Installation ausprobieren](#ohne-installation-ausprobieren)
 
-**Neu dabei:** [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18), [Hermes Agent](de/hermes-agent.md) (seit 2026-12-17), [HyperFrames](de/hyperframes.md) (seit 2026-12-15), [GenOffice](de/genoffice.md) (seit 2026-12-11), [Magnitude](de/magnitude.md) (seit 2026-12-09), [oMLX](de/omlx.md) (seit 2026-12-08)
+**Neu dabei:** [Anarlog](de/anarlog.md) (seit 2026-12-22), [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18), [Hermes Agent](de/hermes-agent.md) (seit 2026-12-17), [HyperFrames](de/hyperframes.md) (seit 2026-12-15), [GenOffice](de/genoffice.md) (seit 2026-12-11), [Magnitude](de/magnitude.md) (seit 2026-12-09)
 
 ## Chat & Assistent
 
@@ -134,6 +134,7 @@ Sprachaufnahmen, Interviews und Videos automatisch abtippen.
 | [noScribe](de/noscribe.md) | Tippt Interviews und Gespräche offline ab, erkennt Sprecher und bringt einen eigenen Korrektur-Editor mit. | Einsteiger | CPU reicht · NVIDIA-GPU (RTX 20xx+, ab 6 GB VRAM) deutlich schneller · Mac: Apple Silicon, ab macOS 14 | GPL-3.0 |
 | [Vibe](de/vibe-transcribe.md) | Desktop-App, die Audio und Video offline abtippt – mit Untertiteln, Sprechererkennung und Übersetzung. | Einsteiger | CPU reicht · GPU (NVIDIA/AMD/Intel) oder Apple Silicon deutlich schneller | MIT |
 | [OpenLess](de/openless.md) | Taste halten, sprechen, loslassen: Deine Worte landen als sauberer Text direkt am Cursor in jeder App. | Einsteiger | CPU reicht · macOS ab 14, Windows 10/11 (64 Bit), Linux x86_64 | AGPL-3.0 (ab 2.0; 1.x unter MIT) |
+| [Anarlog](de/anarlog.md) | KI-Notizblock für Besprechungen: nimmt auf, tippt ab und fasst zusammen – ohne Bot im Meeting. | Einsteiger | Mac ab macOS 15 (live nur mit Apple Silicon) · Windows/Linux: x64-CPU mit AVX2 | MIT (Enterprise-Teile kommerziell) |
 
 ## Musik
 

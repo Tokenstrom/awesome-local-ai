@@ -1,12 +1,12 @@
 # LTX Desktop
 
-**Lightricks' open-source app: generate videos with sound locally using LTX-2.5 and cut them right in the built-in editor.**
+**Open-source app from Lightricks: generate videos with sound locally using LTX-2.5 and cut them right in the editor.**
 
-LTX Desktop is the official desktop app for the open LTX video models. The default model is LTX 2.5 Fast, which generates clips with matching audio. You install the app with a regular installer, sign in to Hugging Face on first launch (the 2.5 weights are gated) and download the model. Cloud features are optional: in local mode, all your data stays on your machine.
+LTX Desktop is the official desktop app for the open LTX video models. The default model is LTX 2.5 Fast, which generates clips with matching sound. You install the app with an installer, sign in to Hugging Face on first launch (the 2.5 weights are gated) and download the model. Cloud features are optional: in local mode, all data stays on your computer.
 
 - **Level:** Some experience
-- **Hardware:** NVIDIA GPU with CUDA, 24 GB VRAM minimum (32 GB recommended), 32 GB RAM, 100 GB+ free disk space · Mac: Apple Silicon with macOS 26 or later, 48 GB+ RAM for full local generation
-- **License:** Apache-2.0 (app); model weights under a separate LTX Community License
+- **Hardware:** NVIDIA GPU with CUDA and at least 24 GB VRAM (32 GB recommended), 32 GB RAM, 100 GB+ free storage · Mac: Apple Silicon with macOS 26 or later, 48 GB+ RAM for full local generation
+- **License:** Apache-2.0 (app); model weights under a separate LTX community license
 - **Links:** [Website](https://ltx.io) · [GitHub](https://github.com/Lightricks/LTX-Desktop)
 
 ## Install
@@ -26,7 +26,7 @@ LTX Desktop is the official desktop app for the open LTX video models. The defau
 ```bash
 # 1. Download LTX-Desktop-arm64.dmg from https://github.com/Lightricks/LTX-Desktop/releases/latest
 # 2. Install and launch the app, sign in to Hugging Face during setup and download the model
-# Note: local generation requires macOS 26 and Apple Silicon; 32 GB limits you to 540p/5 s, under 24 GB only via the (paid) API
+# Note: Local generation requires macOS 26 or later and Apple Silicon; 32 GB is limited to 540p/5 s, below 24 GB only via the (paid) API
 ```
 
 ### Windows

@@ -1,8 +1,8 @@
 # Unsloth Studio
 
-**A local interface that doesn't just run language models but lets you fine-tune them on your own data**
+**A local interface that lets you not only run language models but also fine-tune them on your own data**
 
-Unsloth Studio is the web interface for the popular Unsloth project. You use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also exposes an OpenAI-compatible API, so other programs can use your local models.
+Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also provides an OpenAI-compatible API that lets other programs use your local models.
 
 - **Level:** Some experience
 - **Hardware:** CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel)
@@ -14,7 +14,7 @@ Unsloth Studio is the web interface for the popular Unsloth project. You use it 
 ### Linux
 
 ```bash
-# Run the official install script (works under WSL too)
+# Run the official install script (also works under WSL)
 curl -fsSL https://unsloth.ai/install.sh | sh
 
 # Start Studio, then open the address shown in your browser
@@ -24,7 +24,7 @@ unsloth studio
 ### macOS
 
 ```bash
-# Install via the install script
+# Install using the install script
 curl -fsSL https://unsloth.ai/install.sh | sh
 
 # Start Studio
