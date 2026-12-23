@@ -2,11 +2,11 @@
 
 **AI notepad for meetings: records, transcribes and summarizes – with no bot in the call.**
 
-Anarlog records meetings directly on your computer, converts them to text and stores everything in a local database – no account needed. Live on-device transcription is only available on Macs with Apple Silicon; on Windows and Linux (both in beta), Whisper transcribes the recording afterwards. For local summaries, connect Ollama or LM Studio; cloud features (Anarlog Pro) are optional.
+Anarlog records meetings directly on your computer, converts them to text and stores everything in a local database – no account needed. Live on-device transcription is available only on Macs with Apple Silicon. On Windows and Linux (both in beta), Whisper transcribes the recording afterward. For local summaries, you connect Ollama or LM Studio. Cloud features (Anarlog Pro) are optional.
 
 - **Level:** Beginner
 - **Hardware:** Mac with macOS 15 or later (live only with Apple Silicon) · Windows/Linux: x64 CPU with AVX2
-- **License:** MIT (enterprise parts are commercial)
+- **License:** MIT (enterprise parts commercial)
 - **Links:** [Website](https://anarlog.so) · [GitHub](https://github.com/fastrepl/anarlog)
 
 ## Install
@@ -14,13 +14,13 @@ Anarlog records meetings directly on your computer, converts them to text and st
 ### Linux
 
 ```bash
-# Debian/Ubuntu (beta): set up the repository key
+# Debian/Ubuntu (beta): set up the package repository key
 sudo install -d -m 0755 /etc/apt/keyrings
 curl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc \
   | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null
 sudo chmod a+r /etc/apt/keyrings/anarlog.asc
 
-# Add the repository
+# Add the package repository
 sudo tee /etc/apt/sources.list.d/anarlog.sources > /dev/null <<'EOF'
 Types: deb
 URIs: https://anarlog.so/apt

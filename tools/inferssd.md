@@ -1,11 +1,11 @@
 # InferSSD / WiCi Infer
 
-**Streams the experts of huge MoE models from your SSD, so 800B models run on ordinary PCs.**
+**Loads the experts of giant MoE models from your SSD, so 800B models can run on ordinary PCs.**
 
-InferSSD is built on llama.cpp. With Mixture-of-Experts models, it reads only the experts it currently needs from the SSD. That means models larger than your RAM or VRAM still run. On macOS (Apple Silicon) and Windows, the free WiCi Infer app handles setup, downloads models and starts the chat without a terminal. If you prefer the command line, you get a web UI and an OpenAI-compatible API at 127.0.0.1:8080. The API has no authentication, so think before you expose it on your network.
+InferSSD is built on llama.cpp. With mixture-of-experts models, it reads only the experts needed at that moment from the SSD, so you can run models that are bigger than your RAM or VRAM. For macOS (Apple Silicon) and Windows, there's the free WiCi Infer app: it sets everything up, downloads models and starts the chat, no terminal required. If you prefer the command line, you get a web interface and an OpenAI-compatible API at 127.0.0.1:8080. The API has no authentication, so think twice before exposing it on your network.
 
 - **Level:** Some experience
-- **Hardware:** Small models from about 8 GB RAM · Large MoE models need a fast NVMe SSD with 250–500 GB of free space and a GPU with 16 GB+ VRAM, or a Mac with plenty of unified memory
+- **Hardware:** Small models from approx. 8 GB RAM · Large MoE models need a fast NVMe SSD with 250–500 GB of free space and a GPU with 16 GB+ VRAM or a Mac with plenty of unified memory
 - **License:** Apache-2.0
 - **Links:** [GitHub](https://github.com/wici-ai/inferssd)
 
@@ -18,10 +18,10 @@ InferSSD is built on llama.cpp. With Mixture-of-Experts models, it reads only th
 # Prerequisites: Git, Python 3.9+, a C/C++ compiler, systemd with cgroup v2, and the CUDA Toolkit or the ROCm HIP SDK
 curl -fsSL https://github.com/wici-ai/inferssd/releases/latest/download/install.sh | sh
 
-# Chat directly in the terminal
+# Chat right in the terminal
 inferssd cli -hf mrfakename/DeepSeek-V4.1-Flash-1017-GGUF
 
-# Or start the web UI + API at http://127.0.0.1:8080
+# Or start the web interface + API at http://127.0.0.1:8080
 inferssd serve -hf mrfakename/DeepSeek-V4.1-Flash-1017-GGUF
 ```
 
@@ -34,7 +34,7 @@ inferssd serve -hf mrfakename/DeepSeek-V4.1-Flash-1017-GGUF
 # Or install via the terminal (prebuilt package, no developer tools needed)
 curl -fsSL https://github.com/wici-ai/inferssd/releases/latest/download/install.sh | sh
 
-# Start the web UI + API at http://127.0.0.1:8080
+# Start the web interface + API at http://127.0.0.1:8080
 inferssd serve -hf mrfakename/DeepSeek-V4.1-Flash-1017-GGUF
 ```
 
@@ -47,7 +47,7 @@ inferssd serve -hf mrfakename/DeepSeek-V4.1-Flash-1017-GGUF
 # Or install in PowerShell (prebuilt package)
 irm https://github.com/wici-ai/inferssd/releases/latest/download/install.ps1 | iex
 
-# Start the web UI + API at http://127.0.0.1:8080
+# Start the web interface + API at http://127.0.0.1:8080
 inferssd serve -hf mrfakename/DeepSeek-V4.1-Flash-1017-GGUF
 ```
 

@@ -1,12 +1,12 @@
 # VoiceStudio
 
-**A local ElevenLabs alternative: clone voices, make audiobooks and dub videos, all on your own machine**
+**A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own computer**
 
-VoiceStudio puts text-to-speech, voice cloning and voice design, video dubbing, dictation, transcription and audiobook creation into one desktop app. The project says it supports 646 languages, German among them. You download models through the built-in Model Manager, which also shows you each model's license. You don't need an account. Pro and Cloud features are optional paid extras, and you don't need them to use the app locally.
+VoiceStudio combines text to speech, voice cloning and design, video dubbing, dictation, transcription and audiobook creation in one desktop app. The project says it supports 646 languages, including English and German. You download the models in the built-in Model Manager, which also shows you each model's license. The app works without an account. Pro and cloud features are optional and cost extra, but you don't need them for local use.
 
 - **Level:** Beginner
-- **Hardware:** CPU works (slower) · NVIDIA GPU or Apple Silicon (M-series chip) is much faster
-- **License:** AGPL-3.0 (app), models have their own licenses
+- **Hardware:** CPU is enough (slower) · NVIDIA GPU or Apple Silicon (M-series chip) much faster
+- **License:** AGPL-3.0 (app), models under their own licenses
 - **Links:** [Website](https://voicestudio.sh) · [GitHub](https://github.com/debpalash/VoiceStudio)
 
 ## Install
@@ -17,7 +17,7 @@ VoiceStudio puts text-to-speech, voice cloning and voice design, video dubbing, 
 # Download and run the official install script
 curl -fsSL https://voicestudio.sh/install | sh
 
-# Alternative: download the .deb package from the releases page and install it
+# Alternative: download the .deb package from the release page and install it
 # https://github.com/debpalash/VoiceStudio/releases/latest
 sudo apt install ./VoiceStudio-*-linux-x64.deb
 ```
