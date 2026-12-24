@@ -2,7 +2,7 @@
 
 **Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link.**
 
-Paste a video link, pick a platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. Each comes with subtitles, a thumbnail, a title, a description and hashtags. Cutting and rendering happen on your own machine. Whisper can generate the subtitles locally, and if you prefer, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux it runs via Docker.
+Paste in a video link, pick a platform (TikTok, Reels, YouTube Shorts and more) and get up to ten scored clips, complete with subtitles, thumbnail, title, description and hashtags. Cutting and rendering happen on your machine. Whisper can create the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux it runs via Docker.
 
 - **Level:** Beginner
 - **Hardware:** CPU is enough · GPU speeds up transcription and local models
@@ -32,7 +32,7 @@ docker compose up -d
 ```bash
 # Apple Silicon: download the .dmg from the latest release and install it
 # https://github.com/zhouxiaoka/autoclip/releases/latest
-# If Gatekeeper blocks it: System Settings → Privacy & Security → “Open Anyway”
+# If Gatekeeper blocks it: System Settings → Privacy & Security → "Open Anyway"
 
 # Intel Macs: run it via Docker
 git clone https://github.com/zhouxiaoka/autoclip.git
@@ -46,9 +46,9 @@ docker compose up -d --build
 ### Windows
 
 ```powershell
-# Windows 10/11 (x64): download the “-setup.exe” file from the latest release and run it
+# Windows 10/11 (x64): download the "-setup.exe" file from the latest release and run it
 # https://github.com/zhouxiaoka/autoclip/releases/latest
-# If SmartScreen appears: “More info” → “Run anyway”
+# If SmartScreen appears: "More info" → "Run anyway"
 # Python and FFmpeg are already included in the installer
 ```
 
