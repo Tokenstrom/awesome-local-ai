@@ -2,11 +2,11 @@
 
 **The easiest way to run AI models like Gemma, Qwen or Llama locally.**
 
-Ollama downloads and launches language models with a single command. Everything runs on your machine, and nothing goes out to the internet.
+Ollama downloads and runs language models with a single command. Everything runs on your machine, and nothing goes out to the internet.
 Almost every new open-source model shows up here within a few days.
 
 - **Level:** Beginner
-- **Hardware:** Runs on CPU, but a GPU is better. 8 GB VRAM: gemma4:e4b · 16–24 GB: qwen3.5:27b
+- **Hardware:** CPU works, GPU is better. 8 GB VRAM: gemma4:e4b · 16–24 GB: qwen3.5:27b
 - **License:** MIT
 - **Links:** [Website](https://ollama.com) · [GitHub](https://github.com/ollama/ollama)
 
@@ -19,13 +19,13 @@ Almost every new open-source model shows up here within a few days.
 ```bash
 curl -fsSL https://ollama.com/install.sh | sh    # asks for your sudo password
 ollama run gemma4:e4b
-# Exit the chat with /bye
+# Type /bye to end the chat
 ```
 
 ### macOS
 
 ```bash
-# Install the app from https://ollama.com/download and launch it, then in the terminal:
+# Install and launch the app from https://ollama.com/download, then in the terminal:
 ollama run gemma4:e4b
 ```
 

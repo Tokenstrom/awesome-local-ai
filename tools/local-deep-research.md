@@ -1,11 +1,11 @@
 # Local Deep Research
 
-**Your own "Deep Research" AI: it searches the web and your documents and writes reports with sources – locally.**
+**Your own "Deep Research" AI: searches the web and your documents and writes reports with sources – locally.**
 
-Local Deep Research breaks your question into sub-questions, searches the web (e.g. via SearXNG), academic sources and your own documents, and turns the results into a coherent report with citations. It uses Ollama or another OpenAI-compatible service as its language model, so everything can run entirely on your machine. You use it through a web interface in your browser (http://localhost:5000). The easiest way to start it is with Docker Compose.
+Local Deep Research breaks your question into sub-questions, searches the web (e.g. via SearXNG), academic sources and your own documents, and turns the results into a coherent report with citations. For the language model, it uses Ollama or another OpenAI-compatible service, so everything can run entirely on your machine. You control it through a web interface in your browser (http://localhost:5000). The easiest way to get started is Docker Compose.
 
 - **Level:** Some experience
-- **Hardware:** CPU works (slowly) · GPU with 12–16 GB VRAM recommended for models like gpt-oss:20b
+- **Hardware:** CPU is enough (slow) · GPU with 12–16 GB VRAM or more recommended for models like gpt-oss:20b
 - **License:** MIT
 - **Links:** [GitHub](https://github.com/LearningCircuit/local-deep-research)
 
@@ -39,14 +39,14 @@ curl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/ma
 ### Windows
 
 ```powershell
-# pip variant (Python must be installed)
+# Install via pip (Python must be installed)
 # Important: Ollama and SearXNG must also be running (see docs/install-pip.md in the repo)
 pip install local-deep-research
 python -m local_deep_research.web.app
 
 # Then open in your browser: http://localhost:5000
-# Note: For PDF export on Windows, you also need Pango.
-# Alternatively, Docker Desktop works too, using the docker-compose.yml from the instructions.
+# Note: PDF export on Windows also requires Pango.
+# Alternatively, you can use Docker Desktop with the docker-compose.yml from the instructions.
 ```
 
 Full guide with use cases, tips and common pitfalls: https://tokenstrom.com/tools/local-deep-research/

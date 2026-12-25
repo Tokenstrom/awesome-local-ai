@@ -13,10 +13,10 @@
     "colab": true,
     "en": {
       "tagline": "The easiest way to run AI models like Gemma, Qwen or Llama locally.",
-      "description": "Ollama downloads and launches language models with a single command. Everything runs on your machine, and nothing goes out to the internet.\nAlmost every new open-source model shows up here within a few days.",
-      "hardware": "Runs on CPU, but a GPU is better. 8 GB VRAM: gemma4:e4b · 16–24 GB: qwen3.5:27b",
-      "linux": "curl -fsSL https://ollama.com/install.sh | sh    # asks for your sudo password\nollama run gemma4:e4b\n# Exit the chat with /bye",
-      "mac": "# Install the app from https://ollama.com/download and launch it, then in the terminal:\nollama run gemma4:e4b",
+      "description": "Ollama downloads and runs language models with a single command. Everything runs on your machine, and nothing goes out to the internet.\nAlmost every new open-source model shows up here within a few days.",
+      "hardware": "CPU works, GPU is better. 8 GB VRAM: gemma4:e4b · 16–24 GB: qwen3.5:27b",
+      "linux": "curl -fsSL https://ollama.com/install.sh | sh    # asks for your sudo password\nollama run gemma4:e4b\n# Type /bye to end the chat",
+      "mac": "# Install and launch the app from https://ollama.com/download, then in the terminal:\nollama run gemma4:e4b",
       "windows": "winget install Ollama.Ollama\n# open a new terminal, then:\nollama run gemma4:e4b",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/ollama/"
@@ -731,8 +731,8 @@
     "added": "2026-11-07",
     "colab": false,
     "en": {
-      "tagline": "A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own computer",
-      "description": "VoiceStudio combines text to speech, voice cloning and design, video dubbing, dictation, transcription and audiobook creation in one desktop app. The project says it supports 646 languages, including English and German. You download the models in the built-in Model Manager, which also shows you each model's license. The app works without an account. Pro and cloud features are optional and cost extra, but you don't need them for local use.",
+      "tagline": "A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own machine",
+      "description": "VoiceStudio combines text-to-speech, voice cloning and voice design, video dubbing, dictation, transcription and audiobook creation in one desktop app. According to the project, it supports 646 languages, including German. You download the models in the built-in Model Manager, which also shows you each model's license. The app works without an account. Pro and cloud features are optional and cost extra, but you don't need them for local use.",
       "hardware": "CPU is enough (slower) · NVIDIA GPU or Apple Silicon (M-series chip) much faster",
       "linux": "# Download and run the official install script\ncurl -fsSL https://voicestudio.sh/install | sh\n\n# Alternative: download the .deb package from the release page and install it\n# https://github.com/debpalash/VoiceStudio/releases/latest\nsudo apt install ./VoiceStudio-*-linux-x64.deb",
       "mac": "# Install via Homebrew (Apple Silicon, macOS 13.3 or later)\nbrew tap debpalash/tap\nbrew trust --cask debpalash/tap/voicestudio\nbrew install --cask debpalash/tap/voicestudio\n\n# Alternative: one-line install script\ncurl -fsSL https://voicestudio.sh/install | sh",
@@ -764,12 +764,12 @@
     "added": "2026-11-07",
     "colab": false,
     "en": {
-      "tagline": "A local interface that lets you not only run language models, but also fine-tune them on your own data",
-      "description": "Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all it takes. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
+      "tagline": "A local interface that lets you not only run language models but also fine-tune them on your own data",
+      "description": "Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
       "hardware": "CPU is enough for chatting (GGUF mode) · GPU needed for training (NVIDIA, AMD or Intel)",
-      "linux": "# Run the official install script (also works under WSL)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
+      "linux": "# Run the official install script (also works under WSL)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the displayed address in your browser\nunsloth studio",
       "mac": "# Install via the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install as an app via Homebrew\n# brew install --cask unsloth",
-      "windows": "# Run in PowerShell: installs Unsloth\nirm https://unsloth.ai/install.ps1 | iex\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
+      "windows": "# Run in PowerShell: installs Unsloth\nirm https://unsloth.ai/install.ps1 | iex\n\n# Start Studio, then open the displayed address in your browser\nunsloth studio",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/unsloth-studio/"
     },
@@ -832,8 +832,8 @@
       "tagline": "Open-source app from Lightricks: generate videos with sound locally using LTX-2.5 and cut them right in the editor.",
       "description": "LTX Desktop is the official desktop app for the open LTX video models. The default model is LTX 2.5 Fast, which generates clips with matching sound. You install the app with an installer, sign in to Hugging Face on first launch (the 2.5 weights are gated) and download the model. Cloud features are optional: in local mode, all data stays on your computer.",
       "hardware": "NVIDIA GPU with CUDA and at least 24 GB VRAM (32 GB recommended), 32 GB RAM, 100 GB+ free storage · Mac: Apple Silicon with macOS 26 or later, 48 GB+ RAM for full local generation",
-      "linux": "# 1. Download from https://github.com/Lightricks/LTX-Desktop/releases/latest:\n#    x64: LTX-Desktop-x86_64.AppImage or LTX-Desktop-amd64.deb\n#    ARM: LTX-Desktop-arm64.AppImage or LTX-Desktop-arm64.deb\n# 2. Launch it. On the setup screen, sign in to Hugging Face and download the model (LTX 2.5 Fast)\n# Requirement: Ubuntu 22.04+ or similar with an NVIDIA driver",
-      "mac": "# 1. Download LTX-Desktop-arm64.dmg from https://github.com/Lightricks/LTX-Desktop/releases/latest\n# 2. Install and launch the app, sign in to Hugging Face during setup and download the model\n# Note: Local generation requires macOS 26 or later and Apple Silicon; 32 GB is limited to 540p/5 s, below 24 GB only via the (paid) API",
+      "linux": "# 1. Download from https://github.com/Lightricks/LTX-Desktop/releases/latest:\n#    x64: LTX-Desktop-x86_64.AppImage or LTX-Desktop-amd64.deb\n#    ARM: LTX-Desktop-arm64.AppImage or LTX-Desktop-arm64.deb\n# 2. Launch it. On the setup screen, sign in to Hugging Face and download the model (LTX 2.5 Fast)\n# Requirement: Ubuntu 22.04+ or similar with NVIDIA driver",
+      "mac": "# 1. Download LTX-Desktop-arm64.dmg from https://github.com/Lightricks/LTX-Desktop/releases/latest\n# 2. Install and launch the app, sign in to Hugging Face during setup and download the model\n# Note: Local generation requires macOS 26 or later and Apple Silicon; with 32 GB only 540p/5 s, below 24 GB only via the (paid) API",
       "windows": "# 1. Download LTX-Desktop-Setup.exe from https://github.com/Lightricks/LTX-Desktop/releases/latest\n# 2. Install and launch it\n# 3. On the setup screen, sign in to Hugging Face and download the model (LTX 2.5 Fast)",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/ltx-desktop/"
@@ -862,12 +862,12 @@
     "added": "2026-11-08",
     "colab": false,
     "en": {
-      "tagline": "Dictation app for every OS: press a shortcut, speak, and the text lands right in the active app.",
-      "description": "OpenWhispr turns your speech into text at the press of a shortcut and pastes it wherever your cursor is, whether that's email, chat or a word processor. With local models like Whisper or NVIDIA Parakeet, everything stays on your machine, with no account or API key needed. Cloud providers with your own key are just an extra option. On top of that, you get meeting recordings with speaker detection and an optional AI agent.",
-      "hardware": "CPU is enough · a GPU or Apple Silicon speeds up local transcription",
+      "tagline": "A dictation app for every OS: hit a hotkey, speak, and your text lands right in the active app.",
+      "description": "OpenWhispr turns your speech into text at the press of a hotkey and automatically inserts it wherever your cursor is, whether that's an email, a chat or a word processor. With local models like Whisper or NVIDIA Parakeet, everything stays on your machine, with no account or API key required. Cloud providers with your own key are purely an extra option. You also get meeting recordings with speaker recognition and an optional AI agent.",
+      "hardware": "CPU is enough · a GPU or Apple Silicon speeds up local recognition",
       "linux": "# Download the right file from https://github.com/OpenWhispr/openwhispr/releases/latest\n\n# Debian, Ubuntu, Mint, Pop!_OS (.deb)\nsudo apt install ./OpenWhispr-*-linux-x64.deb\n\n# Fedora, RHEL, openSUSE (.rpm)\nsudo dnf install ./OpenWhispr-*-linux-x64.rpm\n\n# Or as an AppImage (any distribution, no installation)\nchmod +x OpenWhispr-*.AppImage\n./OpenWhispr-*.AppImage\n\n# Optional on Wayland: grant access for the paste helper (then log out and back in)\nsudo usermod -aG input $USER",
-      "mac": "# Option 1: Download the .dmg for Apple Silicon or Intel from https://github.com/OpenWhispr/openwhispr/releases/latest,\n# drag OpenWhispr into your Applications folder and launch it from there\n\n# Option 2: via Homebrew (the cask is community-maintained)\nbrew install --cask openwhispr\n\n# On first launch, the app asks for microphone and Accessibility access (for automatic pasting)",
-      "windows": "# Download the .exe installer from https://github.com/OpenWhispr/openwhispr/releases/latest\n# Run the installer; it creates shortcuts on the desktop and in the Start menu\n# Note: The SmartScreen warning may still appear for new versions despite the signature",
+      "mac": "# Option 1: Download the .dmg for Apple Silicon or Intel from https://github.com/OpenWhispr/openwhispr/releases/latest,\n# drag OpenWhispr into your Applications folder and launch it from there\n\n# Option 2: via Homebrew (the cask is maintained by the community)\nbrew install --cask openwhispr\n\n# On first launch, the app asks for microphone and Accessibility access (needed for automatic pasting)",
+      "windows": "# Download the .exe installer from https://github.com/OpenWhispr/openwhispr/releases/latest\n# Run the installer; it creates shortcuts on the desktop and in the Start menu\n# Note: the SmartScreen warning may appear for new versions even though they are signed",
       "category": "Speech to text",
       "guide": "https://tokenstrom.com/tools/openwhispr/"
     },
@@ -927,12 +927,12 @@
     "added": "2026-11-09",
     "colab": false,
     "en": {
-      "tagline": "Your own \"Deep Research\" AI: it searches the web and your documents and writes reports with sources – locally.",
-      "description": "Local Deep Research breaks your question into sub-questions, searches the web (e.g. via SearXNG), academic sources and your own documents, and turns the results into a coherent report with citations. It uses Ollama or another OpenAI-compatible service as its language model, so everything can run entirely on your machine. You use it through a web interface in your browser (http://localhost:5000). The easiest way to start it is with Docker Compose.",
-      "hardware": "CPU works (slowly) · GPU with 12–16 GB VRAM recommended for models like gpt-oss:20b",
+      "tagline": "Your own \"Deep Research\" AI: searches the web and your documents and writes reports with sources – locally.",
+      "description": "Local Deep Research breaks your question into sub-questions, searches the web (e.g. via SearXNG), academic sources and your own documents, and turns the results into a coherent report with citations. For the language model, it uses Ollama or another OpenAI-compatible service, so everything can run entirely on your machine. You control it through a web interface in your browser (http://localhost:5000). The easiest way to get started is Docker Compose.",
+      "hardware": "CPU is enough (slow) · GPU with 12–16 GB VRAM or more recommended for models like gpt-oss:20b",
       "linux": "# Prerequisite: Docker with Docker Compose is installed\n# Download the Compose file and start everything (CPU only)\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && docker compose up -d\n\n# Alternatively, with an NVIDIA graphics card:\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && \\\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.gpu.override.yml && \\\ndocker compose -f docker-compose.yml -f docker-compose.gpu.override.yml up -d\n\n# Wait about 30 seconds, then open in your browser: http://localhost:5000",
       "mac": "# Prerequisite: Docker Desktop is installed and running\n# Download the Compose file and start everything (CPU only)\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && docker compose up -d\n\n# Wait about 30 seconds, then open in your browser: http://localhost:5000",
-      "windows": "# pip variant (Python must be installed)\n# Important: Ollama and SearXNG must also be running (see docs/install-pip.md in the repo)\npip install local-deep-research\npython -m local_deep_research.web.app\n\n# Then open in your browser: http://localhost:5000\n# Note: For PDF export on Windows, you also need Pango.\n# Alternatively, Docker Desktop works too, using the docker-compose.yml from the instructions.",
+      "windows": "# Install via pip (Python must be installed)\n# Important: Ollama and SearXNG must also be running (see docs/install-pip.md in the repo)\npip install local-deep-research\npython -m local_deep_research.web.app\n\n# Then open in your browser: http://localhost:5000\n# Note: PDF export on Windows also requires Pango.\n# Alternatively, you can use Docker Desktop with the docker-compose.yml from the instructions.",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/local-deep-research/"
     },
@@ -1155,12 +1155,12 @@
     "added": "2026-11-13",
     "colab": false,
     "en": {
-      "tagline": "An AI agent with its own computer: it gets things done for you on real websites and checks with you first.",
-      "description": "Nod is a desktop app from the n8n team. Inside it, a personal agent works in an isolated environment with its own browser. It chases unpaid invoices, prepares you for meetings or cancels free trials, and asks you before it does anything important. You choose the language model: an API key (OpenAI, Anthropic, Gemini, OpenRouter …), your ChatGPT Plus subscription or a local model via Ollama or LM Studio. Heads-up: Nod sends usage data to n8n by default. You can turn that off under Settings → Privacy & data → Share usage data.",
-      "hardware": "A regular PC is enough with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · a local LLM needs a powerful GPU",
+      "tagline": "An AI agent with its own computer: it gets things done for you on real websites and asks first.",
+      "description": "Nod is a desktop app from the n8n team. Inside it, a personal agent works in an isolated environment with its own browser. It chases unpaid invoices, prepares you for meetings or cancels free trials, and asks you before doing anything important. You choose the language model: an API key (OpenAI, Anthropic, Gemini, OpenRouter …), your ChatGPT Plus subscription or a local model via Ollama or LM Studio. Heads-up: Nod sends usage data to n8n by default. You can turn this off under Settings → Privacy & data → Share usage data.",
+      "hardware": "An ordinary PC is enough with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · local LLM needs a powerful GPU",
       "linux": "# Preview as a Flatpak (64-bit Intel/AMD, GNOME Keyring or KWallet required)\n# 1. Add Flathub (install Flatpak through your package manager first)\nflatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo\n# 2. From https://github.com/n8n-io/nod/releases, download all nod-linux-x64.flatpak.partNN files\n#    and SHA256SUMS-linux-x64 into an empty folder, then run this there:\ncat nod-linux-x64.flatpak.part[0-9][0-9] > nod-linux-x64.flatpak && sha256sum --check SHA256SUMS-linux-x64 && flatpak install --user ./nod-linux-x64.flatpak\n# 3. Launch it (or use the application menu)\nflatpak run io.n8n.Nod",
-      "mac": "# macOS 14 or later\n# Apple Silicon (M-series chip): https://github.com/n8n-io/nod/releases/latest/download/nod-arm64.dmg\n# Intel Mac: https://github.com/n8n-io/nod/releases/latest/download/nod-x64.dmg\n# Open the DMG, drag Nod into the Applications folder and launch it\n# On first launch, choose \"Get started\" (local) or \"Connect to a server\"",
-      "windows": "# Windows 11 x64 (preview). The local agent needs WSL 2 and at least 20 GB of free disk space\n# Download and run the installer:\n# https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe\n# SmartScreen may show a warning for new versions\n# Then choose \"Get started\" and follow the WSL setup instructions",
+      "mac": "# macOS 14 or later\n# Apple Silicon (M-series chip): https://github.com/n8n-io/nod/releases/latest/download/nod-arm64.dmg\n# Intel Mac: https://github.com/n8n-io/nod/releases/latest/download/nod-x64.dmg\n# Open the DMG, drag Nod into your Applications folder and launch it\n# On startup, choose \"Get started\" (local) or \"Connect to a server\"",
+      "windows": "# Windows 11 x64 (preview). The local agent needs WSL 2 and at least 20 GB of free space\n# Download and run the installer:\n# https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe\n# SmartScreen may show a warning for new versions\n# Then choose \"Get started\" and follow the WSL setup instructions",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/nod-n8n/"
     },
@@ -1352,11 +1352,11 @@
     "colab": false,
     "en": {
       "tagline": "Runs huge open language models like GLM-5.3-Flash on a single gaming graphics card – with chat in your browser.",
-      "description": "Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, which also shows a live hardware display, and you can connect other programs via an OpenAI- or Anthropic-compatible API.",
+      "description": "Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on just a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, where you also get a live view of your hardware, and you can connect other programs through an OpenAI- or Anthropic-compatible API.",
       "hardware": "NVIDIA RTX 20 or newer (or some AMD cards with ROCm 7) · at least 32 GB RAM, ideally 88 GB+ of RAM and VRAM combined · fast NVMe SSD with 75–470 GB free",
-      "linux": "# Requirements: NVIDIA driver, CUDA 12.x, g++ and Python 3.10+.\n# If anything is missing, the setup shows you the right command.\n# Download the project and start the setup (choose model, download, build, launch)\ngit clone https://github.com/mw00/project-maya.git && cd project-maya\n./setup.sh\n# Then open in your browser: http://127.0.0.1:8080\n\n# Optional: improves PDF reading\nsudo apt install poppler-utils",
+      "linux": "# Prerequisites: NVIDIA driver, CUDA 12.x, g++ and Python 3.10+.\n# If anything is missing, the setup shows you the right command.\n# Download the project and start the setup (choose model, download, build, launch)\ngit clone https://github.com/mw00/project-maya.git && cd project-maya\n./setup.sh\n# Then open in your browser: http://127.0.0.1:8080\n\n# Optional: improves PDF reading\nsudo apt install poppler-utils",
       "mac": "",
-      "windows": "# Requirements: NVIDIA driver + CUDA Toolkit 12.8, Visual Studio 2022 Build Tools (C++ desktop),\n# Git for Windows and 64-bit Python 3.10+, e.g.:\nwinget install -e --id Python.Python.3.12 --scope user\n\n# Open a new PowerShell window and download the project\ngit clone https://github.com/mw00/project-maya.git\ncd project-maya\n# Check your PC\n.\\START-MAYA.bat --check\n# Setup: specify the drive/folder for the models (adjust the path)\n.\\START-MAYA.bat --setup --models-dir \"D:\\Maya-models\"\n# Start Maya, then open http://127.0.0.1:8080 in your browser\n.\\START-MAYA.bat",
+      "windows": "# Prerequisites: NVIDIA driver + CUDA Toolkit 12.8, Visual Studio 2022 Build Tools (C++ desktop),\n# Git for Windows and 64-bit Python 3.10+, e.g.:\nwinget install -e --id Python.Python.3.12 --scope user\n\n# Open a new PowerShell window and download the project\ngit clone https://github.com/mw00/project-maya.git\ncd project-maya\n# Check your PC\n.\\START-MAYA.bat --check\n# Setup: specify the drive/folder for the models (adjust the path)\n.\\START-MAYA.bat --setup --models-dir \"D:\\Maya-models\"\n# Start Maya, then open http://127.0.0.1:8080 in your browser\n.\\START-MAYA.bat",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/project-maya/"
     },
@@ -1611,12 +1611,12 @@
     "added": "2026-11-23",
     "colab": false,
     "en": {
-      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM.",
-      "description": "FreeVideo is a launcher for the MiniMax H3 video model, running in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file; there's an AppImage for Linux and a preview version for Apple Silicon Macs. Videos measure about 768 pixels on the short edge.",
-      "hardware": "NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB)",
-      "linux": "# Option 1: download the AppImage, make it executable and launch it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Then add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
-      "mac": "# Apple Silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app to the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it on first launch.\n# See docs/Mac.md in the repository for how to allow it.",
-      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Launch it, then select a ComfyUI folder or have a new one installed\n# 3. Click \"Install & launch\"",
+      "tagline": "Generate AI video clips with MiniMax H3 on your own machine, starting at just 8 GB of VRAM.",
+      "description": "FreeVideo is a launcher for the MiniMax H3 video model, which it runs in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file; there's an AppImage for Linux and a preview build for Apple Silicon Macs. Videos measure around 768 pixels on the short edge.",
+      "hardware": "NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple Silicon (preview build, tested with 24 GB)",
+      "linux": "# Option 1: download the AppImage, make it executable and launch it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install from the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
+      "mac": "# Apple Silicon only, preview build:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into your \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS will block it on first launch.\n# See docs/Mac.md in the repository for how to allow it.",
+      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Launch it, then pick an existing ComfyUI folder or let it install a new one\n# 3. Click \"Install & launch\"",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/freevideo/"
     },
@@ -1906,12 +1906,12 @@
     "added": "2026-11-29",
     "colab": false,
     "en": {
-      "tagline": "Converts complex PDFs with tables, formulas and columns into clean Markdown – locally, with a web UI.",
-      "description": "MinerU extracts PDFs and Office files and turns them into well-structured Markdown you can pass straight to a language model. Tables, formulas, footnotes and multi-column layouts are preserved. Run `mineru-kit webui` to launch a browser-based interface that shows the PDF and the result side by side. The basic tier already runs on a regular CPU – all you need is Python 3.11 to 3.14.",
-      "hardware": "CPU is enough (2 GB RAM or more, basic tier) · 8 GB RAM for the standard tier, GPU/Apple Silicon is faster",
-      "linux": "# Install uv and create a Python 3.12 environment\npip install uv\nuv venv .mineru --python 3.12\n# Activate the environment\nsource .mineru/bin/activate\n# Install MinerU\nuv pip install -U \"mineru>=4.0,<5\"\n# Convert a PDF straight to Markdown\nmineru-kit parse document.pdf -o document.md --tier standard\n# Or launch the web UI in your browser\nmineru-kit webui",
-      "mac": "# Install uv and create a Python 3.12 environment\npip install uv\nuv venv .mineru --python 3.12\n# Activate the environment\nsource .mineru/bin/activate\n# Install MinerU\nuv pip install -U \"mineru>=4.0,<5\"\n# Convert a PDF straight to Markdown\nmineru-kit parse document.pdf -o document.md --tier standard\n# Or launch the web UI in your browser\nmineru-kit webui",
-      "windows": "# Install uv and create a Python 3.12 environment\npip install uv\nuv venv .mineru --python 3.12\n# Activate the environment (PowerShell)\n.\\.mineru\\Scripts\\Activate.ps1\n# Install MinerU\nuv pip install -U \"mineru>=4.0,<5\"\n# Convert a PDF straight to Markdown\nmineru-kit parse document.pdf -o document.md --tier standard\n# Or launch the web UI in your browser\nmineru-kit webui",
+      "tagline": "Converts complex PDFs with tables, formulas and columns into clean Markdown, locally and with a web interface.",
+      "description": "MinerU reads PDFs and Office files and turns them into well-structured Markdown that you can pass straight to a language model. Tables, formulas, footnotes and multi-column layouts are preserved. Run `mineru-kit webui` to launch a web interface in your browser, where you see the PDF and the result side by side. The basic tier runs on an ordinary CPU; all you need is Python 3.11 to 3.14.",
+      "hardware": "CPU is enough (2 GB+ RAM, basic tier) · 8 GB RAM for the standard tier, faster with GPU/Apple Silicon",
+      "linux": "# Install uv and create a Python 3.12 environment\npip install uv\nuv venv .mineru --python 3.12\n# Activate the environment\nsource .mineru/bin/activate\n# Install MinerU\nuv pip install -U \"mineru>=4.0,<5\"\n# Convert a PDF straight to Markdown\nmineru-kit parse document.pdf -o document.md --tier standard\n# Or launch the web interface in your browser\nmineru-kit webui",
+      "mac": "# Install uv and create a Python 3.12 environment\npip install uv\nuv venv .mineru --python 3.12\n# Activate the environment\nsource .mineru/bin/activate\n# Install MinerU\nuv pip install -U \"mineru>=4.0,<5\"\n# Convert a PDF straight to Markdown\nmineru-kit parse document.pdf -o document.md --tier standard\n# Or launch the web interface in your browser\nmineru-kit webui",
+      "windows": "# Install uv and create a Python 3.12 environment\npip install uv\nuv venv .mineru --python 3.12\n# Activate the environment (PowerShell)\n.\\.mineru\\Scripts\\Activate.ps1\n# Install MinerU\nuv pip install -U \"mineru>=4.0,<5\"\n# Convert a PDF straight to Markdown\nmineru-kit parse document.pdf -o document.md --tier standard\n# Or launch the web interface in your browser\nmineru-kit webui",
       "category": "Documents",
       "guide": "https://tokenstrom.com/tools/mineru/"
     },
@@ -2350,6 +2350,72 @@
       "windows": "# Kein Befehl nötig (Beta, 64-Bit-Windows)\n# 1. Installer (EXE) laden: https://anarlog.so/download\n#    oder über den Microsoft Store: https://apps.microsoft.com/detail/XPDLN196NKSW10\n# 2. Installer starten und den Schritten folgen\n# 3. Anarlog öffnen und Zugriff auf Mikrofon und Systemton erlauben",
       "category": "Sprache zu Text",
       "guide": "https://tokenstrom.de/werkzeugkasten/anarlog/"
+    }
+  },
+  {
+    "id": "invoke",
+    "name": "Invoke (InvokeAI)",
+    "category": "bild",
+    "level": "beginner",
+    "license": "Apache 2.0 (models have their own licenses)",
+    "links": {
+      "website": "https://invoke.ai",
+      "github": "invoke-ai/InvokeAI"
+    },
+    "added": "2026-12-25",
+    "colab": false,
+    "en": {
+      "tagline": "A creative studio for AI images with a canvas, layers and a gallery – entirely on your own machine.",
+      "description": "Invoke generates images from text and lets you keep working on them on a canvas with layers, brushes and text, including PSD export. All you need is the launcher: it installs, updates and starts everything with a click, including the required Python. Projects are especially handy, saving your canvas, workflows and gallery together in a single file.",
+      "hardware": "GPU with 4 GB+ VRAM (SD 1.5), 8 GB for SDXL/Z-Image · Nvidia GTX 16xx or newer, AMD, Intel Arc · Mac with M1 or newer, 16 GB RAM recommended",
+      "linux": "# 1. Download the launcher (AppImage) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest.AppImage\n# 2. Mark it as executable in the file properties\n# 3. Double-click the AppImage to start it\n# 4. Click \"Install\" in the launcher and follow the steps\n# 5. Create the local administrator account when you first open it",
+      "mac": "# Apple Silicon only, macOS 14 or later\n# 1. Download the launcher (DMG) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest-arm64.dmg\n# 2. Open the DMG and drag the app into \"Applications\"\n# 3. Start the launcher, click \"Install\" and follow the steps\n# 4. Create the local administrator account when you first open it",
+      "windows": "# Windows 10 or later\n# 1. Download the launcher (EXE) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition.Setup.latest.exe\n# 2. Run the EXE – the launcher is installed and started\n# 3. Click \"Install\" in the launcher and follow the steps\n# 4. Create the local administrator account when you first open it\n# Caution: If you're upgrading from version 6, make a backup first; the database can't be downgraded",
+      "category": "Image generation",
+      "guide": "https://tokenstrom.com/tools/invoke/"
+    },
+    "de": {
+      "tagline": "Kreativstudio für KI-Bilder mit Leinwand, Ebenen und Galerie – komplett auf deinem Rechner.",
+      "description": "Invoke erzeugt Bilder aus Text und lässt dich sie auf einer Leinwand mit Ebenen, Pinseln und Text weiterbearbeiten, inklusive PSD-Export. Du brauchst nur den Launcher: Er installiert, aktualisiert und startet alles per Klick, auch das nötige Python. Besonders praktisch sind die Projekte, die Leinwand, Workflows und Galerie zusammen in einer Datei speichern.",
+      "hardware": "GPU ab 4 GB VRAM (SD 1.5), 8 GB für SDXL/Z-Image · Nvidia ab GTX 16xx, AMD, Intel Arc · Mac ab M1, 16 GB RAM empfohlen",
+      "linux": "# 1. Launcher (AppImage) im Browser herunterladen:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest.AppImage\n# 2. In den Dateieigenschaften als ausführbar markieren\n# 3. AppImage per Doppelklick starten\n# 4. Im Launcher auf \"Install\" klicken und den Schritten folgen\n# 5. Beim ersten Öffnen das lokale Administrator-Konto anlegen",
+      "mac": "# Nur Apple Silicon, ab macOS 14\n# 1. Launcher (DMG) im Browser herunterladen:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest-arm64.dmg\n# 2. DMG öffnen und die App in \"Programme\" ziehen\n# 3. Launcher starten, auf \"Install\" klicken und den Schritten folgen\n# 4. Beim ersten Öffnen das lokale Administrator-Konto anlegen",
+      "windows": "# Ab Windows 10\n# 1. Launcher (EXE) im Browser herunterladen:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition.Setup.latest.exe\n# 2. EXE ausführen – der Launcher wird installiert und gestartet\n# 3. Im Launcher auf \"Install\" klicken und den Schritten folgen\n# 4. Beim ersten Öffnen das lokale Administrator-Konto anlegen\n# Achtung: Bei einem Upgrade von Version 6 vorher ein Backup machen, die Datenbank lässt sich nicht zurückstufen",
+      "category": "Bilder erzeugen",
+      "guide": "https://tokenstrom.de/werkzeugkasten/invoke/"
+    }
+  },
+  {
+    "id": "krita-ai-diffusion",
+    "name": "Krita AI Diffusion",
+    "category": "bildtools",
+    "level": "intermediate",
+    "license": "GPL-3.0",
+    "links": {
+      "website": "https://docs.interstice.cloud/installation/",
+      "github": "Acly/krita-ai-diffusion"
+    },
+    "added": "2026-12-25",
+    "colab": false,
+    "en": {
+      "tagline": "AI plugin for the painting app Krita: remove objects, extend images and upscale them.",
+      "description": "Select an area of your image and let the AI fill, extend or replace it; you can also make changes with text instructions and upscale to 4K or 8K. You need Krita 6 and at least 10 GB of free disk space; the plugin sets up the local AI server itself. What makes it special: everything happens right inside a full-featured, free painting app with layers and selection tools.",
+      "hardware": "GPU with 6 GB+ VRAM recommended (Nvidia RTX 2060 or newer, AMD, Intel Arc with 8 GB+) · Mac with M1 or newer · CPU works but is very slow",
+      "linux": "# 1. Download Krita 6 as an AppImage (not Flatpak, where some packages can't be installed):\n# https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-x86_64.AppImage\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. Click \"Configure\" in the docker, choose the local server (Local Managed Server) and install it",
+      "mac": "# Runs locally on Apple Silicon only, macOS 14 or later\n# 1. Download and install Krita 6:\n# https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-signed.dmg\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. Click \"Configure\" in the docker, choose the local server (Local Managed Server) and install it",
+      "windows": "# 1. Download and install Krita 6 directly (not the Store or Steam version):\n# https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe\n# Note: The Krita team still considers version 6 more experimental than 5.3.5\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. Click \"Configure\" in the docker, choose the local server (Local Managed Server) and install it",
+      "category": "Image editing",
+      "guide": "https://tokenstrom.com/tools/krita-ai-diffusion/"
+    },
+    "de": {
+      "tagline": "KI-Plugin für das Malprogramm Krita: Objekte entfernen, Bilder erweitern und hochskalieren.",
+      "description": "Du markierst einen Bereich im Bild und lässt ihn von der KI füllen, erweitern oder austauschen; auch Änderungen per Textanweisung und Hochskalieren auf 4K oder 8K sind möglich. Du brauchst Krita 6 und mindestens 10 GB freien Speicherplatz, den lokalen KI-Server richtet das Plugin selbst ein. Das Besondere: Alles passiert direkt in einem vollwertigen, kostenlosen Malprogramm mit Ebenen und Auswahlwerkzeugen.",
+      "hardware": "GPU ab 6 GB VRAM empfohlen (Nvidia ab RTX 2060, AMD, Intel Arc ab 8 GB) · Mac ab M1 · CPU geht, ist aber sehr langsam",
+      "linux": "# 1. Krita 6 als AppImage laden (nicht Flatpak, dort lassen sich manche Pakete nicht installieren):\n# https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-x86_64.AppImage\n# 2. Plugin-ZIP herunterladen (nicht entpacken):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... und die ZIP auswählen\n# 4. Plugin aktivieren, Krita neu starten und ein Dokument anlegen oder öffnen\n# 5. Settings > Dockers > AI Image Generation einschalten\n# 6. Im Docker auf \"Configure\" klicken, den lokalen Server (Local Managed Server) wählen und installieren",
+      "mac": "# Lokal nur mit Apple Silicon, ab macOS 14\n# 1. Krita 6 herunterladen und installieren:\n# https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-signed.dmg\n# 2. Plugin-ZIP herunterladen (nicht entpacken):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... und die ZIP auswählen\n# 4. Plugin aktivieren, Krita neu starten und ein Dokument anlegen oder öffnen\n# 5. Settings > Dockers > AI Image Generation einschalten\n# 6. Im Docker auf \"Configure\" klicken, den lokalen Server (Local Managed Server) wählen und installieren",
+      "windows": "# 1. Krita 6 direkt herunterladen und installieren (nicht die Store- oder Steam-Version):\n# https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe\n# Hinweis: Das Krita-Team stuft Version 6 noch als experimenteller ein als 5.3.5\n# 2. Plugin-ZIP herunterladen (nicht entpacken):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... und die ZIP auswählen\n# 4. Plugin aktivieren, Krita neu starten und ein Dokument anlegen oder öffnen\n# 5. Settings > Dockers > AI Image Generation einschalten\n# 6. Im Docker auf \"Configure\" klicken, den lokalen Server (Local Managed Server) wählen und installieren",
+      "category": "Bilder bearbeiten",
+      "guide": "https://tokenstrom.de/werkzeugkasten/krita-ai-diffusion/"
     }
   }
 ]

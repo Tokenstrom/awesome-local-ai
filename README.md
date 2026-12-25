@@ -2,7 +2,7 @@
 
 [Deutsche Fassung](README.de.md)
 
-A curated list of 72 AI tools you can run on your own computer, each with install commands for Linux, macOS and Windows that you can copy and paste.
+A curated list of 74 AI tools you can run on your own computer, each with install commands for Linux, macOS and Windows that you can copy and paste.
 
 Chat, coding, images, video, speech and music. Everything here is free to use and runs locally; most of it is open source, and the license column tells you which is which. Each tool has a page with a short description, hardware needs and the commands to get it running. The list is maintained by [Tokenstrom](https://tokenstrom.com), where every tool also has a longer guide with use cases, tips and common pitfalls.
 
@@ -10,8 +10,8 @@ Chat, coding, images, video, speech and music. Everything here is free to use an
 
 - [Chat & Assistant](#chat--assistant) (32)
 - [Coding](#coding) (5)
-- [Image generation](#image-generation) (4)
-- [Image editing](#image-editing) (2)
+- [Image generation](#image-generation) (5)
+- [Image editing](#image-editing) (3)
 - [Video](#video) (7)
 - [Text to speech](#text-to-speech) (5)
 - [Speech to text](#speech-to-text) (11)
@@ -19,7 +19,7 @@ Chat, coding, images, video, speech and music. Everything here is free to use an
 - [Documents](#documents) (4)
 - [Try without installing](#try-without-installing)
 
-**Recently added:** [Anarlog](tools/anarlog.md) (added 2026-12-22), [ACE Music V1 Flash](tools/ace-music-v1-flash.md) (added 2026-12-18), [Hermes Agent](tools/hermes-agent.md) (added 2026-12-17), [HyperFrames](tools/hyperframes.md) (added 2026-12-15), [GenOffice](tools/genoffice.md) (added 2026-12-11), [Magnitude](tools/magnitude.md) (added 2026-12-09)
+**Recently added:** [Invoke (InvokeAI)](tools/invoke.md) (added 2026-12-25), [Krita AI Diffusion](tools/krita-ai-diffusion.md) (added 2026-12-25), [Anarlog](tools/anarlog.md) (added 2026-12-22), [ACE Music V1 Flash](tools/ace-music-v1-flash.md) (added 2026-12-18), [Hermes Agent](tools/hermes-agent.md) (added 2026-12-17), [HyperFrames](tools/hyperframes.md) (added 2026-12-15)
 
 ## Chat & Assistant
 
@@ -27,18 +27,18 @@ Local language models – your own ChatGPT, with no data leaving your machine.
 
 | Tool | What it does | Level | Hardware | License |
 |---|---|---|---|---|
-| [Ollama](tools/ollama.md) | The easiest way to run AI models like Gemma, Qwen or Llama locally. | Beginner | Runs on CPU, but a GPU is better. 8 GB VRAM: gemma4:e4b · 16–24 GB: qwen3.5:27b | MIT |
+| [Ollama](tools/ollama.md) | The easiest way to run AI models like Gemma, Qwen or Llama locally. | Beginner | CPU works, GPU is better. 8 GB VRAM: gemma4:e4b · 16–24 GB: qwen3.5:27b | MIT |
 | [Open WebUI](tools/open-webui.md) | An interface like ChatGPT – but for your local models. | Beginner | same as Ollama | Open WebUI License (BSD-3 with branding clause) |
 | [Jan](tools/jan.md) | Your own ChatGPT as an app – load models with a click, everything stays offline. | Beginner | 8 GB RAM for small models (3B), 16 GB for 7–8B · NVIDIA, AMD, and Apple graphics are supported | Apache-2.0 |
 | [KoboldCpp](tools/koboldcpp.md) | Launch a single file and chat locally – with image, speech and music features included. | Some experience | CPU is enough · GPU speeds things up considerably · Apple Silicon supported | AGPL-3.0 |
 | [Project NOMAD](tools/project-nomad.md) | Your own offline server with Wikipedia, maps and a local AI assistant, and it keeps running without any internet at all. | Some experience | Without AI: 4 GB RAM, 5–10 GB storage · with the AI Assistant: around 25 GB storage or more · recommended: 32 GB RAM and a GPU like the RTX 3060 | Apache-2.0 |
 | [Hob](tools/hob.md) | Desktop app for local AI: picks the right model for you, chats offline and works with PDFs and files. | Beginner | 8 GB RAM minimum (16 GB recommended, 32 GB+ for the best models) · 10–25 GB free storage · Mac with Apple silicon only | MIT |
-| [Unsloth Studio](tools/unsloth-studio.md) | A local interface that lets you not only run language models, but also fine-tune them on your own data | Some experience | CPU is enough for chatting (GGUF mode) · GPU needed for training (NVIDIA, AMD or Intel) | AGPL-3.0 (Studio interface), Apache 2.0 (Unsloth core) |
+| [Unsloth Studio](tools/unsloth-studio.md) | A local interface that lets you not only run language models but also fine-tune them on your own data | Some experience | CPU is enough for chatting (GGUF mode) · GPU needed for training (NVIDIA, AMD or Intel) | AGPL-3.0 (Studio interface), Apache 2.0 (Unsloth core) |
 | [LM Studio](tools/lm-studio.md) | A desktop app for local language models: find a model, download it and start chatting offline right away, no terminal required. | Beginner | 16 GB RAM recommended · Windows x64 with AVX2 or ARM, GPU with 4 GB+ VRAM recommended · Mac: Apple Silicon only (M1 or newer), macOS 14 or later · Linux x64/ARM64 as an AppImage | Proprietary, but free to use (LM Studio terms of use) |
 | [OpenClaw](tools/openclaw.md) | A personal AI agent on your own computer that you control through chat apps and that gets tasks done for you | Some experience | CPU is enough with a cloud model (your own API key) · GPU recommended for local models via Ollama | MIT |
-| [Local Deep Research](tools/local-deep-research.md) | Your own "Deep Research" AI: it searches the web and your documents and writes reports with sources – locally. | Some experience | CPU works (slowly) · GPU with 12–16 GB VRAM recommended for models like gpt-oss:20b | MIT |
+| [Local Deep Research](tools/local-deep-research.md) | Your own "Deep Research" AI: searches the web and your documents and writes reports with sources – locally. | Some experience | CPU is enough (slow) · GPU with 12–16 GB VRAM or more recommended for models like gpt-oss:20b | MIT |
 | [TextGen (formerly text-generation-webui)](tools/textgen.md) | A desktop app for local language models: unzip, double-click, chat – no installation, no cloud. | Beginner | CPU is enough for small models · GPU (NVIDIA/AMD/Vulkan) or Apple Silicon much faster | AGPL-3.0 |
-| [Nod](tools/nod-n8n.md) | An AI agent with its own computer: it gets things done for you on real websites and checks with you first. | Some experience | A regular PC is enough with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · a local LLM needs a powerful GPU | Apache-2.0 |
+| [Nod](tools/nod-n8n.md) | An AI agent with its own computer: it gets things done for you on real websites and asks first. | Some experience | An ordinary PC is enough with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · local LLM needs a powerful GPU | Apache-2.0 |
 | [llama.cpp](tools/llama-cpp.md) | The engine behind Ollama and LM Studio, ready to use directly, with a built-in browser chat UI. | Some experience | A CPU is enough for small models · large ones need a GPU or Apple Silicon with plenty of memory | MIT |
 | [Llama App (Hugging Face)](tools/llama-app.md) | The official desktop app for llama.cpp: pick a model, load it with one click and chat locally. | Beginner | CPU is enough for small models · 16 GB RAM or a GPU makes it much smoother | MIT (llama.cpp and Llama Windows) |
 | [Orkas](tools/orkas.md) | A desktop app with a whole AI team: a lead agent hands out tasks to 16 specialist agents | Some experience | CPU is enough (cloud model or external local model) · local models need 16 GB RAM or a GPU, depending on size | MIT |
@@ -82,6 +82,7 @@ Turn text into images: from quick sketches to photorealistic scenes.
 | [SDXL Turbo](tools/sdxl-turbo.md) | Images from text in under a second – perfect for a first taste in Colab. | Beginner | 8 GB VRAM or more, Colab T4 is enough | Stability AI Non-Commercial |
 | [Easy Diffusion](tools/easy-diffusion.md) | Generate images from text with a one-click installer – controlled from your browser, fully offline on your machine. | Beginner | CPU works (slowly) · NVIDIA/AMD GPU with 2 GB VRAM or more, or Apple M1–M4 · at least 8 GB RAM, 25 GB free disk space | MIT-like with usage restrictions (CreativeML Open RAIL-M) |
 | [Stability Matrix](tools/stability-matrix.md) | One app to install and manage ComfyUI, Forge, Fooocus and more – with a shared model library. | Beginner | Nvidia GPU with 6–8 GB+ VRAM recommended · Mac only with Apple Silicon · plenty of disk space for models | AGPL-3.0 (source code); prebuilt binaries under a separate EULA |
+| [Invoke (InvokeAI)](tools/invoke.md) | A creative studio for AI images with a canvas, layers and a gallery – entirely on your own machine. | Beginner | GPU with 4 GB+ VRAM (SD 1.5), 8 GB for SDXL/Z-Image · Nvidia GTX 16xx or newer, AMD, Intel Arc · Mac with M1 or newer, 16 GB RAM recommended | Apache 2.0 (models have their own licenses) |
 
 ## Image editing
 
@@ -91,6 +92,7 @@ Upscale, sharpen and remove backgrounds from photos – in one click.
 |---|---|---|---|---|
 | [Upscayl](tools/upscayl.md) | Upscale and sharpen photos with AI – as a regular desktop app. | Beginner | GPU with Vulkan support (almost any graphics card) | AGPL-3.0 |
 | [rembg](tools/rembg.md) | Automatically remove the background from photos. | Beginner | CPU is enough | MIT |
+| [Krita AI Diffusion](tools/krita-ai-diffusion.md) | AI plugin for the painting app Krita: remove objects, extend images and upscale them. | Some experience | GPU with 6 GB+ VRAM recommended (Nvidia RTX 2060 or newer, AMD, Intel Arc with 8 GB+) · Mac with M1 or newer · CPU works but is very slow | GPL-3.0 |
 
 ## Video
 
@@ -103,7 +105,7 @@ Generate short video clips from text or a still image.
 | [Phosphene](tools/phosphene.md) | Mac app for AI video with sound, images, voices and songs — runs fully offline once the models are downloaded. | Beginner | Apple Silicon Macs only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · about 40 GB free storage | MIT (app); models have their own licenses |
 | [MoneyPrinterTurbo](tools/moneyprinterturbo.md) | Type in a topic and get a finished short video with script, voiceover, subtitles and music. | Some experience | CPU is enough (at least 4 cores, 4 GB RAM) · no GPU required | MIT |
 | [AutoClip](tools/autoclip.md) | Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link. | Beginner | CPU is enough · GPU speeds up transcription and local models | MIT |
-| [FreeVideo](tools/freevideo.md) | Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM. | Beginner | NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB) | Apache 2.0 (code) · MiniMax H3 Community License (model, with usage restrictions) |
+| [FreeVideo](tools/freevideo.md) | Generate AI video clips with MiniMax H3 on your own machine, starting at just 8 GB of VRAM. | Beginner | NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple Silicon (preview build, tested with 24 GB) | Apache 2.0 (code) · MiniMax H3 Community License (model, with usage restrictions) |
 | [HyperFrames](tools/hyperframes.md) | HeyGen's open-source video toolkit: your AI agent builds clips in HTML, and you render them locally as MP4. | Advanced | A CPU is enough · requires Node.js 22.19+ and FFmpeg | Apache-2.0 |
 
 ## Text to speech
@@ -115,7 +117,7 @@ Natural-sounding voices that read text aloud, including in German.
 | [Piper](tools/piper.md) | Fast, natural-sounding text-to-speech voices – including German, no graphics card needed. | Beginner | CPU is enough | GPL-3.0 |
 | [Chatterbox](tools/chatterbox.md) | Expressive voices in 23 languages – and voice cloning from just a few seconds of audio. | Some experience | NVIDIA GPU recommended, Colab T4 is enough | MIT |
 | [Voicebox](tools/voicebox.md) | A local AI voice studio: clone voices, have text read aloud and dictate, all without the cloud | Some experience | CPU is enough (e.g. with Kokoro) · GPU or Apple Silicon is much faster | MIT |
-| [VoiceStudio](tools/voicestudio.md) | A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own computer | Beginner | CPU is enough (slower) · NVIDIA GPU or Apple Silicon (M-series chip) much faster | AGPL-3.0 (app), models under their own licenses |
+| [VoiceStudio](tools/voicestudio.md) | A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own machine | Beginner | CPU is enough (slower) · NVIDIA GPU or Apple Silicon (M-series chip) much faster | AGPL-3.0 (app), models under their own licenses |
 | [Yovoice](tools/yovoice.md) | Offline voice studio: read text aloud, clone voices and even generate songs – no cloud, no per-character fees | Beginner | CPU is enough (Linux uses CPU by default, Vulkan GPU optional) · Mac with Apple Silicon via Metal · NVIDIA GPU on Windows much faster · Song model approx. 10 GB | Apache-2.0 (some models have their own license) |
 
 ## Speech to text
@@ -127,7 +129,7 @@ Automatically transcribe voice recordings, interviews and videos.
 | [Buzz](tools/buzz.md) | Transcribe audio and video with a click – as a regular desktop app. | Beginner | CPU is enough, GPU is faster | MIT |
 | [Handy](tools/handy.md) | Dictate instead of typing – press a key, speak, and the text lands in any app. | Beginner | CPU is enough (Parakeet V3), faster with a GPU · models 0.5–1.6 GB | MIT |
 | [faster-whisper](tools/faster-whisper.md) | Speech recognition with Whisper – up to four times faster, for your own scripts. | Some experience | CPU works (int8), NVIDIA GPU is much faster | MIT |
-| [OpenWhispr](tools/openwhispr.md) | Dictation app for every OS: press a shortcut, speak, and the text lands right in the active app. | Beginner | CPU is enough · a GPU or Apple Silicon speeds up local transcription | MIT |
+| [OpenWhispr](tools/openwhispr.md) | A dictation app for every OS: hit a hotkey, speak, and your text lands right in the active app. | Beginner | CPU is enough · a GPU or Apple Silicon speeds up local recognition | MIT |
 | [Hex](tools/hex-diktat.md) | Local dictation: hold a key, speak, let go – and the text lands right in whatever app you're using. | Beginner | CPU is enough · Mac: Apple Silicon only | MIT |
 | [Yogurt](tools/yogurt.md) | A desktop app that records, transcribes and summarizes your video calls locally – no cloud, no subscription. | Beginner | at least 8 GB RAM · Mac with Apple Silicon only (macOS 14.4+) · about 20 GB free disk space for the models | MIT |
 | [Meetily](tools/meetily.md) | A meeting assistant that records your calls, transcribes them locally and writes you a summary | Beginner | CPU is enough (Windows: x64 with AVX2) · Apple Silicon or a GPU makes it faster | MIT |
@@ -153,7 +155,7 @@ Turn PDFs and Office files into clean text for AI.
 |---|---|---|---|---|
 | [Docling](tools/docling.md) | Turn PDFs, Word files and PowerPoint decks into clean Markdown, tables included. | Beginner | CPU is enough | MIT |
 | [LiteParse](tools/liteparse.md) | Turns PDFs, scans and Office files into clean, AI-ready text or Markdown – fast and fully local | Some experience | CPU is enough, no GPU needed · OCRia-nano models around 60–75 MB | Apache 2.0 (software) · OCRia-nano models: modified Open RAIL-M (free for personal use and small businesses) |
-| [MinerU](tools/mineru.md) | Converts complex PDFs with tables, formulas and columns into clean Markdown – locally, with a web UI. | Some experience | CPU is enough (2 GB RAM or more, basic tier) · 8 GB RAM for the standard tier, GPU/Apple Silicon is faster | MinerU Open Source License (Apache 2.0 with additional terms) |
+| [MinerU](tools/mineru.md) | Converts complex PDFs with tables, formulas and columns into clean Markdown, locally and with a web interface. | Some experience | CPU is enough (2 GB+ RAM, basic tier) · 8 GB RAM for the standard tier, faster with GPU/Apple Silicon | MinerU Open Source License (Apache 2.0 with additional terms) |
 | [GenOffice](tools/genoffice.md) | Free office suite with a built-in AI assistant for Word, Excel, PowerPoint and PDF that also works with local models. | Beginner | CPU is enough · for local AI you also need a model server like Ollama | Apache-2.0 (ee/ folder under an Enterprise license) |
 
 ## Try without installing

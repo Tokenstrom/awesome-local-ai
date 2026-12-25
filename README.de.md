@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Eine kuratierte Liste von 72 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
+Eine kuratierte Liste von 74 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
 
 Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar und läuft lokal; das meiste ist Open Source, die Lizenzspalte zeigt, was was ist. Zu jedem Tool gibt es eine Seite mit Kurzbeschreibung, Hardwarebedarf und den Befehlen zum Starten. Gepflegt wird die Liste von [Tokenstrom](https://tokenstrom.de). Dort hat jedes Tool zusätzlich eine längere Anleitung mit Anwendungen, Tipps und typischen Stolpersteinen.
 
@@ -10,8 +10,8 @@ Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar
 
 - [Chat & Assistent](#chat--assistent) (32)
 - [Coding](#coding) (5)
-- [Bilder erzeugen](#bilder-erzeugen) (4)
-- [Bilder bearbeiten](#bilder-bearbeiten) (2)
+- [Bilder erzeugen](#bilder-erzeugen) (5)
+- [Bilder bearbeiten](#bilder-bearbeiten) (3)
 - [Video](#video) (7)
 - [Text zu Sprache](#text-zu-sprache) (5)
 - [Sprache zu Text](#sprache-zu-text) (11)
@@ -19,7 +19,7 @@ Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar
 - [Dokumente](#dokumente) (4)
 - [Ohne Installation ausprobieren](#ohne-installation-ausprobieren)
 
-**Neu dabei:** [Anarlog](de/anarlog.md) (seit 2026-12-22), [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18), [Hermes Agent](de/hermes-agent.md) (seit 2026-12-17), [HyperFrames](de/hyperframes.md) (seit 2026-12-15), [GenOffice](de/genoffice.md) (seit 2026-12-11), [Magnitude](de/magnitude.md) (seit 2026-12-09)
+**Neu dabei:** [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25), [Krita AI Diffusion](de/krita-ai-diffusion.md) (seit 2026-12-25), [Anarlog](de/anarlog.md) (seit 2026-12-22), [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18), [Hermes Agent](de/hermes-agent.md) (seit 2026-12-17), [HyperFrames](de/hyperframes.md) (seit 2026-12-15)
 
 ## Chat & Assistent
 
@@ -82,6 +82,7 @@ Aus Text werden Bilder: von schnellen Skizzen bis zu fotorealistischen Szenen.
 | [SDXL Turbo](de/sdxl-turbo.md) | Bilder aus Text in unter einer Sekunde – perfekt zum Reinschnuppern in Colab. | Einsteiger | ab 8 GB VRAM, Colab T4 reicht | Stability AI Non-Commercial |
 | [Easy Diffusion](de/easy-diffusion.md) | Bilder aus Text per Ein-Klick-Installer erzeugen – im Browser bedienbar, komplett offline auf deinem Rechner. | Einsteiger | CPU reicht (langsam) · NVIDIA/AMD-GPU ab 2 GB VRAM oder Apple M1–M4 · mind. 8 GB RAM, 25 GB frei | MIT-ähnlich mit Nutzungsbeschränkungen (CreativeML Open RAIL-M) |
 | [Stability Matrix](de/stability-matrix.md) | Ein Programm installiert und verwaltet ComfyUI, Forge, Fooocus & Co. – samt gemeinsamer Modell-Bibliothek. | Einsteiger | Nvidia-GPU ab 6–8 GB VRAM empfohlen · Mac nur mit Apple Silicon · viel Speicherplatz für Modelle | AGPL-3.0 (Quellcode); fertige Programmdateien unter eigener EULA |
+| [Invoke (InvokeAI)](de/invoke.md) | Kreativstudio für KI-Bilder mit Leinwand, Ebenen und Galerie – komplett auf deinem Rechner. | Einsteiger | GPU ab 4 GB VRAM (SD 1.5), 8 GB für SDXL/Z-Image · Nvidia ab GTX 16xx, AMD, Intel Arc · Mac ab M1, 16 GB RAM empfohlen | Apache 2.0 (Modelle haben eigene Lizenzen) |
 
 ## Bilder bearbeiten
 
@@ -91,6 +92,7 @@ Fotos hochskalieren, schärfen und freistellen – mit einem Klick.
 |---|---|---|---|---|
 | [Upscayl](de/upscayl.md) | Fotos per KI hochskalieren und schärfen – als normale App. | Einsteiger | GPU mit Vulkan-Unterstützung (fast jede Grafikkarte) | AGPL-3.0 |
 | [rembg](de/rembg.md) | Hintergrund von Fotos automatisch entfernen. | Einsteiger | CPU reicht | MIT |
+| [Krita AI Diffusion](de/krita-ai-diffusion.md) | KI-Plugin für das Malprogramm Krita: Objekte entfernen, Bilder erweitern und hochskalieren. | Etwas Erfahrung | GPU ab 6 GB VRAM empfohlen (Nvidia ab RTX 2060, AMD, Intel Arc ab 8 GB) · Mac ab M1 · CPU geht, ist aber sehr langsam | GPL-3.0 |
 
 ## Video
 

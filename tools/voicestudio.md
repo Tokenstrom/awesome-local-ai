@@ -1,8 +1,8 @@
 # VoiceStudio
 
-**A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own computer**
+**A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own machine**
 
-VoiceStudio combines text to speech, voice cloning and design, video dubbing, dictation, transcription and audiobook creation in one desktop app. The project says it supports 646 languages, including English and German. You download the models in the built-in Model Manager, which also shows you each model's license. The app works without an account. Pro and cloud features are optional and cost extra, but you don't need them for local use.
+VoiceStudio combines text-to-speech, voice cloning and voice design, video dubbing, dictation, transcription and audiobook creation in one desktop app. According to the project, it supports 646 languages, including German. You download the models in the built-in Model Manager, which also shows you each model's license. The app works without an account. Pro and cloud features are optional and cost extra, but you don't need them for local use.
 
 - **Level:** Beginner
 - **Hardware:** CPU is enough (slower) · NVIDIA GPU or Apple Silicon (M-series chip) much faster

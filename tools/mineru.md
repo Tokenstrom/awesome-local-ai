@@ -1,11 +1,11 @@
 # MinerU
 
-**Converts complex PDFs with tables, formulas and columns into clean Markdown – locally, with a web UI.**
+**Converts complex PDFs with tables, formulas and columns into clean Markdown, locally and with a web interface.**
 
-MinerU extracts PDFs and Office files and turns them into well-structured Markdown you can pass straight to a language model. Tables, formulas, footnotes and multi-column layouts are preserved. Run `mineru-kit webui` to launch a browser-based interface that shows the PDF and the result side by side. The basic tier already runs on a regular CPU – all you need is Python 3.11 to 3.14.
+MinerU reads PDFs and Office files and turns them into well-structured Markdown that you can pass straight to a language model. Tables, formulas, footnotes and multi-column layouts are preserved. Run `mineru-kit webui` to launch a web interface in your browser, where you see the PDF and the result side by side. The basic tier runs on an ordinary CPU; all you need is Python 3.11 to 3.14.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough (2 GB RAM or more, basic tier) · 8 GB RAM for the standard tier, GPU/Apple Silicon is faster
+- **Hardware:** CPU is enough (2 GB+ RAM, basic tier) · 8 GB RAM for the standard tier, faster with GPU/Apple Silicon
 - **License:** MinerU Open Source License (Apache 2.0 with additional terms)
 - **Links:** [GitHub](https://github.com/opendatalab/MinerU)
 
@@ -23,7 +23,7 @@ source .mineru/bin/activate
 uv pip install -U "mineru>=4.0,<5"
 # Convert a PDF straight to Markdown
 mineru-kit parse document.pdf -o document.md --tier standard
-# Or launch the web UI in your browser
+# Or launch the web interface in your browser
 mineru-kit webui
 ```
 
@@ -39,7 +39,7 @@ source .mineru/bin/activate
 uv pip install -U "mineru>=4.0,<5"
 # Convert a PDF straight to Markdown
 mineru-kit parse document.pdf -o document.md --tier standard
-# Or launch the web UI in your browser
+# Or launch the web interface in your browser
 mineru-kit webui
 ```
 
@@ -55,7 +55,7 @@ uv venv .mineru --python 3.12
 uv pip install -U "mineru>=4.0,<5"
 # Convert a PDF straight to Markdown
 mineru-kit parse document.pdf -o document.md --tier standard
-# Or launch the web UI in your browser
+# Or launch the web interface in your browser
 mineru-kit webui
 ```
 

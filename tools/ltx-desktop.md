@@ -18,7 +18,7 @@ LTX Desktop is the official desktop app for the open LTX video models. The defau
 #    x64: LTX-Desktop-x86_64.AppImage or LTX-Desktop-amd64.deb
 #    ARM: LTX-Desktop-arm64.AppImage or LTX-Desktop-arm64.deb
 # 2. Launch it. On the setup screen, sign in to Hugging Face and download the model (LTX 2.5 Fast)
-# Requirement: Ubuntu 22.04+ or similar with an NVIDIA driver
+# Requirement: Ubuntu 22.04+ or similar with NVIDIA driver
 ```
 
 ### macOS
@@ -26,7 +26,7 @@ LTX Desktop is the official desktop app for the open LTX video models. The defau
 ```bash
 # 1. Download LTX-Desktop-arm64.dmg from https://github.com/Lightricks/LTX-Desktop/releases/latest
 # 2. Install and launch the app, sign in to Hugging Face during setup and download the model
-# Note: Local generation requires macOS 26 or later and Apple Silicon; 32 GB is limited to 540p/5 s, below 24 GB only via the (paid) API
+# Note: Local generation requires macOS 26 or later and Apple Silicon; with 32 GB only 540p/5 s, below 24 GB only via the (paid) API
 ```
 
 ### Windows
