@@ -1,11 +1,11 @@
 # Invoke (InvokeAI)
 
-**A creative studio for AI images with a canvas, layers and a gallery – entirely on your own machine.**
+**A creative studio for AI images with a canvas, layers and a gallery – entirely on your computer.**
 
-Invoke generates images from text and lets you keep working on them on a canvas with layers, brushes and text, including PSD export. All you need is the launcher: it installs, updates and starts everything with a click, including the required Python. Projects are especially handy, saving your canvas, workflows and gallery together in a single file.
+Invoke generates images from text and lets you keep working on them on a canvas with layers, brushes and text, including PSD export. All you need is the launcher: It installs, updates and starts everything with a click, including the required Python. Projects are especially handy, saving the canvas, workflows and gallery together in one file.
 
 - **Level:** Beginner
-- **Hardware:** GPU with 4 GB+ VRAM (SD 1.5), 8 GB for SDXL/Z-Image · Nvidia GTX 16xx or newer, AMD, Intel Arc · Mac with M1 or newer, 16 GB RAM recommended
+- **Hardware:** GPU with 4 GB+ VRAM (SD 1.5), 8 GB for SDXL/Z-Image · Nvidia GTX 16xx or later, AMD, Intel Arc · Mac with M1 or later, 16 GB RAM recommended
 - **License:** Apache 2.0 (models have their own licenses)
 - **Links:** [Website](https://invoke.ai) · [GitHub](https://github.com/invoke-ai/InvokeAI)
 
@@ -42,7 +42,7 @@ Invoke generates images from text and lets you keep working on them on a canvas 
 # 2. Run the EXE – the launcher is installed and started
 # 3. Click "Install" in the launcher and follow the steps
 # 4. Create the local administrator account when you first open it
-# Caution: If you're upgrading from version 6, make a backup first; the database can't be downgraded
+# Warning: Make a backup before upgrading from version 6, as the database can't be downgraded
 ```
 
 Full guide with use cases, tips and common pitfalls: https://tokenstrom.com/tools/invoke/

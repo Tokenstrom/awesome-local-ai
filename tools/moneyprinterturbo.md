@@ -1,11 +1,11 @@
 # MoneyPrinterTurbo
 
-**Type in a topic and get a finished short video with script, voiceover, subtitles and music.**
+**Enter a topic and get a finished short video with script, voice, subtitles and music.**
 
-You type in a topic or keyword, and MoneyPrinterTurbo handles the rest in your browser: an AI writes the script, the tool finds matching stock footage on Pexels or Pixabay, reads the text aloud with Edge TTS (no API key needed) and assembles everything into vertical or landscape clips with subtitles and background music. For the script you need a language model: either an API key from a cloud provider or a fully local setup via Ollama. For the stock footage, grab a free Pexels or Pixabay key and enter it in the basic settings of the interface.
+Type in a topic or keyword, and MoneyPrinterTurbo handles the rest in your browser: it has an AI write the script, finds matching stock footage on Pexels or Pixabay, voices the text with Edge TTS (no API key needed) and combines everything with subtitles and background music into portrait or landscape clips. You need a language model for the script: either an API key from a cloud provider or a fully local setup via Ollama. For the stock footage, get a free Pexels or Pixabay key and enter it in the interface's basic settings.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough (at least 4 cores, 4 GB RAM) · no GPU required
+- **Hardware:** CPU is enough (at least 4 cores, 4 GB RAM) · no GPU needed
 - **License:** MIT
 - **Links:** [GitHub](https://github.com/harry0703/MoneyPrinterTurbo)
 
@@ -44,12 +44,12 @@ sh webui.sh
 ### Windows
 
 ```powershell
-# Easiest option: download the .7z package under "Assets" in the latest release (not the source code ZIP)
+# Easiest option: download the .7z package under "Assets" from the latest release (not the source code ZIP)
 # https://github.com/harry0703/MoneyPrinterTurbo/releases
 # Extract it to a path without spaces, special characters or Chinese characters
 # Run update.bat once, then launch start.bat
 
-# Alternatively, set it up manually with uv (PowerShell):
+# Or install manually with uv (PowerShell):
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 git clone https://github.com/harry0703/MoneyPrinterTurbo.git
 cd MoneyPrinterTurbo

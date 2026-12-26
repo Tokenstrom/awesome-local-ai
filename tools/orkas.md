@@ -1,11 +1,11 @@
 # Orkas
 
-**A desktop app with a whole AI team: a lead agent hands out tasks to 16 specialist agents**
+**Desktop app with an entire AI team: a lead agent hands out tasks to 16 specialist agents**
 
-In Orkas, a Commander agent directs 16 built-in specialist agents that handle things like research, writing and automation. It can also bring in coding agents such as Claude Code or Codex. The packaged app includes 500 starter credits for Orkas's own model. You can also use your own API keys or connect local models from Ollama or LM Studio. Go to Settings → Models → Chat → Add model → Custom, then enter an OpenAI-compatible URL. If you build Orkas from source and use a local model, it runs completely offline.
+In Orkas, a Commander agent directs 16 built-in specialist agents for things like research, writing or automation. If you like, it can also bring in coding agents such as Claude Code or Codex. The ready-made app comes with 500 starter credits for Orkas's own model. You can also use your own API keys or connect local models from Ollama or LM Studio: go to Settings → Models → Chat → Add model → Custom, then enter an OpenAI-compatible address. The version built from source can even run completely offline with a local model.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough (cloud model or external local model) · local models need 16 GB RAM or a GPU, depending on size
+- **Hardware:** CPU is enough (cloud model or external local model) · for local models, 16 GB RAM or a GPU depending on size
 - **License:** MIT
 - **Links:** [Website](https://orkas.ai) · [GitHub](https://github.com/Orkas-AI/Orkas)
 
@@ -19,16 +19,16 @@ In Orkas, a Commander agent directs 16 built-in specialist agents that handle th
 git clone https://github.com/Orkas-AI/Orkas.git
 cd Orkas
 ./run.sh
-# If native dependencies throw errors:
+# If you get errors with native dependencies:
 npm run native:repair
 ```
 
 ### macOS
 
 ```bash
-# Recommended: download and install the packaged app (macOS 12+, Apple Silicon and Intel) from
+# Recommended: download and install the ready-made app (macOS 12+, Apple Silicon and Intel) from
 # https://orkas.ai/download/
-# Alternatively, build from source (requires Node.js 22.12+):
+# Or run it from source (requires Node.js 22.12+):
 git clone https://github.com/Orkas-AI/Orkas.git
 cd Orkas
 ./run.sh
@@ -37,8 +37,8 @@ cd Orkas
 ### Windows
 
 ```powershell
-# Recommended: download the installer (Windows 10+) from https://orkas.ai/download/
-# Alternatively, build from source (requires Git and Node.js 22.12+):
+# Recommended: download the ready-made installer (Windows 10+) from https://orkas.ai/download/
+# Or run it from source (requires Git and Node.js 22.12+):
 git clone https://github.com/Orkas-AI/Orkas.git
 cd Orkas
 .\run.cmd

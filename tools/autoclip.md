@@ -1,8 +1,8 @@
 # AutoClip
 
-**Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link.**
+**Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, all from a link.**
 
-Paste in a video link, pick a platform (TikTok, Reels, YouTube Shorts and more) and get up to ten scored clips, complete with subtitles, thumbnail, title, description and hashtags. Cutting and rendering happen on your machine. Whisper can create the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux it runs via Docker.
+Paste a video link, choose your platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. Each comes with subtitles, a thumbnail, a title, a description and hashtags. Editing and rendering happen on your computer. Whisper can create the subtitles locally, and if you prefer, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux, it runs via Docker.
 
 - **Level:** Beginner
 - **Hardware:** CPU is enough · GPU speeds up transcription and local models
@@ -22,7 +22,7 @@ mkdir -p data logs uploads
 docker compose up -d --build
 # Then open in your browser: http://localhost:3000
 
-# Only if you get permission errors on the folders:
+# Only if you get permission errors for the folders:
 docker compose run --rm --no-deps --user root --entrypoint sh autoclip -c 'chown -R autoclip:autoclip /app/data /app/logs /app/uploads'
 docker compose up -d
 ```
@@ -32,7 +32,7 @@ docker compose up -d
 ```bash
 # Apple Silicon: download the .dmg from the latest release and install it
 # https://github.com/zhouxiaoka/autoclip/releases/latest
-# If Gatekeeper blocks it: System Settings → Privacy & Security → "Open Anyway"
+# If Gatekeeper blocks it: System Settings → Privacy & Security → “Open Anyway”
 
 # Intel Macs: run it via Docker
 git clone https://github.com/zhouxiaoka/autoclip.git
@@ -46,9 +46,9 @@ docker compose up -d --build
 ### Windows
 
 ```powershell
-# Windows 10/11 (x64): download the "-setup.exe" file from the latest release and run it
+# Windows 10/11 (x64): download and run the “-setup.exe” file from the latest release
 # https://github.com/zhouxiaoka/autoclip/releases/latest
-# If SmartScreen appears: "More info" → "Run anyway"
+# If SmartScreen appears: “More info” → “Run anyway”
 # Python and FFmpeg are already included in the installer
 ```
 

@@ -1,8 +1,8 @@
 # T3 Code
 
-**One interface for your coding agents: drive Claude Code, Codex, OpenCode and more from a single window.**
+**One interface for all your coding agents: run Claude Code, Codex, OpenCode and more from a single window.**
 
-T3 Code is a graphical interface for AI coding agents running on your computer. It comes as a desktop app, web app and mobile app. You need at least one supported agent: OpenCode is free, while Claude Code, Codex and Cursor require their own accounts. Instead of the terminal, you work with chats, projects and changes in a clean view. The project is still very young, so expect bugs.
+T3 Code is a graphical interface for AI coding agents that run on your machine. It's available as a desktop app, web app and mobile app. You need at least one supported agent: OpenCode lets you do that for free, while Claude Code, Codex and Cursor each require their own account. Instead of working in the terminal, you get chats, projects and changes in one tidy view. The project is still very young, so expect bugs.
 
 - **Level:** Some experience
 - **Hardware:** CPU is enough · the connected agent does the heavy lifting
@@ -14,13 +14,13 @@ T3 Code is a graphical interface for AI coding agents running on your computer. 
 ### Linux
 
 ```bash
-# First set up at least one agent, e.g. install OpenCode and then:
+# Set up at least one agent first, e.g. install OpenCode and then run:
 opencode auth login
 
 # Install T3 Code via the install script
 curl -fsSL https://t3.codes/install.sh | sh
 
-# Alternative for Debian/Ubuntu: download the .deb from the GitHub releases, then:
+# Alternative for Debian/Ubuntu: download the .deb from GitHub Releases, then:
 sudo apt install ./T3-Code-*.deb
 
 # Alternative for Arch Linux (AUR)
@@ -33,7 +33,7 @@ t3
 ### macOS
 
 ```bash
-# First set up at least one agent, e.g. install OpenCode and then:
+# Set up at least one agent first, e.g. install OpenCode and then run:
 opencode auth login
 
 # Install the desktop app via Homebrew
@@ -49,7 +49,7 @@ t3
 ### Windows
 
 ```powershell
-# First set up at least one agent, e.g. install OpenCode and then:
+# Set up at least one agent first, e.g. install OpenCode and then run:
 opencode auth login
 
 # Install the desktop app via winget
