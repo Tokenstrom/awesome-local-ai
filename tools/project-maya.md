@@ -2,7 +2,7 @@
 
 **Runs huge open language models like GLM-5.3-Flash on a single gaming graphics card – with chat in your browser.**
 
-Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, watch a live view of your hardware and can connect other programs through an OpenAI- or Anthropic-compatible API.
+Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, where you also get a live hardware display, and you can connect other programs through an OpenAI- or Anthropic-compatible API.
 
 - **Level:** Advanced
 - **Hardware:** NVIDIA RTX 20 or newer (or some AMD cards with ROCm 7) · at least 32 GB RAM, ideally 88 GB+ of RAM and VRAM combined · fast NVMe SSD with 75–470 GB free
@@ -21,7 +21,7 @@ git clone https://github.com/mw00/project-maya.git && cd project-maya
 ./setup.sh
 # Then open in your browser: http://127.0.0.1:8080
 
-# Optional: improves PDF reading
+# Optional: reads PDFs better
 sudo apt install poppler-utils
 ```
 
