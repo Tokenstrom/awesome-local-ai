@@ -2,10 +2,10 @@
 
 **A local interface that lets you not only run language models but also fine-tune them on your own data**
 
-Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also provides an OpenAI-compatible API that lets other programs use your local models.
+Unsloth Studio is the web interface for the popular Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. All you need is a computer with a graphics card. Studio also provides an OpenAI-compatible API that lets other programs use your local models.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough for chatting (GGUF mode) · GPU needed for training (NVIDIA, AMD or Intel)
+- **Hardware:** CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel)
 - **License:** AGPL-3.0 (Studio interface), Apache 2.0 (Unsloth core)
 - **Links:** [Website](https://unsloth.ai) · [GitHub](https://github.com/unslothai/unsloth)
 
@@ -14,23 +14,23 @@ Unsloth Studio is the web interface of the well-known Unsloth project. Use it to
 ### Linux
 
 ```bash
-# Run the official install script (also works under WSL)
+# Run the official install script (also works in WSL)
 curl -fsSL https://unsloth.ai/install.sh | sh
 
-# Start Studio, then open the displayed address in your browser
+# Start Studio, then open the address shown in your browser
 unsloth studio
 ```
 
 ### macOS
 
 ```bash
-# Install via the install script
+# Install using the install script
 curl -fsSL https://unsloth.ai/install.sh | sh
 
 # Start Studio
 unsloth studio
 
-# Alternative: install as an app via Homebrew
+# Alternative: install it as an app via Homebrew
 # brew install --cask unsloth
 ```
 
@@ -40,7 +40,7 @@ unsloth studio
 # Run in PowerShell: installs Unsloth
 irm https://unsloth.ai/install.ps1 | iex
 
-# Start Studio, then open the displayed address in your browser
+# Start Studio, then open the address shown in your browser
 unsloth studio
 ```
 
