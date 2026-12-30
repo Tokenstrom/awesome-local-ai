@@ -2,10 +2,10 @@
 
 **Turns complex PDFs with tables, formulas and columns into clean Markdown, locally and with a web interface.**
 
-MinerU extracts content from PDFs and Office files and turns it into well-structured Markdown you can feed straight to a language model. Tables, formulas, footnotes and multi-column layouts stay intact. Run `mineru-kit webui` to open a web interface in your browser that shows the PDF and the result side by side. The basic tier runs on an ordinary CPU, and all you need is Python 3.11 to 3.14.
+MinerU reads PDFs and Office files and turns them into well-structured Markdown you can feed straight to a language model. Tables, formulas, footnotes and multi-column layouts are preserved. Run `mineru-kit webui` to open a web interface in your browser that shows the PDF and the result side by side. The basic tier runs on an ordinary CPU, and all you need is Python 3.11 to 3.14.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough (from 2 GB RAM, basic tier) · 8 GB RAM for the standard tier, faster with GPU/Apple Silicon
+- **Hardware:** CPU is enough (from 2 GB RAM, basic tier) · 8 GB RAM for the standard tier, faster with a GPU/Apple Silicon
 - **License:** MinerU Open Source License (Apache 2.0 with additional terms)
 - **Links:** [GitHub](https://github.com/opendatalab/MinerU)
 

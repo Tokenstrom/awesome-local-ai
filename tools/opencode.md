@@ -2,11 +2,11 @@
 
 **The most popular open coding agent: plans, writes and tests code right inside your project.**
 
-OpenCode works in your terminal like a colleague: it reads your project, runs commands, edits files and explains what it's doing. Pair it with a local model via Ollama and it costs nothing, and your code stays on your machine – but you can plug in cloud models too.
-To run it locally, you need Ollama installed. If tool calls don't work, raise the context length in Ollama to 32k (Ollama app → Settings → Context length).
+OpenCode works in your terminal like a colleague: it reads your project, runs commands, edits files and explains what it's doing. With a local model via Ollama it costs nothing and your code stays on your machine, but you can plug in cloud models too.
+To run it locally, you need Ollama installed. If tool calls fail, raise the context length in Ollama to 32k (Ollama app → Settings → Context length).
 
 - **Level:** Some experience
-- **Hardware:** qwen3-coder:30b needs about 20 GB of (V)RAM · cloud models run on any computer
+- **Hardware:** qwen3-coder:30b needs about 20 GB of (V)RAM · Cloud models work on any computer
 - **License:** MIT
 - **Links:** [Website](https://opencode.ai) · [GitHub](https://github.com/anomalyco/opencode)
 
@@ -16,7 +16,7 @@ To run it locally, you need Ollama installed. If tool calls don't work, raise th
 
 ```bash
 curl -fsSL https://opencode.ai/install | bash
-export PATH="$HOME/.opencode/bin:$PATH"    # applied automatically in every new terminal from now on
+export PATH="$HOME/.opencode/bin:$PATH"    # applies automatically from your next terminal session
 ollama pull qwen3-coder:30b
 # Add Ollama as a provider (overwrites any existing global OpenCode config):
 mkdir -p ~/.config/opencode && cat > ~/.config/opencode/opencode.json <<'EOF'
@@ -40,7 +40,7 @@ cd your-project && opencode
 
 ```bash
 curl -fsSL https://opencode.ai/install | bash
-export PATH="$HOME/.opencode/bin:$PATH"    # applied automatically in every new terminal from now on
+export PATH="$HOME/.opencode/bin:$PATH"    # applies automatically from your next terminal session
 ollama pull qwen3-coder:30b
 # Add Ollama as a provider (overwrites any existing global OpenCode config):
 mkdir -p ~/.config/opencode && cat > ~/.config/opencode/opencode.json <<'EOF'

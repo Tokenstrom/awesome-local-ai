@@ -2,7 +2,7 @@
 
 **Desktop app for local language models with built-in model search, an image and audio studio, and one-click agent launch**
 
-Atomic Chat lets you download open models like Qwen, Gemma, Llama or Mistral straight from Hugging Face and chat privately on your own computer. It supports GGUF and MLX. The app comes with more than a dozen inference engines, including llama.cpp, MLX and vLLM. You also get an OpenAI-compatible API on localhost, MCP support and coding agents like OpenCode that you can launch with one click. You can optionally add cloud providers with your own key.
+Atomic Chat lets you download open models like Qwen, Gemma, Llama or Mistral straight from Hugging Face and chat privately on your own computer. It supports GGUF and MLX. The app comes with more than a dozen inference engines, including llama.cpp, MLX and vLLM. You also get an OpenAI-compatible API on localhost, MCP support and coding agents like OpenCode that you can launch with a click. Cloud providers are optional and use your own key.
 
 - **Level:** Beginner
 - **Hardware:** CPU is enough for small models · 8 GB RAM for 3B, 16 GB for 7B, 32 GB for 13B · GPU (Vulkan/Metal) speeds things up
@@ -20,7 +20,7 @@ chmod +x Atomic.Chat_*_amd64.AppImage
 # If it asks for FUSE (Debian/Ubuntu):
 sudo apt install fuse libfuse2
 
-# Option B: set up the package repository for Debian/Ubuntu (updates then arrive via apt)
+# Option B: set up the package repository for Debian/Ubuntu (updates then come through apt)
 curl -fsSL https://atomic-chat-packages.fsn1.your-objectstorage.com/atomic-chat.gpg | sudo tee /usr/share/keyrings/atomic-chat-app.gpg >/dev/null
 echo "deb [signed-by=/usr/share/keyrings/atomic-chat-app.gpg] https://atomic-chat-packages.fsn1.your-objectstorage.com/deb stable main" | sudo tee /etc/apt/sources.list.d/atomic-chat-app.list
 sudo apt update && sudo apt install atomic-chat
@@ -37,7 +37,7 @@ yay -S atomic-chat-bin
 
 ```bash
 # macOS 13.6 or later: download the latest Mac file (universal) from github.com/AtomicBot-ai/Atomic-Chat/releases
-# Open the file, drag Atomic Chat into your “Applications” folder, then launch it
+# Open the file, drag Atomic Chat into your Applications folder, then launch it
 ```
 
 ### Windows
