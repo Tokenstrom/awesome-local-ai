@@ -765,10 +765,10 @@
     "colab": false,
     "en": {
       "tagline": "A local interface that lets you not only run language models but also fine-tune them on your own data",
-      "description": "Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. All you need is a computer with a graphics card. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
+      "description": "Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
       "hardware": "CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel)",
       "linux": "# Run the official install script (also works under WSL)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
-      "mac": "# Install via the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install it as an app via Homebrew\n# brew install --cask unsloth",
+      "mac": "# Install via the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install as an app via Homebrew\n# brew install --cask unsloth",
       "windows": "# Run in PowerShell: installs Unsloth\nirm https://unsloth.ai/install.ps1 | iex\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/unsloth-studio/"
@@ -895,8 +895,8 @@
     "added": "2026-11-08",
     "colab": false,
     "en": {
-      "tagline": "A personal AI agent on your own computer that you control by chat app and that gets tasks done for you",
-      "description": "OpenClaw runs as a service on your own machine. You talk to it through chat apps or the web interface, and it gets things done: editing files, running commands, doing research and remembering things. It works with cloud models using your own API key or with local models, for example via Ollama. The installer sets up Node.js and then takes you straight into guided setup. Important: the agent can reach deep into your system. Only give it the permissions it really needs, and don't install third-party skills without checking them first.",
+      "tagline": "A personal AI agent on your computer that you control via chat app and that gets tasks done for you",
+      "description": "OpenClaw runs as a service on your own computer. You talk to it through chat apps or the web interface, and it gets things done: editing files, running commands, doing research and remembering things. It works with cloud models using your own API key or with local models, for example via Ollama. The installer sets up Node.js and then goes straight into the guided setup. Important: the agent can make far-reaching changes to your system. Give it only the permissions it really needs, and don't install third-party skills without checking them first.",
       "hardware": "CPU is enough with a cloud model (your own API key) · GPU recommended for local models via Ollama",
       "linux": "# Official install script: sets up Node.js, installs OpenClaw and starts the setup\ncurl -fsSL https://openclaw.ai/install.sh | bash\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
       "mac": "# Official install script: sets up Node.js, installs OpenClaw and starts the setup\n# (alternative: .dmg from the GitHub releases)\ncurl -fsSL https://openclaw.ai/install.sh | bash\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
@@ -961,10 +961,10 @@
     "colab": false,
     "en": {
       "tagline": "Mac app for AI videos with sound, images, voices and songs – runs completely offline once the models are downloaded.",
-      "description": "Phosphene turns text or a still image into video clips with sound (LTX-2.5, MiniMax/Hailuo H3). It also offers image generation and editing (e.g. FLUX, Qwen-Image-Edit), text-to-speech and songs made from lyrics (YuE2). There's a storyboard, an editor, lip-sync and LoRA training right on your Mac. Since version 5.0, you install it with a regular installer, no terminal required. No watermarks, credits or API keys. Note: the models have their own licenses, some are for non-commercial use only, and Hailuo H3 is not licensed for use in the EU.",
-      "hardware": "Macs with Apple silicon only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · approx. 40 GB free storage",
+      "description": "Phosphene turns text or a still image into video clips with sound (LTX-2.5, MiniMax/Hailuo H3). It also offers image generation and editing (e.g. FLUX, Qwen-Image-Edit), text-to-speech and songs from lyrics (YuE2). There's a storyboard, an editor, lip-sync and LoRA training right on your Mac. Since version 5.0, you install it with a regular installer, no terminal required. No watermarks, credits or API keys. Note: the models have their own licenses, some are for non-commercial use only, and Hailuo H3 is not licensed for use in the EU.",
+      "hardware": "Macs with Apple silicon only (M1 or later) · 16 GB RAM or more, 32 GB+ for everything · approx. 40 GB of free storage",
       "linux": "",
-      "mac": "# 1. Download the installer from https://phosphene.video/download/\n# 2. Open the download, drag Phosphene to the \"Applications\" folder and launch it\n# 3. The app sets itself up on first launch – choose your models and let them download (video model approx. 27.5 GB)\n\n# Alternative via Pinokio (https://pinokio.co):\n# Discover → Download from URL → paste https://github.com/mrbizarro/phosphene\n# Click Install, then Start → Open Panel (opens in your browser at http://127.0.0.1:8198)",
+      "mac": "# 1. Download the installer from https://phosphene.video/download/\n# 2. Open the download, drag Phosphene into the \"Applications\" folder and launch it\n# 3. On first launch the app sets itself up – choose your models and let it download them (video model approx. 27.5 GB)\n\n# Alternative via Pinokio (https://pinokio.co):\n# Discover → Download from URL → paste https://github.com/mrbizarro/phosphene\n# Click Install, then Start → Open Panel (opens in your browser at http://127.0.0.1:8198)",
       "windows": "",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/phosphene/"
@@ -2430,12 +2430,12 @@
     "added": "2026-12-31",
     "colab": false,
     "en": {
-      "tagline": "A music studio for your own PC: full songs with vocals from a style and lyrics, plus an editable score.",
-      "description": "Enter a style and lyrics, and the app generates a complete song locally. The standout feature: you can have it write just the score first and edit that before generating the audio. You don't need Python or a terminal, and the app downloads any missing models itself. The Linux and macOS versions are still considered experimental.",
-      "hardware": "GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of disk space per model set",
+      "tagline": "A music studio for your own PC: full songs with vocals from a style and lyrics, complete with an editable score.",
+      "description": "Enter a style and lyrics, and the app generates a complete song from them locally. What makes it special: you can have it write just the score first and edit it before generating the song. You don't need Python or a terminal, and the app downloads any missing models itself. The Linux and macOS versions are still considered experimental.",
+      "hardware": "GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of storage per model set",
       "linux": "# Experimental, x86-64 only\n# 1. Download the .deb or AppImage:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. Install the .deb – or make the AppImage executable and launch it:\nchmod +x YuE2-Studio-*-linux-x86_64.AppImage\n./YuE2-Studio-*-linux-x86_64.AppImage\n# 3. Open \"Create\", choose a model, enter a style and lyrics",
-      "mac": "# Experimental, Apple Silicon only (no Intel Macs)\n# 1. Download the .dmg:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. Open the .dmg, drag \"YuE2 Studio.app\" to \"Applications\" and launch it\n# 3. Open \"Create\", choose a model, enter a style and lyrics",
-      "windows": "# Windows 10/11 (x64)\n# 1. Download and run the installer (file name ends in _x64-setup.exe):\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# No-install alternative: unzip the portable ZIP and launch YuE2-Studio.exe\n# 2. Open \"Create\", choose a model, enter a style and lyrics",
+      "mac": "# Experimental, Apple silicon only (no Intel Macs)\n# 1. Download the .dmg:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. Open the .dmg, drag \"YuE2 Studio.app\" into \"Applications\" and launch it\n# 3. Open \"Create\", choose a model, enter a style and lyrics",
+      "windows": "# Windows 10/11 (x64)\n# 1. Download and run the installer (file name ends in _x64-setup.exe):\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# Alternative without installation: unpack the portable ZIP and launch YuE2-Studio.exe\n# 2. Open \"Create\", choose a model, enter a style and lyrics",
       "category": "Music",
       "guide": "https://tokenstrom.com/tools/yue2-studio/"
     },
@@ -2463,12 +2463,12 @@
     "added": "2026-12-31",
     "colab": false,
     "en": {
-      "tagline": "A manga translator for the desktop: detects text, removes it from the image and drops in the translation.",
-      "description": "Koharu reads Japanese, Chinese, Korean and English manga pages, uses AI to remove the original text from the image and places the translation in the speech bubbles. It runs with local models on your graphics card, or through online providers if you prefer. You can export the results as images, PDF, CBZ or layered PSD files. How well German works as a target language depends on the model and isn't covered in the documentation.",
+      "tagline": "A desktop manga translator that detects text, removes it from the image and drops in the translation.",
+      "description": "Koharu reads Japanese, Chinese, Korean and English manga pages, uses AI to remove the original text from the image and places the translation in the speech bubbles. It does this with local models on your graphics card, or through online providers if you prefer. You can export the results as images, PDF, CBZ or layered PSD files. How well German works as a target language depends on the model and isn't covered in the documentation.",
       "hardware": "GPU required: NVIDIA Turing or newer (driver R580+), AMD via ROCm, or Apple Silicon · Vulkan also works, but is slower",
-      "linux": "# 1. Download the package for your processor (x86-64 or ARM64):\n#    https://github.com/koharu-rs/koharu/releases/latest\n# 2. Install the .deb or .rpm with your package manager\n# Other distributions: use the AppImage (GTK 4 must be installed)\n# 3. On first launch, keep the app open until the models have downloaded",
-      "mac": "# Apple Silicon only, macOS 26 or later\nbrew install --cask koharu\n# On first launch, keep the app open until the models have downloaded",
-      "windows": "# Install via WinGet\nwinget install --id mayocream.koharu\n# Alternative: -setup.exe or .msi from the releases page\n# On first launch, keep the app open until the models have downloaded",
+      "linux": "# 1. Download the package for your processor (x86-64 or ARM64):\n#    https://github.com/koharu-rs/koharu/releases/latest\n# 2. Install the .deb or .rpm with your package manager\n# Other distributions: use the AppImage (GTK 4 must be installed)\n# 3. On first launch, keep the app open until the models have loaded",
+      "mac": "# Apple Silicon only, macOS 26 or later\nbrew install --cask koharu\n# On first launch, keep the app open until the models have loaded",
+      "windows": "# Install via WinGet\nwinget install --id mayocream.koharu\n# Alternative: -setup.exe or .msi from the releases page\n# On first launch, keep the app open until the models have loaded",
       "category": "Image editing",
       "guide": "https://tokenstrom.com/tools/koharu/"
     },

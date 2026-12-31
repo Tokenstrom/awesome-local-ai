@@ -1,11 +1,11 @@
 # Ultimate Music Studio (YuE2 Studio)
 
-**A music studio for your own PC: full songs with vocals from a style and lyrics, plus an editable score.**
+**A music studio for your own PC: full songs with vocals from a style and lyrics, complete with an editable score.**
 
-Enter a style and lyrics, and the app generates a complete song locally. The standout feature: you can have it write just the score first and edit that before generating the audio. You don't need Python or a terminal, and the app downloads any missing models itself. The Linux and macOS versions are still considered experimental.
+Enter a style and lyrics, and the app generates a complete song from them locally. What makes it special: you can have it write just the score first and edit it before generating the song. You don't need Python or a terminal, and the app downloads any missing models itself. The Linux and macOS versions are still considered experimental.
 
 - **Level:** Beginner
-- **Hardware:** GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of disk space per model set
+- **Hardware:** GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of storage per model set
 - **License:** App: MIT · YuE2 models: CC BY-NC 4.0 with additional permission for individual creators
 - **Links:** [GitHub](https://github.com/timoncool/YuE2-Studio)
 
@@ -26,10 +26,10 @@ chmod +x YuE2-Studio-*-linux-x86_64.AppImage
 ### macOS
 
 ```bash
-# Experimental, Apple Silicon only (no Intel Macs)
+# Experimental, Apple silicon only (no Intel Macs)
 # 1. Download the .dmg:
 #    https://github.com/timoncool/YuE2-Studio/releases/latest
-# 2. Open the .dmg, drag "YuE2 Studio.app" to "Applications" and launch it
+# 2. Open the .dmg, drag "YuE2 Studio.app" into "Applications" and launch it
 # 3. Open "Create", choose a model, enter a style and lyrics
 ```
 
@@ -39,7 +39,7 @@ chmod +x YuE2-Studio-*-linux-x86_64.AppImage
 # Windows 10/11 (x64)
 # 1. Download and run the installer (file name ends in _x64-setup.exe):
 #    https://github.com/timoncool/YuE2-Studio/releases/latest
-# No-install alternative: unzip the portable ZIP and launch YuE2-Studio.exe
+# Alternative without installation: unpack the portable ZIP and launch YuE2-Studio.exe
 # 2. Open "Create", choose a model, enter a style and lyrics
 ```
 

@@ -2,7 +2,7 @@
 
 **A local interface that lets you not only run language models but also fine-tune them on your own data**
 
-Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. All you need is a computer with a graphics card. Studio also provides an OpenAI-compatible API that lets other programs use your local models.
+Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. A computer with a graphics card is all you need. Studio also provides an OpenAI-compatible API that lets other programs use your local models.
 
 - **Level:** Some experience
 - **Hardware:** CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel)
@@ -30,7 +30,7 @@ curl -fsSL https://unsloth.ai/install.sh | sh
 # Start Studio
 unsloth studio
 
-# Alternative: install it as an app via Homebrew
+# Alternative: install as an app via Homebrew
 # brew install --cask unsloth
 ```
 
