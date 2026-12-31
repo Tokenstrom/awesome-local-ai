@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Eine kuratierte Liste von 74 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
+Eine kuratierte Liste von 76 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
 
 Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar und läuft lokal; das meiste ist Open Source, die Lizenzspalte zeigt, was was ist. Zu jedem Tool gibt es eine Seite mit Kurzbeschreibung, Hardwarebedarf und den Befehlen zum Starten. Gepflegt wird die Liste von [Tokenstrom](https://tokenstrom.de). Dort hat jedes Tool zusätzlich eine längere Anleitung mit Anwendungen, Tipps und typischen Stolpersteinen.
 
@@ -11,15 +11,15 @@ Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar
 - [Chat & Assistent](#chat--assistent) (32)
 - [Coding](#coding) (5)
 - [Bilder erzeugen](#bilder-erzeugen) (5)
-- [Bilder bearbeiten](#bilder-bearbeiten) (3)
+- [Bilder bearbeiten](#bilder-bearbeiten) (4)
 - [Video](#video) (7)
 - [Text zu Sprache](#text-zu-sprache) (5)
 - [Sprache zu Text](#sprache-zu-text) (11)
-- [Musik](#musik) (2)
+- [Musik](#musik) (3)
 - [Dokumente](#dokumente) (4)
 - [Ohne Installation ausprobieren](#ohne-installation-ausprobieren)
 
-**Neu dabei:** [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25), [Krita AI Diffusion](de/krita-ai-diffusion.md) (seit 2026-12-25), [Anarlog](de/anarlog.md) (seit 2026-12-22), [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18), [Hermes Agent](de/hermes-agent.md) (seit 2026-12-17), [HyperFrames](de/hyperframes.md) (seit 2026-12-15)
+**Neu dabei:** [Ultimate Music Studio (YuE2 Studio)](de/yue2-studio.md) (seit 2026-12-31), [Koharu](de/koharu.md) (seit 2026-12-31), [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25), [Krita AI Diffusion](de/krita-ai-diffusion.md) (seit 2026-12-25), [Anarlog](de/anarlog.md) (seit 2026-12-22), [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18)
 
 ## Chat & Assistent
 
@@ -93,6 +93,7 @@ Fotos hochskalieren, schärfen und freistellen – mit einem Klick.
 | [Upscayl](de/upscayl.md) | Fotos per KI hochskalieren und schärfen – als normale App. | Einsteiger | GPU mit Vulkan-Unterstützung (fast jede Grafikkarte) | AGPL-3.0 |
 | [rembg](de/rembg.md) | Hintergrund von Fotos automatisch entfernen. | Einsteiger | CPU reicht | MIT |
 | [Krita AI Diffusion](de/krita-ai-diffusion.md) | KI-Plugin für das Malprogramm Krita: Objekte entfernen, Bilder erweitern und hochskalieren. | Etwas Erfahrung | GPU ab 6 GB VRAM empfohlen (Nvidia ab RTX 2060, AMD, Intel Arc ab 8 GB) · Mac ab M1 · CPU geht, ist aber sehr langsam | GPL-3.0 |
+| [Koharu](de/koharu.md) | Manga-Übersetzer für den Desktop: erkennt Text, entfernt ihn aus dem Bild und setzt die Übersetzung ein. | Etwas Erfahrung | GPU nötig: NVIDIA ab Turing (Treiber R580+), AMD per ROCm oder Apple Silicon · Vulkan geht auch, aber langsamer | MIT oder Apache-2.0 (wahlweise) |
 
 ## Video
 
@@ -146,6 +147,7 @@ Komplette Songs mit Gesang aus einer kurzen Beschreibung.
 |---|---|---|---|---|
 | [ACE-Step 1.5](de/ace-step.md) | Komplette Songs mit Gesang aus einem Text-Prompt erzeugen. | Etwas Erfahrung | NVIDIA-GPU empfohlen, XL-Modelle ab 12 GB VRAM | MIT |
 | [ACE Music V1 Flash](de/ace-music-v1-flash.md) | Ganze Songs mit Gesang aus einer kurzen Beschreibung – lokal, schneller generiert als abgespielt. | Etwas Erfahrung | GPU ab 8 GB VRAM oder Apple Silicon · CPU möglich, aber langsam · ca. 13 GB Speicherplatz | Apache-2.0 (Code) · Modellgewichte: ACE Music v1 Flash Community License |
+| [Ultimate Music Studio (YuE2 Studio)](de/yue2-studio.md) | Musikstudio für den eigenen PC: ganze Songs mit Gesang aus Stil und Liedtext, samt editierbarer Partitur. | Einsteiger | GPU ab 6 GB VRAM empfohlen (NVIDIA am schnellsten, AMD/Intel experimentell) · CPU sehr langsam · 4–10 GB Speicherplatz pro Modellsatz | App: MIT · YuE2-Modelle: CC BY-NC 4.0 mit Zusatzerlaubnis für einzelne Kreative |
 
 ## Dokumente
 

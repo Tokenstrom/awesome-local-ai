@@ -765,10 +765,10 @@
     "colab": false,
     "en": {
       "tagline": "A local interface that lets you not only run language models but also fine-tune them on your own data",
-      "description": "Unsloth Studio is the web interface for the popular Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. All you need is a computer with a graphics card. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
+      "description": "Unsloth Studio is the web interface of the well-known Unsloth project. Use it to download open language models, chat with them locally and fine-tune them on your own data. All you need is a computer with a graphics card. Studio also provides an OpenAI-compatible API that lets other programs use your local models.",
       "hardware": "CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel)",
-      "linux": "# Run the official install script (also works in WSL)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
-      "mac": "# Install using the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install it as an app via Homebrew\n# brew install --cask unsloth",
+      "linux": "# Run the official install script (also works under WSL)\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
+      "mac": "# Install via the install script\ncurl -fsSL https://unsloth.ai/install.sh | sh\n\n# Start Studio\nunsloth studio\n\n# Alternative: install it as an app via Homebrew\n# brew install --cask unsloth",
       "windows": "# Run in PowerShell: installs Unsloth\nirm https://unsloth.ai/install.ps1 | iex\n\n# Start Studio, then open the address shown in your browser\nunsloth studio",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/unsloth-studio/"
@@ -960,11 +960,11 @@
     "added": "2026-11-09",
     "colab": false,
     "en": {
-      "tagline": "Mac app for AI videos with sound, images, voices and songs – runs fully offline once the models are downloaded.",
-      "description": "Phosphene turns text or a still image into video clips with sound (LTX-2.5, MiniMax/Hailuo H3). It also handles image generation and editing (e.g. FLUX, Qwen-Image-Edit), text-to-speech and songs from your own lyrics (YuE2). You get a storyboard, an editor, lip-sync and LoRA training right on your Mac. Since version 5.0 it comes with a regular installer, no terminal needed. No watermarks, credits or API keys. One caveat: the models have their own licenses, some are non-commercial only, and Hailuo H3 is not licensed for use in the EU.",
-      "hardware": "Apple silicon Macs only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · approx. 40 GB of free storage",
+      "tagline": "Mac app for AI videos with sound, images, voices and songs – runs completely offline once the models are downloaded.",
+      "description": "Phosphene turns text or a still image into video clips with sound (LTX-2.5, MiniMax/Hailuo H3). It also offers image generation and editing (e.g. FLUX, Qwen-Image-Edit), text-to-speech and songs made from lyrics (YuE2). There's a storyboard, an editor, lip-sync and LoRA training right on your Mac. Since version 5.0, you install it with a regular installer, no terminal required. No watermarks, credits or API keys. Note: the models have their own licenses, some are for non-commercial use only, and Hailuo H3 is not licensed for use in the EU.",
+      "hardware": "Macs with Apple silicon only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · approx. 40 GB free storage",
       "linux": "",
-      "mac": "# 1. Download the installer from https://phosphene.video/download/\n# 2. Open the download, drag Phosphene into your \"Applications\" folder and launch it\n# 3. On first launch the app sets itself up – pick your models and let them download (video model approx. 27.5 GB)\n\n# Alternative via Pinokio (https://pinokio.co):\n# Discover → Download from URL → paste https://github.com/mrbizarro/phosphene\n# Click Install, then Start → Open Panel (opens in your browser at http://127.0.0.1:8198)",
+      "mac": "# 1. Download the installer from https://phosphene.video/download/\n# 2. Open the download, drag Phosphene to the \"Applications\" folder and launch it\n# 3. The app sets itself up on first launch – choose your models and let them download (video model approx. 27.5 GB)\n\n# Alternative via Pinokio (https://pinokio.co):\n# Discover → Download from URL → paste https://github.com/mrbizarro/phosphene\n# Click Install, then Start → Open Panel (opens in your browser at http://127.0.0.1:8198)",
       "windows": "",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/phosphene/"
@@ -1611,12 +1611,12 @@
     "added": "2026-11-23",
     "colab": false,
     "en": {
-      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, starting at just 8 GB of VRAM.",
-      "description": "FreeVideo is a launcher for the MiniMax H3 video model, which runs here in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple Silicon Macs. Videos measure about 768 pixels on the short edge.",
-      "hardware": "NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB)",
-      "linux": "# Option 1: download the AppImage, make it executable and launch it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
-      "mac": "# Apple Silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into your \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it the first time you open it.\n# See docs/Mac.md in the repository for how to allow it.",
-      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Launch it, then choose a ComfyUI folder or let it install a new one\n# 3. Click \"Install & launch\"",
+      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM.",
+      "description": "FreeVideo is a launcher for the MiniMax H3 video model, which it runs in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple silicon Macs. The videos measure about 768 pixels on the short edge.",
+      "hardware": "NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple silicon (preview version, tested with 24 GB)",
+      "linux": "# Option 1: download the AppImage, make it executable and run it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
+      "mac": "# Apple silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app to the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it on first launch.\n# See docs/Mac.md in the repository for how to allow it.",
+      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Run it, then select a ComfyUI folder or let it install a new one\n# 3. Click \"Install & launch\"",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/freevideo/"
     },
@@ -1644,10 +1644,10 @@
     "colab": false,
     "en": {
       "tagline": "A personal AI agent with memory that runs locally and uses large models on ordinary hardware.",
-      "description": "Linger is a desktop agent that hands out tasks to teams of agents, remembers things in a knowledge wiki and follows up on its own initiative. It can also control your desktop and browser. An included install script picks a local model to match your hardware. According to the developers, even a 125B model runs this way on a 12 GB graphics card with 64 GB of RAM.",
-      "hardware": "Mac with Apple Silicon, 16 GB or more · Windows/Linux x64, NVIDIA with 8 GB+ VRAM + 32 GB RAM recommended",
-      "linux": "# 1. Download the desktop app (x64, glibc 2.35 or later) from the release page and unpack it:\n#    https://github.com/simplexai-labs/linger/releases  -> Linger-<version>-linux-x64.tar.gz\n\n# 2. Set up local models (on the machine that will run the models)\ngit clone https://github.com/simplexai-labs/linger.git\ncd linger\n./scripts/install/install.sh",
-      "mac": "# 1. Download Linger-<version>-macos-arm64.dmg from the release page (Apple Silicon, macOS 14 or later):\n#    https://github.com/simplexai-labs/linger/releases\n# 2. Drag Linger into \"Applications\". The app isn't signed yet, so remove the quarantine flag:\nxattr -dr com.apple.quarantine /Applications/Linger.app\n# If the terminal reports \"Operation not permitted\", enable it under\n# System Settings › Privacy & Security › App Management and try again.\n\n# 3. Set up local models\ngit clone https://github.com/simplexai-labs/linger.git\ncd linger\n./scripts/install/install.sh",
+      "description": "Linger is a desktop agent that distributes tasks across agent teams, remembers things in a knowledge wiki and follows up on its own initiative. It can also control your desktop and browser. An included install script picks a local model to match your hardware. According to the developers, this even lets a 125B model run on a 12 GB graphics card with 64 GB of RAM.",
+      "hardware": "Mac with Apple silicon and 16 GB+ · Windows/Linux x64, NVIDIA with 8 GB+ VRAM + 32 GB RAM recommended",
+      "linux": "# 1. Download the desktop app (x64, glibc 2.35 or newer) from the release page and unpack it:\n#    https://github.com/simplexai-labs/linger/releases  -> Linger-<version>-linux-x64.tar.gz\n\n# 2. Set up local models (on the computer that will run the models)\ngit clone https://github.com/simplexai-labs/linger.git\ncd linger\n./scripts/install/install.sh",
+      "mac": "# 1. Download Linger-<version>-macos-arm64.dmg from the release page (Apple silicon, macOS 14 or later):\n#    https://github.com/simplexai-labs/linger/releases\n# 2. Drag Linger to \"Applications\". The app isn't signed yet, so remove the quarantine flag:\nxattr -dr com.apple.quarantine /Applications/Linger.app\n# If the terminal reports \"Operation not permitted\", enable it under\n# System Settings › Privacy & Security › App Management and try again.\n\n# 3. Set up local models\ngit clone https://github.com/simplexai-labs/linger.git\ncd linger\n./scripts/install/install.sh",
       "windows": "# 1. Download Linger-<version>-windows-x64-setup.exe (or the portable .zip) from the release page and install it:\n#    https://github.com/simplexai-labs/linger/releases\n\n# 2. Set up local models (in a PowerShell WITHOUT administrator rights)\ngit clone https://github.com/simplexai-labs/linger.git\ncd linger\npowershell -ExecutionPolicy Bypass -File .\\scripts\\install\\install.ps1",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/linger/"
@@ -2416,6 +2416,71 @@
       "windows": "# 1. Krita 6 direkt herunterladen und installieren (nicht die Store- oder Steam-Version):\n# https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe\n# Hinweis: Das Krita-Team stuft Version 6 noch als experimenteller ein als 5.3.5\n# 2. Plugin-ZIP herunterladen (nicht entpacken):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... und die ZIP auswählen\n# 4. Plugin aktivieren, Krita neu starten und ein Dokument anlegen oder öffnen\n# 5. Settings > Dockers > AI Image Generation einschalten\n# 6. Im Docker auf \"Configure\" klicken, den lokalen Server (Local Managed Server) wählen und installieren",
       "category": "Bilder bearbeiten",
       "guide": "https://tokenstrom.de/werkzeugkasten/krita-ai-diffusion/"
+    }
+  },
+  {
+    "id": "yue2-studio",
+    "name": "Ultimate Music Studio (YuE2 Studio)",
+    "category": "musik",
+    "level": "beginner",
+    "license": "App: MIT · YuE2 models: CC BY-NC 4.0 with additional permission for individual creators",
+    "links": {
+      "github": "timoncool/YuE2-Studio"
+    },
+    "added": "2026-12-31",
+    "colab": false,
+    "en": {
+      "tagline": "A music studio for your own PC: full songs with vocals from a style and lyrics, plus an editable score.",
+      "description": "Enter a style and lyrics, and the app generates a complete song locally. The standout feature: you can have it write just the score first and edit that before generating the audio. You don't need Python or a terminal, and the app downloads any missing models itself. The Linux and macOS versions are still considered experimental.",
+      "hardware": "GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of disk space per model set",
+      "linux": "# Experimental, x86-64 only\n# 1. Download the .deb or AppImage:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. Install the .deb – or make the AppImage executable and launch it:\nchmod +x YuE2-Studio-*-linux-x86_64.AppImage\n./YuE2-Studio-*-linux-x86_64.AppImage\n# 3. Open \"Create\", choose a model, enter a style and lyrics",
+      "mac": "# Experimental, Apple Silicon only (no Intel Macs)\n# 1. Download the .dmg:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. Open the .dmg, drag \"YuE2 Studio.app\" to \"Applications\" and launch it\n# 3. Open \"Create\", choose a model, enter a style and lyrics",
+      "windows": "# Windows 10/11 (x64)\n# 1. Download and run the installer (file name ends in _x64-setup.exe):\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# No-install alternative: unzip the portable ZIP and launch YuE2-Studio.exe\n# 2. Open \"Create\", choose a model, enter a style and lyrics",
+      "category": "Music",
+      "guide": "https://tokenstrom.com/tools/yue2-studio/"
+    },
+    "de": {
+      "tagline": "Musikstudio für den eigenen PC: ganze Songs mit Gesang aus Stil und Liedtext, samt editierbarer Partitur.",
+      "description": "Du gibst Stil und Liedtext ein, und die App erzeugt daraus lokal einen kompletten Song. Besonders: Du kannst zuerst nur die Partitur schreiben lassen und sie vor dem Erzeugen bearbeiten. Python oder Terminal brauchst du nicht, fehlende Modelle lädt die App selbst nach; die Versionen für Linux und macOS gelten noch als experimentell.",
+      "hardware": "GPU ab 6 GB VRAM empfohlen (NVIDIA am schnellsten, AMD/Intel experimentell) · CPU sehr langsam · 4–10 GB Speicherplatz pro Modellsatz",
+      "linux": "# Experimentell, nur x86-64\n# 1. .deb oder AppImage herunterladen:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. Das .deb installieren – oder das AppImage ausführbar machen und starten:\nchmod +x YuE2-Studio-*-linux-x86_64.AppImage\n./YuE2-Studio-*-linux-x86_64.AppImage\n# 3. \"Create\" öffnen, Modell wählen, Stil und Liedtext eingeben",
+      "mac": "# Experimentell, nur Apple Silicon (kein Intel-Mac)\n# 1. .dmg herunterladen:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# 2. .dmg öffnen, \"YuE2 Studio.app\" in \"Programme\" ziehen und starten\n# 3. \"Create\" öffnen, Modell wählen, Stil und Liedtext eingeben",
+      "windows": "# Windows 10/11 (x64)\n# 1. Installer (Datei endet auf _x64-setup.exe) herunterladen und ausführen:\n#    https://github.com/timoncool/YuE2-Studio/releases/latest\n# Alternative ohne Installation: portable ZIP entpacken und YuE2-Studio.exe starten\n# 2. \"Create\" öffnen, Modell wählen, Stil und Liedtext eingeben",
+      "category": "Musik",
+      "guide": "https://tokenstrom.de/werkzeugkasten/yue2-studio/"
+    }
+  },
+  {
+    "id": "koharu",
+    "name": "Koharu",
+    "category": "bildtools",
+    "level": "intermediate",
+    "license": "MIT or Apache-2.0 (your choice)",
+    "links": {
+      "website": "https://koharu.rs",
+      "github": "koharu-rs/koharu"
+    },
+    "added": "2026-12-31",
+    "colab": false,
+    "en": {
+      "tagline": "A manga translator for the desktop: detects text, removes it from the image and drops in the translation.",
+      "description": "Koharu reads Japanese, Chinese, Korean and English manga pages, uses AI to remove the original text from the image and places the translation in the speech bubbles. It runs with local models on your graphics card, or through online providers if you prefer. You can export the results as images, PDF, CBZ or layered PSD files. How well German works as a target language depends on the model and isn't covered in the documentation.",
+      "hardware": "GPU required: NVIDIA Turing or newer (driver R580+), AMD via ROCm, or Apple Silicon · Vulkan also works, but is slower",
+      "linux": "# 1. Download the package for your processor (x86-64 or ARM64):\n#    https://github.com/koharu-rs/koharu/releases/latest\n# 2. Install the .deb or .rpm with your package manager\n# Other distributions: use the AppImage (GTK 4 must be installed)\n# 3. On first launch, keep the app open until the models have downloaded",
+      "mac": "# Apple Silicon only, macOS 26 or later\nbrew install --cask koharu\n# On first launch, keep the app open until the models have downloaded",
+      "windows": "# Install via WinGet\nwinget install --id mayocream.koharu\n# Alternative: -setup.exe or .msi from the releases page\n# On first launch, keep the app open until the models have downloaded",
+      "category": "Image editing",
+      "guide": "https://tokenstrom.com/tools/koharu/"
+    },
+    "de": {
+      "tagline": "Manga-Übersetzer für den Desktop: erkennt Text, entfernt ihn aus dem Bild und setzt die Übersetzung ein.",
+      "description": "Koharu liest japanische, chinesische, koreanische und englische Manga-Seiten, entfernt den Originaltext per KI aus dem Bild und setzt die Übersetzung in die Sprechblasen. Das läuft mit lokalen Modellen auf deiner Grafikkarte, auf Wunsch auch über Online-Anbieter. Ergebnisse exportierst du als Bild, PDF, CBZ oder PSD mit Ebenen; wie gut Deutsch als Zielsprache klappt, hängt vom Modell ab und ist in der Anleitung nicht beschrieben.",
+      "hardware": "GPU nötig: NVIDIA ab Turing (Treiber R580+), AMD per ROCm oder Apple Silicon · Vulkan geht auch, aber langsamer",
+      "linux": "# 1. Paket für deinen Prozessor (x86-64 oder ARM64) herunterladen:\n#    https://github.com/koharu-rs/koharu/releases/latest\n# 2. Das .deb oder .rpm mit deiner Paketverwaltung installieren\n# Andere Distributionen: das AppImage nehmen (GTK 4 muss installiert sein)\n# 3. Beim ersten Start offen lassen, bis die Modelle geladen sind",
+      "mac": "# Nur Apple Silicon, ab macOS 26\nbrew install --cask koharu\n# Beim ersten Start offen lassen, bis die Modelle geladen sind",
+      "windows": "# Installation per WinGet\nwinget install --id mayocream.koharu\n# Alternative: -setup.exe oder .msi von der Release-Seite\n# Beim ersten Start offen lassen, bis die Modelle geladen sind",
+      "category": "Bilder bearbeiten",
+      "guide": "https://tokenstrom.de/werkzeugkasten/koharu/"
     }
   }
 ]

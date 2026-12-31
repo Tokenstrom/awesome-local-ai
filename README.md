@@ -2,7 +2,7 @@
 
 [Deutsche Fassung](README.de.md)
 
-A curated list of 74 AI tools you can run on your own computer, each with install commands for Linux, macOS and Windows that you can copy and paste.
+A curated list of 76 AI tools you can run on your own computer, each with install commands for Linux, macOS and Windows that you can copy and paste.
 
 Chat, coding, images, video, speech and music. Everything here is free to use and runs locally; most of it is open source, and the license column tells you which is which. Each tool has a page with a short description, hardware needs and the commands to get it running. The list is maintained by [Tokenstrom](https://tokenstrom.com), where every tool also has a longer guide with use cases, tips and common pitfalls.
 
@@ -11,15 +11,15 @@ Chat, coding, images, video, speech and music. Everything here is free to use an
 - [Chat & Assistant](#chat--assistant) (32)
 - [Coding](#coding) (5)
 - [Image generation](#image-generation) (5)
-- [Image editing](#image-editing) (3)
+- [Image editing](#image-editing) (4)
 - [Video](#video) (7)
 - [Text to speech](#text-to-speech) (5)
 - [Speech to text](#speech-to-text) (11)
-- [Music](#music) (2)
+- [Music](#music) (3)
 - [Documents](#documents) (4)
 - [Try without installing](#try-without-installing)
 
-**Recently added:** [Invoke (InvokeAI)](tools/invoke.md) (added 2026-12-25), [Krita AI Diffusion](tools/krita-ai-diffusion.md) (added 2026-12-25), [Anarlog](tools/anarlog.md) (added 2026-12-22), [ACE Music V1 Flash](tools/ace-music-v1-flash.md) (added 2026-12-18), [Hermes Agent](tools/hermes-agent.md) (added 2026-12-17), [HyperFrames](tools/hyperframes.md) (added 2026-12-15)
+**Recently added:** [Ultimate Music Studio (YuE2 Studio)](tools/yue2-studio.md) (added 2026-12-31), [Koharu](tools/koharu.md) (added 2026-12-31), [Invoke (InvokeAI)](tools/invoke.md) (added 2026-12-25), [Krita AI Diffusion](tools/krita-ai-diffusion.md) (added 2026-12-25), [Anarlog](tools/anarlog.md) (added 2026-12-22), [ACE Music V1 Flash](tools/ace-music-v1-flash.md) (added 2026-12-18)
 
 ## Chat & Assistant
 
@@ -49,7 +49,7 @@ Local language models – your own ChatGPT, with no data leaving your machine.
 | [Atomic Chat](tools/atomic-chat.md) | Desktop app for local language models with built-in model search, an image and audio studio, and one-click agent launch | Beginner | CPU is enough for small models · 8 GB RAM for 3B, 16 GB for 7B, 32 GB for 13B · GPU (Vulkan/Metal) speeds things up | Apache-2.0 |
 | [LM Studio Bionic](tools/lm-studio-bionic.md) | An AI agent as a desktop app: local models work with your folders, PDFs, spreadsheets and presentations | Beginner | Runs on your own computer · 16 GB RAM or a GPU with 8 GB VRAM (video memory) for usable models; more memory = bigger models | Proprietary, free with local models (cloud models optional and paid) |
 | [InferSSD / WiCi Infer](tools/inferssd.md) | Streams the experts of giant MoE models from your SSD, so 800B models can run on ordinary PCs. | Some experience | Small models from about 8 GB RAM · Large MoE models need a fast NVMe SSD with 250–500 GB of free space and a GPU with 16 GB+ VRAM or a Mac with plenty of unified memory | Apache-2.0 |
-| [Linger](tools/linger.md) | A personal AI agent with memory that runs locally and uses large models on ordinary hardware. | Some experience | Mac with Apple Silicon, 16 GB or more · Windows/Linux x64, NVIDIA with 8 GB+ VRAM + 32 GB RAM recommended | Linger Open Source License (Apache 2.0 with additional terms) |
+| [Linger](tools/linger.md) | A personal AI agent with memory that runs locally and uses large models on ordinary hardware. | Some experience | Mac with Apple silicon and 16 GB+ · Windows/Linux x64, NVIDIA with 8 GB+ VRAM + 32 GB RAM recommended | Linger Open Source License (Apache 2.0 with additional terms) |
 | [LocalAI](tools/localai.md) | Your own AI server for chat, images, speech and video – runs entirely on your machine, even without a GPU. | Some experience | CPU is enough · a GPU (NVIDIA, AMD, Vulkan) makes it much faster | MIT |
 | [AnythingLLM Desktop](tools/anythingllm.md) | Desktop app for chatting with your own PDFs and documents – local, private and zero setup. | Beginner | CPU is enough for small models · much faster with 16 GB+ RAM, a GPU or Apple Silicon | MIT |
 | [DeepTutor](tools/deeptutor.md) | Your personal AI tutor: explains material, creates quizzes and learns from your own documents. | Some experience | CPU is enough for the app · for local models, a GPU with 8 GB VRAM or more or Apple Silicon is recommended | Apache-2.0 |
@@ -93,6 +93,7 @@ Upscale, sharpen and remove backgrounds from photos – in one click.
 | [Upscayl](tools/upscayl.md) | Upscale and sharpen photos with AI – as a regular desktop app. | Beginner | GPU with Vulkan support (almost any graphics card) | AGPL-3.0 |
 | [rembg](tools/rembg.md) | Automatically remove the background from photos. | Beginner | CPU is enough | MIT |
 | [Krita AI Diffusion](tools/krita-ai-diffusion.md) | AI plugin for the painting app Krita: remove objects, extend images and upscale them. | Some experience | GPU with 6 GB VRAM or more recommended (Nvidia RTX 2060 and up, AMD, Intel Arc with 8 GB or more) · Mac with M1 or later · CPU works but is very slow | GPL-3.0 |
+| [Koharu](tools/koharu.md) | A manga translator for the desktop: detects text, removes it from the image and drops in the translation. | Some experience | GPU required: NVIDIA Turing or newer (driver R580+), AMD via ROCm, or Apple Silicon · Vulkan also works, but is slower | MIT or Apache-2.0 (your choice) |
 
 ## Video
 
@@ -102,10 +103,10 @@ Generate short video clips from text or a still image.
 |---|---|---|---|---|
 | [Wan 2.2](tools/wan.md) | Generate videos from text or an image – one of the best open video models. | Advanced | NVIDIA GPU with 8 GB VRAM or more, ideally 24 GB (e.g. RTX 3090/4090), 32 GB RAM, about 17 GB of disk space | Apache-2.0 |
 | [LTX Desktop](tools/ltx-desktop.md) | Open-source app from Lightricks: generate videos with sound locally using LTX-2.5 and cut them right in the editor. | Some experience | NVIDIA GPU with CUDA and at least 24 GB VRAM (32 GB recommended), 32 GB RAM, 100 GB+ free storage · Mac: Apple Silicon with macOS 26 or later, 48 GB+ RAM for full local generation | Apache-2.0 (app); model weights under a separate LTX community license |
-| [Phosphene](tools/phosphene.md) | Mac app for AI videos with sound, images, voices and songs – runs fully offline once the models are downloaded. | Beginner | Apple silicon Macs only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · approx. 40 GB of free storage | MIT (app); models have their own licenses |
+| [Phosphene](tools/phosphene.md) | Mac app for AI videos with sound, images, voices and songs – runs completely offline once the models are downloaded. | Beginner | Macs with Apple silicon only (M1 or newer) · 16 GB RAM minimum, 32 GB+ for everything · approx. 40 GB free storage | MIT (app); models have their own licenses |
 | [MoneyPrinterTurbo](tools/moneyprinterturbo.md) | Enter a topic and get a finished short video with script, voice, subtitles and music. | Some experience | CPU is enough (at least 4 cores, 4 GB RAM) · no GPU needed | MIT |
 | [AutoClip](tools/autoclip.md) | Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link. | Beginner | CPU is enough · a GPU speeds up transcription and local models | MIT |
-| [FreeVideo](tools/freevideo.md) | Generates AI video clips with MiniMax H3 on your own computer, starting at just 8 GB of VRAM. | Beginner | NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB) | Apache 2.0 (code) · MiniMax H3 Community License (model, with usage restrictions) |
+| [FreeVideo](tools/freevideo.md) | Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM. | Beginner | NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple silicon (preview version, tested with 24 GB) | Apache 2.0 (code) · MiniMax H3 Community License (model, with usage restrictions) |
 | [HyperFrames](tools/hyperframes.md) | HeyGen's open-source video toolkit: your AI agent builds clips in HTML, and you render them locally as MP4. | Advanced | A CPU is enough · requires Node.js 22.19+ and FFmpeg | Apache-2.0 |
 
 ## Text to speech
@@ -146,6 +147,7 @@ Full songs with vocals from a short description.
 |---|---|---|---|---|
 | [ACE-Step 1.5](tools/ace-step.md) | Generate complete songs with vocals from a text prompt. | Some experience | NVIDIA GPU recommended, XL models need 12 GB VRAM or more | MIT |
 | [ACE Music V1 Flash](tools/ace-music-v1-flash.md) | Full songs with vocals from a short description – locally, generated faster than they play. | Some experience | GPU with 8 GB+ VRAM or Apple Silicon · CPU works, but slowly · approx. 13 GB disk space | Apache-2.0 (code) · model weights: ACE Music v1 Flash Community License |
+| [Ultimate Music Studio (YuE2 Studio)](tools/yue2-studio.md) | A music studio for your own PC: full songs with vocals from a style and lyrics, plus an editable score. | Beginner | GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of disk space per model set | App: MIT · YuE2 models: CC BY-NC 4.0 with additional permission for individual creators |
 
 ## Documents
 
