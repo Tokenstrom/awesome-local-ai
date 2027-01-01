@@ -2,24 +2,24 @@
 
 [English version](README.md)
 
-Eine kuratierte Liste von 76 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
+Eine kuratierte Liste von 78 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
 
 Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar und läuft lokal; das meiste ist Open Source, die Lizenzspalte zeigt, was was ist. Zu jedem Tool gibt es eine Seite mit Kurzbeschreibung, Hardwarebedarf und den Befehlen zum Starten. Gepflegt wird die Liste von [Tokenstrom](https://tokenstrom.de). Dort hat jedes Tool zusätzlich eine längere Anleitung mit Anwendungen, Tipps und typischen Stolpersteinen.
 
 ## Inhalt
 
 - [Chat & Assistent](#chat--assistent) (32)
-- [Coding](#coding) (5)
+- [Coding](#coding) (6)
 - [Bilder erzeugen](#bilder-erzeugen) (5)
 - [Bilder bearbeiten](#bilder-bearbeiten) (4)
 - [Video](#video) (7)
-- [Text zu Sprache](#text-zu-sprache) (5)
+- [Text zu Sprache](#text-zu-sprache) (6)
 - [Sprache zu Text](#sprache-zu-text) (11)
 - [Musik](#musik) (3)
 - [Dokumente](#dokumente) (4)
 - [Ohne Installation ausprobieren](#ohne-installation-ausprobieren)
 
-**Neu dabei:** [Ultimate Music Studio (YuE2 Studio)](de/yue2-studio.md) (seit 2026-12-31), [Koharu](de/koharu.md) (seit 2026-12-31), [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25), [Krita AI Diffusion](de/krita-ai-diffusion.md) (seit 2026-12-25), [Anarlog](de/anarlog.md) (seit 2026-12-22), [ACE Music V1 Flash](de/ace-music-v1-flash.md) (seit 2026-12-18)
+**Neu dabei:** [goose](de/goose.md) (seit 2027-01-01), [VoxCPM2](de/voxcpm.md) (seit 2027-01-01), [Ultimate Music Studio (YuE2 Studio)](de/yue2-studio.md) (seit 2026-12-31), [Koharu](de/koharu.md) (seit 2026-12-31), [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25), [Krita AI Diffusion](de/krita-ai-diffusion.md) (seit 2026-12-25)
 
 ## Chat & Assistent
 
@@ -71,6 +71,7 @@ KI-Assistenten, die mit dir programmieren – im Terminal oder im Editor.
 | [Continue](de/continue.md) | KI-Autovervollständigung und Chat direkt in VS Code – mit lokalen Modellen. | Einsteiger | Autovervollständigung: qwen2.5-coder:1.5b läuft fast überall | Apache-2.0 |
 | [T3 Code](de/t3-code.md) | Eine Oberfläche für deine Coding-Agenten: Claude Code, Codex, OpenCode und Co. in einem Fenster steuern. | Etwas Erfahrung | CPU reicht · die Rechenarbeit übernimmt der angebundene Agent | MIT |
 | [Orca](de/orca-ide.md) | Desktop-App, die mehrere KI-Coding-Agenten parallel arbeiten lässt – jeder in seinem eigenen Arbeitsbereich. | Etwas Erfahrung | CPU reicht (die Rechenarbeit machen die Agenten bzw. ihre Modelle) | MIT |
+| [goose](de/goose.md) | Freier KI-Agent für Desktop und Terminal, der Code schreibt, ausführt und testet – auch mit lokalen Modellen. | Einsteiger | Mit Cloud-Anbieter reicht jeder PC · lokale Modelle: je nach Modellgröße viel RAM oder eine GPU | Apache-2.0 |
 
 ## Bilder erzeugen
 
@@ -120,6 +121,7 @@ Natürliche Stimmen zum Vorlesen, auch auf Deutsch.
 | [Voicebox](de/voicebox.md) | Lokales KI-Sprachstudio: Stimmen klonen, Texte vorlesen lassen und diktieren, ohne Cloud | Etwas Erfahrung | CPU reicht (z. B. mit Kokoro) · GPU oder Apple Silicon deutlich schneller | MIT |
 | [VoiceStudio](de/voicestudio.md) | Lokale ElevenLabs-Alternative: Stimmen klonen, Hörbücher erstellen und Videos vertonen, alles auf deinem Rechner | Einsteiger | CPU reicht (langsamer) · NVIDIA-GPU oder Apple Silicon (M-Chip) deutlich schneller | AGPL-3.0 (App), Modelle mit eigenen Lizenzen |
 | [Yovoice](de/yovoice.md) | Offline-Sprachstudio: Text vorlesen, Stimmen klonen und sogar Songs erzeugen – ohne Cloud und Zeichengebühren | Einsteiger | CPU reicht (Linux standardmäßig CPU, Vulkan-GPU optional) · Mac mit Apple Silicon via Metal · NVIDIA-GPU unter Windows deutlich schneller · Song-Modell ca. 10 GB | Apache-2.0 (Modelle teils mit eigener Lizenz) |
+| [VoxCPM2](de/voxcpm.md) | Stimmen klonen oder per Beschreibung erfinden – in 30 Sprachen, auch Deutsch, mit Oberfläche im Browser. | Etwas Erfahrung | NVIDIA-GPU mit ca. 8 GB VRAM empfohlen · Apple Silicon möglich · CPU geht, ist aber langsam | Apache-2.0 |
 
 ## Sprache zu Text
 

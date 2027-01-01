@@ -2,7 +2,7 @@
 
 **Runs huge open language models like GLM-5.3-Flash on a single gaming graphics card – with chat in your browser.**
 
-Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, where you also get a live hardware display, and you can connect other programs through an OpenAI- or Anthropic-compatible API.
+Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on just a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, where you also see a live view of your hardware, and you can connect other programs through an OpenAI- or Anthropic-compatible API.
 
 - **Level:** Advanced
 - **Hardware:** NVIDIA RTX 20 or newer (or some AMD cards with ROCm 7) · at least 32 GB RAM, ideally 88 GB+ of RAM and VRAM combined · fast NVMe SSD with 75–470 GB free
@@ -15,7 +15,7 @@ Project Maya cleverly spreads very large AI models across your graphics card, RA
 
 ```bash
 # Requirements: NVIDIA driver, CUDA 12.x, g++ and Python 3.10+.
-# If anything is missing, the setup shows you the right command.
+# If something is missing, the setup shows you the right command.
 # Download the project and start the setup (choose model, download, build, launch)
 git clone https://github.com/mw00/project-maya.git && cd project-maya
 ./setup.sh

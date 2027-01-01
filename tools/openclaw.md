@@ -1,8 +1,8 @@
 # OpenClaw
 
-**A personal AI agent on your computer that you control via chat app and that gets tasks done for you**
+**A personal AI agent on your own computer that you control from a chat app and that gets tasks done for you**
 
-OpenClaw runs as a service on your own computer. You talk to it through chat apps or the web interface, and it gets things done: editing files, running commands, doing research and remembering things. It works with cloud models using your own API key or with local models, for example via Ollama. The installer sets up Node.js and then goes straight into the guided setup. Important: the agent can make far-reaching changes to your system. Give it only the permissions it really needs, and don't install third-party skills without checking them first.
+OpenClaw runs as a service on your own computer. You talk to it through chat apps or the web interface, and it gets things done: editing files, running commands, doing research and remembering things. It works with cloud models using your own API key, or with local models, for example via Ollama. The installer sets up Node.js and then launches straight into guided onboarding. Important: the agent can reach deep into your system. Only give it the permissions it really needs, and don't install third-party skills without checking them first.
 
 - **Level:** Some experience
 - **Hardware:** CPU is enough with a cloud model (your own API key) · GPU recommended for local models via Ollama
@@ -14,7 +14,7 @@ OpenClaw runs as a service on your own computer. You talk to it through chat app
 ### Linux
 
 ```bash
-# Official install script: sets up Node.js, installs OpenClaw and starts the setup
+# Official install script: sets up Node.js, installs OpenClaw and starts onboarding
 curl -fsSL https://openclaw.ai/install.sh | bash
 
 # Check the installation
@@ -25,7 +25,7 @@ openclaw doctor
 ### macOS
 
 ```bash
-# Official install script: sets up Node.js, installs OpenClaw and starts the setup
+# Official install script: sets up Node.js, installs OpenClaw and starts onboarding
 # (alternative: .dmg from the GitHub releases)
 curl -fsSL https://openclaw.ai/install.sh | bash
 

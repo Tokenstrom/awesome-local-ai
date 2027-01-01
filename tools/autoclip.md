@@ -1,11 +1,11 @@
 # AutoClip
 
-**Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link.**
+**Turns long podcasts, interviews and talks into finished short clips with subtitles, straight from a link.**
 
-Paste a video link, choose your platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. They come with subtitles, a thumbnail, title, description and hashtags. Editing and rendering run on your computer. Whisper can create the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. Ready-made installers are available for macOS (Apple Silicon) and Windows, and on Linux it runs via Docker.
+You paste in a video link, choose the platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. They come with subtitles, a thumbnail, a title, a description and hashtags. Editing and rendering run on your computer. Whisper can create the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux it runs via Docker.
 
 - **Level:** Beginner
-- **Hardware:** CPU is enough · a GPU speeds up transcription and local models
+- **Hardware:** CPU is enough · GPU speeds up transcription and local models
 - **License:** MIT
 - **Links:** [GitHub](https://github.com/zhouxiaoka/autoclip)
 
@@ -14,7 +14,7 @@ Paste a video link, choose your platform (TikTok, Reels, YouTube Shorts …) and
 ### Linux
 
 ```bash
-# No desktop package for Linux – run it via Docker (requires Docker with Compose v2)
+# No desktop package for Linux – start via Docker (requires Docker with Compose v2)
 git clone https://github.com/zhouxiaoka/autoclip.git
 cd autoclip
 cp env.example .env
@@ -34,7 +34,7 @@ docker compose up -d
 # https://github.com/zhouxiaoka/autoclip/releases/latest
 # If Gatekeeper blocks it: System Settings → Privacy & Security → “Open Anyway”
 
-# Intel Macs: run it via Docker
+# Intel Macs: start via Docker
 git clone https://github.com/zhouxiaoka/autoclip.git
 cd autoclip
 cp env.example .env
@@ -46,7 +46,7 @@ docker compose up -d --build
 ### Windows
 
 ```powershell
-# Windows 10/11 (x64): download the “-setup.exe” file from the latest release and run it
+# Windows 10/11 (x64): download and run the “-setup.exe” file from the latest release
 # https://github.com/zhouxiaoka/autoclip/releases/latest
 # If SmartScreen appears: “More info” → “Run anyway”
 # Python and FFmpeg are already included in the installer

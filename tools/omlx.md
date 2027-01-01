@@ -2,10 +2,10 @@
 
 **Local AI server for Apple Silicon Macs with a menu bar app, built-in chat and model downloads**
 
-oMLX runs language models fast on your M-series Mac, and you control it from the menu bar. Open localhost:8000/admin for a dashboard with a chat window and model management, where you can also download models straight from Hugging Face. oMLX splits the KV cache across RAM and SSD, so even long conversations stay snappy. It also has an OpenAI- and Anthropic-compatible API for other apps.
+oMLX runs language models fast on your M-series Mac. You control it conveniently from the menu bar. At localhost:8000/admin you'll find a dashboard with a chat window and model management, and you can download models directly from Hugging Face. Because the KV cache is spread across RAM and SSD, even long conversations stay snappy. There's also an OpenAI- and Anthropic-compatible API for other apps.
 
 - **Level:** Beginner
-- **Hardware:** Mac with Apple Silicon (M1–M5) and macOS 15 Sequoia or later only · 16 GB RAM or more recommended
+- **Hardware:** Apple Silicon Macs only (M1–M5) with macOS 15 Sequoia or later · 16 GB RAM or more recommended
 - **License:** Apache-2.0
 - **Links:** [GitHub](https://github.com/jundot/omlx)
 
@@ -14,9 +14,9 @@ oMLX runs language models fast on your M-series Mac, and you control it from the
 ### macOS
 
 ```bash
-# Easiest way: download the .dmg from https://github.com/jundot/omlx/releases and drag the app into your Applications folder
+# Easiest way: download the .dmg from https://github.com/jundot/omlx/releases and drag the app to the Applications folder
 
-# Alternatively via Homebrew (no full Xcode required):
+# Alternatively, via Homebrew (without the full Xcode):
 brew tap jundot/omlx https://github.com/jundot/omlx
 brew install jundot/omlx/omlx
 

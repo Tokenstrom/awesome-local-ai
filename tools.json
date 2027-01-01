@@ -895,11 +895,11 @@
     "added": "2026-11-08",
     "colab": false,
     "en": {
-      "tagline": "A personal AI agent on your computer that you control via chat app and that gets tasks done for you",
-      "description": "OpenClaw runs as a service on your own computer. You talk to it through chat apps or the web interface, and it gets things done: editing files, running commands, doing research and remembering things. It works with cloud models using your own API key or with local models, for example via Ollama. The installer sets up Node.js and then goes straight into the guided setup. Important: the agent can make far-reaching changes to your system. Give it only the permissions it really needs, and don't install third-party skills without checking them first.",
+      "tagline": "A personal AI agent on your own computer that you control from a chat app and that gets tasks done for you",
+      "description": "OpenClaw runs as a service on your own computer. You talk to it through chat apps or the web interface, and it gets things done: editing files, running commands, doing research and remembering things. It works with cloud models using your own API key, or with local models, for example via Ollama. The installer sets up Node.js and then launches straight into guided onboarding. Important: the agent can reach deep into your system. Only give it the permissions it really needs, and don't install third-party skills without checking them first.",
       "hardware": "CPU is enough with a cloud model (your own API key) · GPU recommended for local models via Ollama",
-      "linux": "# Official install script: sets up Node.js, installs OpenClaw and starts the setup\ncurl -fsSL https://openclaw.ai/install.sh | bash\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
-      "mac": "# Official install script: sets up Node.js, installs OpenClaw and starts the setup\n# (alternative: .dmg from the GitHub releases)\ncurl -fsSL https://openclaw.ai/install.sh | bash\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
+      "linux": "# Official install script: sets up Node.js, installs OpenClaw and starts onboarding\ncurl -fsSL https://openclaw.ai/install.sh | bash\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
+      "mac": "# Official install script: sets up Node.js, installs OpenClaw and starts onboarding\n# (alternative: .dmg from the GitHub releases)\ncurl -fsSL https://openclaw.ai/install.sh | bash\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
       "windows": "# Official PowerShell installer (alternative: Windows Hub installer from the GitHub releases)\niwr -useb https://openclaw.ai/install.ps1 | iex\n\n# Check the installation\nopenclaw --version\nopenclaw doctor",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/openclaw/"
@@ -1188,12 +1188,12 @@
     "added": "2026-11-13",
     "colab": false,
     "en": {
-      "tagline": "The engine behind Ollama and LM Studio, ready to use directly, with a built-in browser chat UI.",
-      "description": "llama.cpp runs language models in GGUF format on your own computer, on CPUs as well as Nvidia, AMD and Apple GPUs. With a single command, it downloads a model from Hugging Face and starts a server with its own web chat UI and an OpenAI-compatible API. You often get new models and features sooner than in the apps built on top of it, and you get more control over the settings.",
-      "hardware": "A CPU is enough for small models · large ones need a GPU or Apple Silicon with plenty of memory",
-      "linux": "# Install llama.cpp with the official install script\ncurl -LsSf https://llama.app/install.sh | sh\n# or via Homebrew\nbrew install llama.cpp\n\n# Download a small test model and chat right in the terminal\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# Or start a server with a web chat UI (the address is shown in the terminal, usually http://localhost:8080)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
-      "mac": "# Install llama.cpp with the official install script\ncurl -LsSf https://llama.app/install.sh | sh\n# or via Homebrew\nbrew install llama.cpp\n\n# Download a small test model and chat right in the terminal\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# Or start a server with a web chat UI (the address is shown in the terminal, usually http://localhost:8080)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
-      "windows": "# Install llama.cpp in PowerShell with the official script\nirm https://llama.app/install.ps1 | iex\n# or via Winget\nwinget install llama.cpp\n\n# Download a small test model and chat right in the terminal\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# Or start a server with a web chat UI (the address is shown in the terminal, usually http://localhost:8080)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
+      "tagline": "The engine behind Ollama and LM Studio – ready to use directly, with a built-in chat interface in your browser.",
+      "description": "llama.cpp runs language models in GGUF format on your own computer, on CPUs as well as Nvidia, AMD and Apple graphics. A single command downloads a model from Hugging Face and starts a server with its own web chat interface and an OpenAI-compatible API. You often get new models and features sooner than in programs built on top of it, and you have more control over the settings.",
+      "hardware": "CPU is enough for small models · GPU or Apple Silicon with plenty of memory for large ones",
+      "linux": "# Install llama.cpp with the official install script\ncurl -LsSf https://llama.app/install.sh | sh\n# or via Homebrew\nbrew install llama.cpp\n\n# Download a small test model and chat right in the terminal\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# Or start a server with a web chat interface (the address is shown in the terminal, usually http://localhost:8080)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
+      "mac": "# Install llama.cpp with the official install script\ncurl -LsSf https://llama.app/install.sh | sh\n# or via Homebrew\nbrew install llama.cpp\n\n# Download a small test model and chat right in the terminal\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# Or start a server with a web chat interface (the address is shown in the terminal, usually http://localhost:8080)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
+      "windows": "# Install llama.cpp in PowerShell with the official script\nirm https://llama.app/install.ps1 | iex\n# or via Winget\nwinget install llama.cpp\n\n# Download a small test model and chat right in the terminal\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n# Or start a server with a web chat interface (the address is shown in the terminal, usually http://localhost:8080)\nllama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/llama-cpp/"
     },
@@ -1352,9 +1352,9 @@
     "colab": false,
     "en": {
       "tagline": "Runs huge open language models like GLM-5.3-Flash on a single gaming graphics card – with chat in your browser.",
-      "description": "Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, where you also get a live hardware display, and you can connect other programs through an OpenAI- or Anthropic-compatible API.",
+      "description": "Project Maya cleverly spreads very large AI models across your graphics card, RAM and SSD. That lets models with hundreds of billions of parameters, such as GLM-5.3-Flash, DeepSeek-V4.1-Flash or MiniMax-M3.1-Flash, run on just a single RTX card. The setup asks which model you want, downloads it and starts it. You then chat in the browser dashboard, where you also see a live view of your hardware, and you can connect other programs through an OpenAI- or Anthropic-compatible API.",
       "hardware": "NVIDIA RTX 20 or newer (or some AMD cards with ROCm 7) · at least 32 GB RAM, ideally 88 GB+ of RAM and VRAM combined · fast NVMe SSD with 75–470 GB free",
-      "linux": "# Requirements: NVIDIA driver, CUDA 12.x, g++ and Python 3.10+.\n# If anything is missing, the setup shows you the right command.\n# Download the project and start the setup (choose model, download, build, launch)\ngit clone https://github.com/mw00/project-maya.git && cd project-maya\n./setup.sh\n# Then open in your browser: http://127.0.0.1:8080\n\n# Optional: reads PDFs better\nsudo apt install poppler-utils",
+      "linux": "# Requirements: NVIDIA driver, CUDA 12.x, g++ and Python 3.10+.\n# If something is missing, the setup shows you the right command.\n# Download the project and start the setup (choose model, download, build, launch)\ngit clone https://github.com/mw00/project-maya.git && cd project-maya\n./setup.sh\n# Then open in your browser: http://127.0.0.1:8080\n\n# Optional: reads PDFs better\nsudo apt install poppler-utils",
       "mac": "",
       "windows": "# Requirements: NVIDIA driver + CUDA Toolkit 12.8, Visual Studio 2022 Build Tools (C++ desktop),\n# Git for Windows and 64-bit Python 3.10+, e.g.:\nwinget install -e --id Python.Python.3.12 --scope user\n\n# Open a new PowerShell window and download the project\ngit clone https://github.com/mw00/project-maya.git\ncd project-maya\n# Check your PC\n.\\START-MAYA.bat --check\n# Setup: specify the drive/folder for the models (adjust the path)\n.\\START-MAYA.bat --setup --models-dir \"D:\\Maya-models\"\n# Start Maya, then open http://127.0.0.1:8080 in your browser\n.\\START-MAYA.bat",
       "category": "Chat & Assistant",
@@ -1416,12 +1416,12 @@
     "added": "2026-11-19",
     "colab": false,
     "en": {
-      "tagline": "Turns long podcasts, interviews and talks into ready-to-post short clips with subtitles, straight from a link.",
-      "description": "Paste a video link, choose your platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. They come with subtitles, a thumbnail, title, description and hashtags. Editing and rendering run on your computer. Whisper can create the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. Ready-made installers are available for macOS (Apple Silicon) and Windows, and on Linux it runs via Docker.",
-      "hardware": "CPU is enough · a GPU speeds up transcription and local models",
-      "linux": "# No desktop package for Linux – run it via Docker (requires Docker with Compose v2)\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000\n\n# Only if you get permission errors for the folders:\ndocker compose run --rm --no-deps --user root --entrypoint sh autoclip -c 'chown -R autoclip:autoclip /app/data /app/logs /app/uploads'\ndocker compose up -d",
-      "mac": "# Apple Silicon: download the .dmg from the latest release and install it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If Gatekeeper blocks it: System Settings → Privacy & Security → “Open Anyway”\n\n# Intel Macs: run it via Docker\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000",
-      "windows": "# Windows 10/11 (x64): download the “-setup.exe” file from the latest release and run it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If SmartScreen appears: “More info” → “Run anyway”\n# Python and FFmpeg are already included in the installer",
+      "tagline": "Turns long podcasts, interviews and talks into finished short clips with subtitles, straight from a link.",
+      "description": "You paste in a video link, choose the platform (TikTok, Reels, YouTube Shorts …) and get up to ten scored clips. They come with subtitles, a thumbnail, a title, a description and hashtags. Editing and rendering run on your computer. Whisper can create the subtitles locally, and if you like, a local model via Ollama or LM Studio can handle the analysis instead of a cloud key. There are ready-made installers for macOS (Apple Silicon) and Windows; on Linux it runs via Docker.",
+      "hardware": "CPU is enough · GPU speeds up transcription and local models",
+      "linux": "# No desktop package for Linux – start via Docker (requires Docker with Compose v2)\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000\n\n# Only if you get permission errors for the folders:\ndocker compose run --rm --no-deps --user root --entrypoint sh autoclip -c 'chown -R autoclip:autoclip /app/data /app/logs /app/uploads'\ndocker compose up -d",
+      "mac": "# Apple Silicon: download the .dmg from the latest release and install it\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If Gatekeeper blocks it: System Settings → Privacy & Security → “Open Anyway”\n\n# Intel Macs: start via Docker\ngit clone https://github.com/zhouxiaoka/autoclip.git\ncd autoclip\ncp env.example .env\nmkdir -p data logs uploads\ndocker compose up -d --build\n# Then open in your browser: http://localhost:3000",
+      "windows": "# Windows 10/11 (x64): download and run the “-setup.exe” file from the latest release\n# https://github.com/zhouxiaoka/autoclip/releases/latest\n# If SmartScreen appears: “More info” → “Run anyway”\n# Python and FFmpeg are already included in the installer",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/autoclip/"
     },
@@ -1448,11 +1448,11 @@
     "added": "2026-11-19",
     "colab": false,
     "en": {
-      "tagline": "A self-hosted AI workspace with chat, agents, research, documents, email and notes.",
-      "description": "Odysseus is PewDiePie's open-source alternative to paying for ChatGPT. You chat with local models or bring your own API keys, let agents run multi-step web research, and compare models blind, side by side. It also comes with a document editor, an email inbox that summarizes your mail, and notes, tasks and a calendar. The \"Cookbook\" recommends models that fit your hardware and downloads them for you. All your data stays on your machine.",
-      "hardware": "A CPU is enough for small models · a GPU (NVIDIA/AMD) is much faster",
-      "linux": "# Option 1: Docker (recommended)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\ncp .env.example .env       # optional\ndocker compose up -d --build\n# Get the admin password from the logs:\ndocker compose logs odysseus\n# Then open your browser (the address is in the README and the setup guide)\n\n# Option 2: native (requires Python 3.11+, plus tmux for the Cookbook)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython setup.py\npython -m uvicorn app:app --host 127.0.0.1 --port 7000\n# Then open in your browser: http://localhost:7000",
-      "mac": "# Quick route: the script installs the dependencies via Homebrew and starts everything\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\n./start-macos.sh\n# Then open in your browser: http://127.0.0.1:7860\n# Note: Docker on a Mac can't use the Metal GPU, so the native setup is the better choice",
+      "tagline": "Self-hosted AI workspace with chat, agents, research, documents, email and notes.",
+      "description": "Odysseus is PewDiePie's open-source alternative to ChatGPT subscriptions. You chat with local models or through your own API keys, let agents carry out multi-step web research, and compare models blind, side by side. There's also a document editor, an email inbox with summaries, plus notes, tasks and a calendar. The “Cookbook” recommends models that suit your hardware and downloads them for you. All your data stays on your machine.",
+      "hardware": "CPU is enough for small models · GPU (NVIDIA/AMD) is much faster",
+      "linux": "# Option 1: Docker (recommended)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\ncp .env.example .env       # optional\ndocker compose up -d --build\n# Get the admin password from the logs:\ndocker compose logs odysseus\n# Then open your browser (the address is in the README or the setup guide)\n\n# Option 2: native (requires Python 3.11+, plus tmux for the Cookbook)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython setup.py\npython -m uvicorn app:app --host 127.0.0.1 --port 7000\n# Then open in your browser: http://localhost:7000",
+      "mac": "# Quick route: the script installs the dependencies via Homebrew and starts everything\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\n./start-macos.sh\n# Then open in your browser: http://127.0.0.1:7860\n# Note: Docker on a Mac can't use the Metal GPU, so running natively is the better choice",
       "windows": "# Requires Python 3.11+; Git for Windows recommended (for Cookbook downloads and the agent terminal)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\n# Launch script (safe to run as often as you like)\npowershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1\n# Then open http://localhost:7000 and sign in with the generated admin password",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/odysseus/"
@@ -1515,10 +1515,10 @@
     "colab": false,
     "en": {
       "tagline": "Desktop app for local language models with built-in model search, an image and audio studio, and one-click agent launch",
-      "description": "Atomic Chat lets you download open models like Qwen, Gemma, Llama or Mistral straight from Hugging Face and chat privately on your own computer. It supports GGUF and MLX. The app comes with more than a dozen inference engines, including llama.cpp, MLX and vLLM. You also get an OpenAI-compatible API on localhost, MCP support and coding agents like OpenCode that you can launch with a click. Cloud providers are optional and use your own key.",
+      "description": "Atomic Chat lets you download open models such as Qwen, Gemma, Llama or Mistral straight from Hugging Face and chat privately on your own computer. It supports GGUF and MLX. The app comes with more than a dozen inference engines, including llama.cpp, MLX and vLLM. You also get an OpenAI-compatible API on localhost, MCP support and coding agents like OpenCode that you launch with a click. If you want, you can add cloud providers with your own key.",
       "hardware": "CPU is enough for small models · 8 GB RAM for 3B, 16 GB for 7B, 32 GB for 13B · GPU (Vulkan/Metal) speeds things up",
-      "linux": "# Option A: download the AppImage from github.com/AtomicBot-ai/Atomic-Chat/releases, then:\nchmod +x Atomic.Chat_*_amd64.AppImage\n./Atomic.Chat_*_amd64.AppImage\n# If it asks for FUSE (Debian/Ubuntu):\nsudo apt install fuse libfuse2\n\n# Option B: set up the package repository for Debian/Ubuntu (updates then come through apt)\ncurl -fsSL https://atomic-chat-packages.fsn1.your-objectstorage.com/atomic-chat.gpg | sudo tee /usr/share/keyrings/atomic-chat-app.gpg >/dev/null\necho \"deb [signed-by=/usr/share/keyrings/atomic-chat-app.gpg] https://atomic-chat-packages.fsn1.your-objectstorage.com/deb stable main\" | sudo tee /etc/apt/sources.list.d/atomic-chat-app.list\nsudo apt update && sudo apt install atomic-chat\n\n# Fedora 40+:\nsudo curl -fsSL -o /etc/yum.repos.d/atomic-chat-app.repo https://atomic-chat-packages.fsn1.your-objectstorage.com/rpm/atomic-chat.repo\nsudo dnf install atomic-chat\n\n# Arch Linux (AUR):\nyay -S atomic-chat-bin",
-      "mac": "# macOS 13.6 or later: download the latest Mac file (universal) from github.com/AtomicBot-ai/Atomic-Chat/releases\n# Open the file, drag Atomic Chat into your Applications folder, then launch it",
+      "linux": "# Option A: download the AppImage from github.com/AtomicBot-ai/Atomic-Chat/releases, then:\nchmod +x Atomic.Chat_*_amd64.AppImage\n./Atomic.Chat_*_amd64.AppImage\n# If you're asked for FUSE (Debian/Ubuntu):\nsudo apt install fuse libfuse2\n\n# Option B: set up the package repository for Debian/Ubuntu (updates then arrive via apt)\ncurl -fsSL https://atomic-chat-packages.fsn1.your-objectstorage.com/atomic-chat.gpg | sudo tee /usr/share/keyrings/atomic-chat-app.gpg >/dev/null\necho \"deb [signed-by=/usr/share/keyrings/atomic-chat-app.gpg] https://atomic-chat-packages.fsn1.your-objectstorage.com/deb stable main\" | sudo tee /etc/apt/sources.list.d/atomic-chat-app.list\nsudo apt update && sudo apt install atomic-chat\n\n# Fedora 40+:\nsudo curl -fsSL -o /etc/yum.repos.d/atomic-chat-app.repo https://atomic-chat-packages.fsn1.your-objectstorage.com/rpm/atomic-chat.repo\nsudo dnf install atomic-chat\n\n# Arch Linux (AUR):\nyay -S atomic-chat-bin",
+      "mac": "# macOS 13.6 or later: download the latest Mac file (universal) from github.com/AtomicBot-ai/Atomic-Chat/releases\n# Open the file, drag Atomic Chat into the “Applications” folder, then launch it",
       "windows": "# Windows 10/11: download the installer (x64-setup.exe) from github.com/AtomicBot-ai/Atomic-Chat/releases\n# Double-click the installer to run it, then open Atomic Chat from the Start menu",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/atomic-chat/"
@@ -1611,12 +1611,12 @@
     "added": "2026-11-23",
     "colab": false,
     "en": {
-      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM.",
-      "description": "FreeVideo is a launcher for the MiniMax H3 video model, which it runs in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple silicon Macs. The videos measure about 768 pixels on the short edge.",
-      "hardware": "NVIDIA GPU with 8 GB+ VRAM + 16 GB RAM · Mac with Apple silicon (preview version, tested with 24 GB)",
-      "linux": "# Option 1: download the AppImage, make it executable and run it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
-      "mac": "# Apple silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app to the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it on first launch.\n# See docs/Mac.md in the repository for how to allow it.",
-      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Run it, then select a ComfyUI folder or let it install a new one\n# 3. Click \"Install & launch\"",
+      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, starting at just 8 GB of VRAM.",
+      "description": "FreeVideo is a launcher for the MiniMax H3 video model, running in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple Silicon Macs. Videos measure around 768 pixels on the short edge.",
+      "hardware": "NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB)",
+      "linux": "# Option 1: download the AppImage, make it executable and launch it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
+      "mac": "# Apple Silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it the first time you launch it.\n# See docs/Mac.md in the repository for how to allow it.",
+      "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Launch it, then choose a ComfyUI folder or have it do a fresh install\n# 3. Click \"Install & launch\"",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/freevideo/"
     },
@@ -2037,12 +2037,12 @@
     "added": "2026-12-04",
     "colab": false,
     "en": {
-      "tagline": "One app to install and manage ComfyUI, Forge, Fooocus and more – with a shared model library.",
-      "description": "Stability Matrix is a launch hub for image AI: with a single click you install front ends like ComfyUI, Stable Diffusion WebUI Forge, Fooocus or SD.Next and keep them up to date. All front ends share one model folder, and you download models from CivitAI or Hugging Face right inside the app. The portable app ships with Python, Git and other dependencies built in.",
-      "hardware": "Nvidia GPU with 6–8 GB+ VRAM recommended · Mac only with Apple Silicon · plenty of disk space for models",
-      "linux": "# Download the official Linux package (ZIP containing an AppImage)\nwget https://github.com/LykosAI/StabilityMatrix/releases/latest/download/StabilityMatrix-linux-x64.zip\n# Extract, make executable and launch\nunzip StabilityMatrix-linux-x64.zip\nchmod +x StabilityMatrix.AppImage\n./StabilityMatrix.AppImage\n# Note: newer versions need the fuse3 package (install it via your package manager).\n# Without FUSE, use this:\n# ./StabilityMatrix.AppImage --appimage-extract-and-run",
-      "mac": "# Only for Macs with Apple Silicon (M1 or later)\n# 1. Download the DMG:\n#    https://github.com/LykosAI/StabilityMatrix/releases/latest/download/StabilityMatrix-macos-arm64.dmg\n# 2. Open the disk image and drag \"Stability Matrix.app\" into the Applications folder\n# 3. Launch it from Applications – if Gatekeeper blocks it, right-click and choose \"Open\"",
-      "windows": "# 1. Download the ZIP:\n#    https://github.com/LykosAI/StabilityMatrix/releases/latest/download/StabilityMatrix-win-x64.zip\n# 2. Extract it to the folder where you want Stability Matrix to live\n# 3. Run StabilityMatrix.exe (if SmartScreen appears: \"More info\" > \"Run anyway\")\n# If you get an error about a missing c10.dll, install the Visual C++ Redistributable:\n#    https://aka.ms/vc14/vc_redist.x64.exe",
+      "tagline": "One program installs and manages ComfyUI, Forge, Fooocus and more – with a shared model library.",
+      "description": "Stability Matrix is a launch hub for image AI: with a click, you install interfaces such as ComfyUI, Stable Diffusion WebUI Forge, Fooocus or SD.Next and keep them up to date. All of them share one model folder, and you can download models from CivitAI or Hugging Face right in the app. The portable program comes with Python, Git and other dependencies built in.",
+      "hardware": "Nvidia GPU with at least 6–8 GB VRAM recommended · Mac with Apple Silicon only · plenty of disk space for models",
+      "linux": "# Download the official Linux package (ZIP with AppImage)\nwget https://github.com/LykosAI/StabilityMatrix/releases/latest/download/StabilityMatrix-linux-x64.zip\n# Unpack, make executable and launch\nunzip StabilityMatrix-linux-x64.zip\nchmod +x StabilityMatrix.AppImage\n./StabilityMatrix.AppImage\n# Note: newer versions need the fuse3 package (install it via your package manager).\n# Without FUSE, use this:\n# ./StabilityMatrix.AppImage --appimage-extract-and-run",
+      "mac": "# Only for Macs with Apple Silicon (M1 or later)\n# 1. Download the DMG:\n#    https://github.com/LykosAI/StabilityMatrix/releases/latest/download/StabilityMatrix-macos-arm64.dmg\n# 2. Open the disk image and drag \"Stability Matrix.app\" into the Applications folder\n# 3. Launch it from Applications – if Gatekeeper blocks it, right-click > \"Open\"",
+      "windows": "# 1. Download the ZIP:\n#    https://github.com/LykosAI/StabilityMatrix/releases/latest/download/StabilityMatrix-win-x64.zip\n# 2. Unpack it into the folder where you want Stability Matrix to live\n# 3. Launch StabilityMatrix.exe (if SmartScreen appears: \"More info\" > \"Run anyway\")\n# If you get an error about a missing c10.dll, install the Visual C++ Redistributable:\n#    https://aka.ms/vc14/vc_redist.x64.exe",
       "category": "Image generation",
       "guide": "https://tokenstrom.com/tools/stability-matrix/"
     },
@@ -2070,11 +2070,11 @@
     "added": "2026-12-05",
     "colab": false,
     "en": {
-      "tagline": "A desktop app that runs multiple AI coding agents in parallel, each in its own workspace.",
-      "description": "With Orca, you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep track of them in one interface. Each agent gets its own Git worktree so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run on your own accounts. To keep it free, use something like OpenCode with a local model. There's also a companion app for iOS and Android.",
-      "hardware": "A CPU is enough (the agents and their models do the heavy lifting)",
-      "linux": "# Download the AppImage from the official release\nwget https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage\n# make it executable and launch it\nchmod +x orca-linux.AppImage\n./orca-linux.AppImage\n\n# Alternative for Arch Linux (AUR)\nyay -S stably-orca-bin",
-      "mac": "# Install via Homebrew\nbrew install --cask stablyai/orca/orca\n# update later\nbrew upgrade --cask stablyai/orca/orca\n\n# or download the DMG: Apple Silicon\n# https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg\n# Intel Mac\n# https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg",
+      "tagline": "Desktop app that runs multiple AI coding agents in parallel – each in its own workspace.",
+      "description": "Orca lets you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep an eye on them all in one interface. Each agent gets its own Git worktree, so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run through your own accounts – one way to keep things free is OpenCode with a local model. There's also a companion app for iOS and Android.",
+      "hardware": "CPU is enough (the agents and their models do the heavy lifting)",
+      "linux": "# Download the AppImage from the official release\nwget https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage\n# Make it executable and launch it\nchmod +x orca-linux.AppImage\n./orca-linux.AppImage\n\n# Alternative for Arch Linux (AUR)\nyay -S stably-orca-bin",
+      "mac": "# Install via Homebrew\nbrew install --cask stablyai/orca/orca\n# Update later\nbrew upgrade --cask stablyai/orca/orca\n\n# Or download the DMG: Apple Silicon\n# https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg\n# Intel Mac\n# https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg",
       "windows": "# Download the installer and double-click to run it:\n# https://github.com/stablyai/orca/releases/latest/download/orca-windows-setup.exe",
       "category": "Coding",
       "guide": "https://tokenstrom.com/tools/orca-ide/"
@@ -2103,11 +2103,11 @@
     "added": "2026-12-06",
     "colab": false,
     "en": {
-      "tagline": "A local AI engine with a desktop app that runs even very large language models on your gaming PC or Mac.",
-      "description": "Strata is a free desktop app with its own engine. It brings large Mixture-of-Experts models to ordinary computers by smartly combining your graphics card, RAM and SSD. On first launch, the app downloads the right engine for your GPU. Then you pick a model and start chatting. Strata also provides an OpenAI- and Anthropic-compatible API on your machine, so you can hook up other programs such as coding assistants. The easiest way to install is the desktop app from the releases page (.exe, .AppImage or .dmg); the terminal commands below are the alternative.",
-      "hardware": "NVIDIA RTX, supported AMD Radeon or Intel Arc GPU (Arc on Linux only), or an Apple Silicon Mac with macOS 15+ · how much VRAM and RAM you need depends on the model · SSD recommended",
-      "linux": "# Easiest way: download the AppImage from https://github.com/Niko1221/Strata/releases/latest and launch it\n# Alternatively, install the terminal app (official install script):\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n# Launch Strata (use --plan first to see what's still missing)\nstrata launch",
-      "mac": "# Apple Silicon with macOS 15+ only: download the .dmg from https://github.com/Niko1221/Strata/releases/latest and drag Strata into the Applications folder\n# Alternatively, install the terminal app:\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n# Launch Strata (if the command isn't found: ~/.local/bin/strata)\nstrata launch",
+      "tagline": "Local AI engine with a desktop app: runs even very large language models on your gaming PC or Mac.",
+      "description": "Strata is a free desktop app with its own engine. It brings large mixture-of-experts models to ordinary computers by cleverly combining graphics card, RAM and SSD. On first launch, the app downloads the right engine for your graphics card. Then you pick a model and start chatting. Strata also provides an OpenAI- and Anthropic-compatible API on your computer that you can connect other programs to, such as coding assistants. The easiest way to install it is the desktop app from the release page (.exe, .AppImage or .dmg); the terminal commands below are the alternative.",
+      "hardware": "NVIDIA RTX, supported AMD Radeon or Intel Arc GPU (Arc on Linux only), or an Apple Silicon Mac with macOS 15 or later · VRAM and RAM requirements depend on the model · SSD recommended",
+      "linux": "# Easiest way: download the AppImage from https://github.com/Niko1221/Strata/releases/latest and launch it\n# Alternatively, install the terminal app (official install script):\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n# Launch Strata (add --plan to see what's still missing first)\nstrata launch",
+      "mac": "# Apple Silicon with macOS 15 or later only: download the .dmg from https://github.com/Niko1221/Strata/releases/latest and drag Strata to the Applications folder\n# Alternatively, install the terminal app:\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n# Launch Strata (if the command isn't found: ~/.local/bin/strata)\nstrata launch",
       "windows": "# Easiest way: download the setup .exe from https://github.com/Niko1221/Strata/releases/latest and run it\n# Alternatively, install the terminal app in PowerShell:\nirm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex\n# Then open a new terminal and launch Strata\nstrata launch",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/strata/"
@@ -2136,10 +2136,10 @@
     "colab": false,
     "en": {
       "tagline": "Local AI server for Apple Silicon Macs with a menu bar app, built-in chat and model downloads",
-      "description": "oMLX runs language models fast on your M-series Mac, and you control it from the menu bar. Open localhost:8000/admin for a dashboard with a chat window and model management, where you can also download models straight from Hugging Face. oMLX splits the KV cache across RAM and SSD, so even long conversations stay snappy. It also has an OpenAI- and Anthropic-compatible API for other apps.",
-      "hardware": "Mac with Apple Silicon (M1–M5) and macOS 15 Sequoia or later only · 16 GB RAM or more recommended",
+      "description": "oMLX runs language models fast on your M-series Mac. You control it conveniently from the menu bar. At localhost:8000/admin you'll find a dashboard with a chat window and model management, and you can download models directly from Hugging Face. Because the KV cache is spread across RAM and SSD, even long conversations stay snappy. There's also an OpenAI- and Anthropic-compatible API for other apps.",
+      "hardware": "Apple Silicon Macs only (M1–M5) with macOS 15 Sequoia or later · 16 GB RAM or more recommended",
       "linux": "",
-      "mac": "# Easiest way: download the .dmg from https://github.com/jundot/omlx/releases and drag the app into your Applications folder\n\n# Alternatively via Homebrew (no full Xcode required):\nbrew tap jundot/omlx https://github.com/jundot/omlx\nbrew install jundot/omlx/omlx\n\n# Start the server in the background\nomlx start\n\n# Then open the chat in your browser: http://localhost:8000/admin/chat\n\n# Update later\nbrew update && brew upgrade omlx",
+      "mac": "# Easiest way: download the .dmg from https://github.com/jundot/omlx/releases and drag the app to the Applications folder\n\n# Alternatively, via Homebrew (without the full Xcode):\nbrew tap jundot/omlx https://github.com/jundot/omlx\nbrew install jundot/omlx/omlx\n\n# Start the server in the background\nomlx start\n\n# Then open the chat in your browser: http://localhost:8000/admin/chat\n\n# Update later\nbrew update && brew upgrade omlx",
       "windows": "",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/omlx/"
@@ -2168,11 +2168,11 @@
     "added": "2026-12-09",
     "colab": false,
     "en": {
-      "tagline": "Local AI app that spreads large language models across GPU, RAM and SSD, no pro hardware required",
-      "description": "Magnitude is a desktop app built on its own Rust engine. It offloads the weights of large models in tiers. The parts used most stay in VRAM (video memory), and the rest sits in RAM or on the SSD. On first launch it checks your machine, suggests models that fit, downloads them with one click and takes you straight to the chat. You can connect coding agents like OpenCode or Codex with one click, and other programs through an OpenAI-compatible API.",
-      "hardware": "CPU is enough · Apple Silicon, NVIDIA, AMD or Intel GPU is much faster · a fast NVMe SSD helps with large models",
-      "linux": "# Desktop app via install script (detects architecture and package format on its own, needs curl and openssl)\ncurl -fsSL https://magnitude.dev/install.sh | sh -s -- --desktop\n\n# Alternatively: install a downloaded package (adjust the file name if needed)\n# Ubuntu/Debian:\nsudo apt update\nsudo apt install ./magnitude-desktop.deb\n# Fedora/Red Hat:\nsudo dnf install ./magnitude-desktop.rpm\n# Arch:\nsudo pacman -U ./magnitude-desktop.pkg.tar.zst\n\n# Then open Magnitude from your applications menu",
-      "mac": "# Install the desktop app (Apple Silicon or Intel, macOS 15 Sequoia or later)\ncurl -fsSL https://magnitude.dev/install.sh | sh -s -- --desktop\n\n# Then launch Magnitude from your Applications folder",
+      "tagline": "Local AI app that spreads large language models across GPU, RAM and SSD – no professional hardware required",
+      "description": "Magnitude is a desktop app with its own Rust engine. It offloads the weights of large models in tiers: what's needed often stays in VRAM, and the rest sits in RAM or on the SSD. On first launch, it checks your computer, suggests suitable models, downloads them with one click and takes you straight to the chat. You can connect coding agents such as OpenCode or Codex with one click, and other programs through an OpenAI-compatible API.",
+      "hardware": "CPU is enough · Apple Silicon, NVIDIA, AMD or Intel GPU much faster · fast NVMe SSD helps with large models",
+      "linux": "# Desktop app via install script (detects architecture and package format automatically, requires curl and openssl)\ncurl -fsSL https://magnitude.dev/install.sh | sh -s -- --desktop\n\n# Alternatively, install a downloaded package (adjust the file name if needed)\n# Ubuntu/Debian:\nsudo apt update\nsudo apt install ./magnitude-desktop.deb\n# Fedora/Red Hat:\nsudo dnf install ./magnitude-desktop.rpm\n# Arch:\nsudo pacman -U ./magnitude-desktop.pkg.tar.zst\n\n# Then open Magnitude from the application menu",
+      "mac": "# Install the desktop app (Apple Silicon or Intel, macOS 15 Sequoia or later)\ncurl -fsSL https://magnitude.dev/install.sh | sh -s -- --desktop\n\n# Then launch Magnitude from the Applications folder",
       "windows": "# Install the desktop app in PowerShell\n& ([scriptblock]::Create((irm https://magnitude.dev/install.ps1))) -Desktop\n\n# Then open Magnitude from the Start menu",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/magnitude/"
@@ -2193,19 +2193,19 @@
     "name": "GenOffice",
     "category": "dokumente",
     "level": "beginner",
-    "license": "Apache-2.0 (ee/ folder under an Enterprise license)",
+    "license": "Apache-2.0 (ee/ folder under an enterprise license)",
     "links": {
       "github": "genspark-ai/genoffice"
     },
     "added": "2026-12-11",
     "colab": false,
     "en": {
-      "tagline": "Free office suite with a built-in AI assistant for Word, Excel, PowerPoint and PDF that also works with local models.",
-      "description": "GenOffice includes editors for documents, spreadsheets, slides, PDF, Markdown and HTML, and it works with real .docx, .xlsx and .pptx files. The built-in AI suggests edits right inside the document as tracked changes. It also converts PDFs to Word and answers questions about your files. You can sign in with Genspark, use your own API key, or connect a local OpenAI-compatible server like Ollama or LM Studio. Your files stay on your drive.",
-      "hardware": "CPU is enough · for local AI you also need a model server like Ollama",
+      "tagline": "Free office suite with a built-in AI assistant – Word, Excel, PowerPoint and PDF, with local models too.",
+      "description": "GenOffice comes with editors for documents, spreadsheets, slides, PDF, Markdown and HTML, and works on real .docx, .xlsx and .pptx files. The built-in AI suggests edits right in the document as tracked changes. It converts PDFs to Word and answers questions about your files. You sign in with Genspark, or use your own API key or a local OpenAI-compatible server such as Ollama or LM Studio; your files stay on your drive.",
+      "hardware": "CPU is enough · for local AI you also need a model server such as Ollama",
       "linux": "# Download the right file from https://github.com/genspark-ai/genoffice/releases\n# Ubuntu/Debian 22.04 or later: install the .deb (replace <version> with the version number, e.g. 0.14.625)\nsudo apt install ./genoffice_<version>_amd64.deb\n# Fedora / RHEL:\nsudo dnf install ./genoffice-<version>.x86_64.rpm\n# openSUSE:\nsudo zypper install ./genoffice-<version>.x86_64.rpm\n# Other distributions: AppImage (needs FUSE 2; on Ubuntu 24.04 the package is called libfuse2t64)\nsudo apt install libfuse2\nchmod +x GenOffice-<version>.AppImage\n./GenOffice-<version>.AppImage",
-      "mac": "# Download the .dmg from https://github.com/genspark-ai/genoffice/releases (macOS 11 or later)\n# Apple Silicon: GenOffice-<version>-arm64.dmg · Intel Mac: GenOffice-<version>.dmg\n# Open the .dmg and drag GenOffice into your Applications folder (the installer is signed)",
-      "windows": "# Download the installer from https://github.com/genspark-ai/genoffice/releases (Windows 10 or later)\n# Regular PCs: GenOfficeSetup-v<version>-x64.exe\n# Windows on Arm (Snapdragon X): GenOfficeSetup-v<version>-arm64.exe\n# Double-click the installer to run it (it's signed)",
+      "mac": "# Download the .dmg from https://github.com/genspark-ai/genoffice/releases (macOS 11 or later)\n# Apple Silicon: GenOffice-<version>-arm64.dmg · Intel Mac: GenOffice-<version>.dmg\n# Open the .dmg and drag GenOffice to the Applications folder (the installer is signed)",
+      "windows": "# Download the installer from https://github.com/genspark-ai/genoffice/releases (Windows 10 or later)\n# Standard PCs: GenOfficeSetup-v<version>-x64.exe\n# Windows on Arm (Snapdragon X): GenOfficeSetup-v<version>-arm64.exe\n# Double-click the installer to run it (it is signed)",
       "category": "Documents",
       "guide": "https://tokenstrom.com/tools/genoffice/"
     },
@@ -2267,10 +2267,10 @@
     "colab": false,
     "en": {
       "tagline": "Personal AI agent from Nous Research that remembers you and learns from the tasks it completes.",
-      "description": "Hermes Agent is an AI assistant for the terminal. It remembers things across sessions and creates its own “skills” from tasks it has finished. It can also schedule recurring jobs, and if you want, you can reach it via Telegram, Discord, Signal or WhatsApp. It works with cloud providers and can also run fully locally with Ollama. The easiest way to start is “ollama launch hermes”. Pick a model that supports tool calling and has a large context window.",
-      "hardware": "CPU is enough for the agent · for local models with Ollama, a GPU with 8–12 GB VRAM or a Mac with 16 GB+ is recommended",
-      "linux": "# Option A: via Ollama (installs Hermes and picks a local model)\nollama launch hermes\n\n# Option B: install Hermes directly\ncurl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\n# Reload your shell and start\nsource ~/.bashrc\nhermes\n# Local with Ollama: in the setup assistant choose More providers… → Custom endpoint → http://127.0.0.1:11434/v1, leave the API key empty\n\n# Switch models later\nhermes model",
-      "mac": "# Option A: via Ollama (installs Hermes and picks a local model)\nollama launch hermes\n\n# Option B: install Hermes directly\ncurl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\n# Reload your shell and start\nsource ~/.zshrc\nhermes\n\n# Switch models later\nhermes model",
+      "description": "Hermes Agent is an AI assistant for the terminal. It remembers things across sessions, creates its own “skills” from completed tasks, schedules recurring jobs and, if you like, can also be reached via Telegram, Discord, Signal or WhatsApp. It works with cloud providers but also runs fully locally with Ollama: the easiest way to start is “ollama launch hermes”. Pick a model that supports tool calling and use a large context.",
+      "hardware": "CPU is enough for the agent · for local models with Ollama, a GPU with at least 8–12 GB VRAM or a Mac with 16 GB+ is recommended",
+      "linux": "# Option A: via Ollama (installs Hermes and selects a local model)\nollama launch hermes\n\n# Option B: install Hermes directly\ncurl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\n# Reload the shell and start\nsource ~/.bashrc\nhermes\n# Local with Ollama: in the wizard, More providers… → Custom endpoint → http://127.0.0.1:11434/v1, leave the API key empty\n\n# Switch models later\nhermes model",
+      "mac": "# Option A: via Ollama (installs Hermes and selects a local model)\nollama launch hermes\n\n# Option B: install Hermes directly\ncurl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\n# Reload the shell and start\nsource ~/.zshrc\nhermes\n\n# Switch models later\nhermes model",
       "windows": "# In PowerShell: install Hermes (fetches Python, Node.js, FFmpeg etc. automatically)\niex (irm https://hermes-agent.nousresearch.com/install.ps1)\n# Reopen PowerShell and start\nhermes\n# Alternative if Ollama is installed:\nollama launch hermes",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/hermes-agent/"
@@ -2291,7 +2291,7 @@
     "name": "ACE Music V1 Flash",
     "category": "musik",
     "level": "intermediate",
-    "license": "Apache-2.0 (code) · model weights: ACE Music v1 Flash Community License",
+    "license": "Apache-2.0 (code) · Model weights: ACE Music v1 Flash Community License",
     "links": {
       "website": "https://acemusic.ai",
       "github": "ACE-Music/ACE-Music-V1-Flash"
@@ -2299,12 +2299,12 @@
     "added": "2026-12-18",
     "colab": false,
     "en": {
-      "tagline": "Full songs with vocals from a short description – locally, generated faster than they play.",
-      "description": "ACE Music V1 Flash turns a description and optional lyrics into complete songs with vocals or purely instrumental tracks, up to 10 minutes long. There's a desktop app for Windows, macOS and Linux, plus a web interface where you can listen to the song while it's still being generated. You need about 13 GB of disk space and a GPU with at least 8 GB of VRAM. It runs on NVIDIA, AMD, Apple Silicon, Vulkan or, if need be, on the CPU.",
-      "hardware": "GPU with 8 GB+ VRAM or Apple Silicon · CPU works, but slowly · approx. 13 GB disk space",
-      "linux": "# One-liner from the official guide (Linux x86-64): installs the acemusic program, the Python environment and the matching models\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Alternatively, the desktop app: download ACE-Music-Linux-x86_64.AppImage from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (adjust the path to your models folder)\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
-      "mac": "# One-liner from the official guide (Apple Silicon only, uses MLX)\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Alternatively, the desktop app: download ACE-Music-macOS-arm64.dmg from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (adjust the path to your models folder)\n# Note: the program lives in ~/.local/bin – this needs to be in your PATH\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
-      "windows": "# One-liner from the official guide (PowerShell)\nirm https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.ps1 | iex\n\n# Alternatively, the desktop app: download and run ACE-Music-Windows-x64-setup.exe from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n# On first launch, the app walks you through hardware detection and the model download, then click \"Start\"\n\n# Set up in the terminal and start the service (adjust the path to your models folder)\nacemusic setup\nacemusic service start --models C:\\path\\to\\models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac",
+      "tagline": "Full songs with vocals from a short description – local, and generated faster than they play.",
+      "description": "ACE Music V1 Flash turns a description and optional lyrics into complete songs, with vocals or purely instrumental, up to 10 minutes long. There's a desktop app for Windows, macOS and Linux, plus a web interface where you can listen to the song while it's still being generated. You need around 13 GB of disk space and a graphics card with at least 8 GB of memory. Runs on NVIDIA, AMD, Apple Silicon, Vulkan or, if need be, the CPU.",
+      "hardware": "GPU with at least 8 GB VRAM or Apple Silicon · CPU possible but slow · approx. 13 GB disk space",
+      "linux": "# One-liner from the official guide (Linux x86-64): installs the acemusic program, the Python environment and the right models\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Or use the desktop app: download ACE-Music-Linux-x86_64.AppImage from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (adjust the path to your model folder)\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
+      "mac": "# One-liner from the official guide (Apple Silicon only, uses MLX)\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Or use the desktop app: download ACE-Music-macOS-arm64.dmg from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (adjust the path to your model folder)\n# Note: the program is in ~/.local/bin – this must be in your PATH\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
+      "windows": "# One-liner from the official guide (PowerShell)\nirm https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.ps1 | iex\n\n# Or use the desktop app: download ACE-Music-Windows-x64-setup.exe from the release page and run it\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n# On first launch, the app guides you through hardware detection and the model download, then click \"Start\"\n\n# Set up in the terminal and start the service (adjust the path to your model folder)\nacemusic setup\nacemusic service start --models C:\\path\\to\\models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac",
       "category": "Music",
       "guide": "https://tokenstrom.com/tools/ace-music-v1-flash/"
     },
@@ -2365,12 +2365,12 @@
     "added": "2026-12-25",
     "colab": false,
     "en": {
-      "tagline": "A creative studio for AI images with a canvas, layers and a gallery – entirely on your computer.",
-      "description": "Invoke generates images from text and lets you keep working on them on a canvas with layers, brushes and text, including PSD export. All you need is the launcher: It installs, updates and starts everything with a click, including the required Python. Projects are especially handy, saving the canvas, workflows and gallery together in one file.",
-      "hardware": "GPU with 4 GB+ VRAM (SD 1.5), 8 GB for SDXL/Z-Image · Nvidia GTX 16xx or later, AMD, Intel Arc · Mac with M1 or later, 16 GB RAM recommended",
+      "tagline": "Creative studio for AI images with canvas, layers and gallery – entirely on your computer.",
+      "description": "Invoke generates images from text and lets you keep working on them on a canvas with layers, brushes and text, including PSD export. All you need is the launcher: it installs, updates and starts everything with a click, including the required Python. Projects are especially handy: they save the canvas, workflows and gallery together in one file.",
+      "hardware": "GPU with at least 4 GB VRAM (SD 1.5), 8 GB for SDXL/Z-Image · Nvidia GTX 16xx or newer, AMD, Intel Arc · Mac with M1 or newer, 16 GB RAM recommended",
       "linux": "# 1. Download the launcher (AppImage) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest.AppImage\n# 2. Mark it as executable in the file properties\n# 3. Double-click the AppImage to start it\n# 4. Click \"Install\" in the launcher and follow the steps\n# 5. Create the local administrator account when you first open it",
-      "mac": "# Apple Silicon only, macOS 14 or later\n# 1. Download the launcher (DMG) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest-arm64.dmg\n# 2. Open the DMG and drag the app into \"Applications\"\n# 3. Start the launcher, click \"Install\" and follow the steps\n# 4. Create the local administrator account when you first open it",
-      "windows": "# Windows 10 or later\n# 1. Download the launcher (EXE) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition.Setup.latest.exe\n# 2. Run the EXE – the launcher is installed and started\n# 3. Click \"Install\" in the launcher and follow the steps\n# 4. Create the local administrator account when you first open it\n# Warning: Make a backup before upgrading from version 6, as the database can't be downgraded",
+      "mac": "# Apple Silicon only, macOS 14 or later\n# 1. Download the launcher (DMG) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest-arm64.dmg\n# 2. Open the DMG and drag the app to \"Applications\"\n# 3. Start the launcher, click \"Install\" and follow the steps\n# 4. Create the local administrator account when you first open it",
+      "windows": "# Windows 10 or later\n# 1. Download the launcher (EXE) in your browser:\n# https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition.Setup.latest.exe\n# 2. Run the EXE – the launcher is installed and started\n# 3. Click \"Install\" in the launcher and follow the steps\n# 4. Create the local administrator account when you first open it\n# Warning: make a backup before upgrading from version 6, the database can't be downgraded",
       "category": "Image generation",
       "guide": "https://tokenstrom.com/tools/invoke/"
     },
@@ -2399,11 +2399,11 @@
     "colab": false,
     "en": {
       "tagline": "AI plugin for the painting app Krita: remove objects, extend images and upscale them.",
-      "description": "Select part of an image and let the AI fill, extend or replace it. You can also make edits with text instructions and upscale to 4K or 8K. You need Krita 6 and at least 10 GB of free disk space; the plugin sets up the local AI server for you. What makes it special: everything happens right inside a full-featured, free painting app with layers and selection tools.",
-      "hardware": "GPU with 6 GB VRAM or more recommended (Nvidia RTX 2060 and up, AMD, Intel Arc with 8 GB or more) · Mac with M1 or later · CPU works but is very slow",
+      "description": "Select an area of your image and let the AI fill, extend or replace it. You can also make changes with text instructions and upscale to 4K or 8K. You need Krita 6 and at least 10 GB of free disk space; the plugin sets up the local AI server for you. What makes it special: everything happens right inside a full-featured, free painting app with layers and selection tools.",
+      "hardware": "GPU with 6 GB VRAM or more recommended (Nvidia from RTX 2060, AMD, Intel Arc from 8 GB) · Mac from M1 · CPU works but is very slow",
       "linux": "# 1. Download Krita 6 as an AppImage (not Flatpak, where some packages can't be installed):\n# https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-x86_64.AppImage\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. In the docker, click \"Configure\", choose the local server (Local Managed Server) and install it",
       "mac": "# Runs locally on Apple Silicon only, macOS 14 or later\n# 1. Download and install Krita 6:\n# https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-signed.dmg\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. In the docker, click \"Configure\", choose the local server (Local Managed Server) and install it",
-      "windows": "# 1. Download Krita 6 directly and install it (not the Store or Steam version):\n# https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe\n# Note: The Krita team still considers version 6 more experimental than 5.3.5\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. In the docker, click \"Configure\", choose the local server (Local Managed Server) and install it",
+      "windows": "# 1. Download and install Krita 6 directly (not the Store or Steam version):\n# https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe\n# Note: The Krita team still considers version 6 more experimental than 5.3.5\n# 2. Download the plugin ZIP (don't unpack it):\n# https://github.com/Acly/krita-ai-diffusion/releases/latest\n# 3. In Krita: Tools > Scripts > Import Python Plugin from File... and select the ZIP\n# 4. Enable the plugin, restart Krita and create or open a document\n# 5. Turn on Settings > Dockers > AI Image Generation\n# 6. In the docker, click \"Configure\", choose the local server (Local Managed Server) and install it",
       "category": "Image editing",
       "guide": "https://tokenstrom.com/tools/krita-ai-diffusion/"
     },
@@ -2481,6 +2481,73 @@
       "windows": "# Installation per WinGet\nwinget install --id mayocream.koharu\n# Alternative: -setup.exe oder .msi von der Release-Seite\n# Beim ersten Start offen lassen, bis die Modelle geladen sind",
       "category": "Bilder bearbeiten",
       "guide": "https://tokenstrom.de/werkzeugkasten/koharu/"
+    }
+  },
+  {
+    "id": "goose",
+    "name": "goose",
+    "category": "code",
+    "level": "beginner",
+    "license": "Apache-2.0",
+    "links": {
+      "website": "https://goose-docs.ai",
+      "github": "aaif-goose/goose"
+    },
+    "added": "2027-01-01",
+    "colab": false,
+    "en": {
+      "tagline": "Free AI agent for desktop and terminal that writes, runs and tests code – with local models, too.",
+      "description": "goose handles coding and everyday tasks on its own: it writes and edits files, runs commands and tests the result. In the desktop app, choose “Use a Local Model” on first launch and the model runs right on your computer, with no API key or account. Alternatively, connect one of more than 85 providers; charges may apply.",
+      "hardware": "Any PC will do with a cloud provider · local models: lots of RAM or a GPU, depending on model size",
+      "linux": "# Install the terminal version\ncurl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash\n\n# Set up provider and model\ngoose configure\n\n# Desktop app (offers “Use a Local Model”): download the .deb or .rpm from the installation page, then\n# Debian/Ubuntu (adjust the filename):\n# sudo dpkg -i (filename).deb\n# Fedora/RHEL (adjust the filename):\n# sudo dnf install (filename).rpm",
+      "mac": "# Install the desktop app via Homebrew\nbrew install --cask block-goose\n\n# Then open goose and choose “Use a Local Model”\n\n# Optional: install and set up the terminal version\nbrew install block-goose-cli\ngoose configure",
+      "windows": "# Desktop app: download Goose-win32-x64-setup.exe from the installation page and run it,\n# then choose “Use a Local Model”\n\n# Optional: install the terminal version in PowerShell\nInvoke-WebRequest -Uri \"https://raw.githubusercontent.com/aaif-goose/goose/main/download_cli.ps1\" -OutFile \"download_cli.ps1\"\n.\\download_cli.ps1\n\n# Set up provider and model\ngoose configure",
+      "category": "Coding",
+      "guide": "https://tokenstrom.com/tools/goose/"
+    },
+    "de": {
+      "tagline": "Freier KI-Agent für Desktop und Terminal, der Code schreibt, ausführt und testet – auch mit lokalen Modellen.",
+      "description": "goose erledigt Programmier- und Alltagsaufgaben selbstständig: Er schreibt und ändert Dateien, führt Befehle aus und testet das Ergebnis. In der Desktop-App wählst du beim ersten Start „Use a Local Model“ – dann läuft das Modell direkt auf deinem Rechner, ohne API-Schlüssel und Konto. Alternativ verbindest du einen von über 85 Anbietern; dort können Kosten anfallen.",
+      "hardware": "Mit Cloud-Anbieter reicht jeder PC · lokale Modelle: je nach Modellgröße viel RAM oder eine GPU",
+      "linux": "# Terminal-Version installieren\ncurl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash\n\n# Anbieter und Modell einrichten\ngoose configure\n\n# Desktop-App (bietet „Use a Local Model“): .deb oder .rpm von der Installationsseite laden, dann\n# Debian/Ubuntu (Dateiname anpassen):\n# sudo dpkg -i (filename).deb\n# Fedora/RHEL (Dateiname anpassen):\n# sudo dnf install (filename).rpm",
+      "mac": "# Desktop-App über Homebrew installieren\nbrew install --cask block-goose\n\n# Danach goose öffnen und „Use a Local Model“ wählen\n\n# Optional: Terminal-Version installieren und einrichten\nbrew install block-goose-cli\ngoose configure",
+      "windows": "# Desktop-App: Goose-win32-x64-setup.exe von der Installationsseite laden und starten,\n# danach „Use a Local Model“ wählen\n\n# Optional: Terminal-Version in PowerShell installieren\nInvoke-WebRequest -Uri \"https://raw.githubusercontent.com/aaif-goose/goose/main/download_cli.ps1\" -OutFile \"download_cli.ps1\"\n.\\download_cli.ps1\n\n# Anbieter und Modell einrichten\ngoose configure",
+      "category": "Coding",
+      "guide": "https://tokenstrom.de/werkzeugkasten/goose/"
+    }
+  },
+  {
+    "id": "voxcpm",
+    "name": "VoxCPM2",
+    "category": "tts",
+    "level": "intermediate",
+    "license": "Apache-2.0",
+    "links": {
+      "website": "https://voxcpm.readthedocs.io",
+      "github": "OpenBMB/VoxCPM",
+      "huggingface": "openbmb/VoxCPM2"
+    },
+    "added": "2027-01-01",
+    "colab": false,
+    "en": {
+      "tagline": "Clone voices or invent new ones from a description – in 30 languages, including English and German, with a browser interface.",
+      "description": "VoxCPM2 reads text aloud in a natural voice at 48 kHz quality. Simply describe the voice you want in words, or clone one from a short recording – only with the person's consent, please. You need Python 3.10 to 3.12 and Git. The interface runs locally in your browser, and the model, several GB in size, is downloaded on first launch.",
+      "hardware": "NVIDIA GPU with approx. 8 GB VRAM recommended · Apple Silicon possible · CPU works but is slow",
+      "linux": "# Download the project\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Install (Python 3.10 to 3.12)\npip install -e .\n\n# Start the interface, then open http://localhost:8808 in your browser\npython app.py --port 8808",
+      "mac": "# Download the project\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Install (Python 3.10 to 3.12)\npip install -e .\n\n# Start the interface, then open http://localhost:8808 in your browser\npython app.py --port 8808\n\n# If you get errors on Apple Silicon, run it on the CPU instead:\n# python app.py --device cpu",
+      "windows": "# First install FFmpeg and add it to your PATH (required according to the official FAQ)\n\n# Download the project\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Install (Python 3.10 to 3.12)\npip install -e .\n\n# Start the interface, then open http://localhost:8808 in your browser\npython app.py --port 8808\n\n# For Triton errors, see the official FAQ:\n# https://voxcpm.readthedocs.io/en/latest/faq.html",
+      "category": "Text to speech",
+      "guide": "https://tokenstrom.com/tools/voxcpm/"
+    },
+    "de": {
+      "tagline": "Stimmen klonen oder per Beschreibung erfinden – in 30 Sprachen, auch Deutsch, mit Oberfläche im Browser.",
+      "description": "VoxCPM2 liest Texte mit natürlicher Stimme in 48-kHz-Qualität vor. Du beschreibst die gewünschte Stimme einfach in Worten oder klonst eine aus einer kurzen Aufnahme – bitte nur mit Einverständnis der Person. Du brauchst Python 3.10 bis 3.12 und Git; die Oberfläche läuft lokal im Browser, das Modell mit mehreren GB kommt beim ersten Start dazu.",
+      "hardware": "NVIDIA-GPU mit ca. 8 GB VRAM empfohlen · Apple Silicon möglich · CPU geht, ist aber langsam",
+      "linux": "# Projekt herunterladen\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Installieren (Python 3.10 bis 3.12)\npip install -e .\n\n# Oberfläche starten, dann http://localhost:8808 im Browser öffnen\npython app.py --port 8808",
+      "mac": "# Projekt herunterladen\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Installieren (Python 3.10 bis 3.12)\npip install -e .\n\n# Oberfläche starten, dann http://localhost:8808 im Browser öffnen\npython app.py --port 8808\n\n# Bei Fehlern auf Apple Silicon stattdessen auf der CPU starten:\n# python app.py --device cpu",
+      "windows": "# Vorher FFmpeg installieren und zum PATH hinzufügen (laut offizieller FAQ nötig)\n\n# Projekt herunterladen\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Installieren (Python 3.10 bis 3.12)\npip install -e .\n\n# Oberfläche starten, dann http://localhost:8808 im Browser öffnen\npython app.py --port 8808\n\n# Bei Triton-Fehlern hilft die offizielle FAQ:\n# https://voxcpm.readthedocs.io/en/latest/faq.html",
+      "category": "Text zu Sprache",
+      "guide": "https://tokenstrom.de/werkzeugkasten/voxcpm/"
     }
   }
 ]

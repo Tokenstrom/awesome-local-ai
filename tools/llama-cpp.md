@@ -1,11 +1,11 @@
 # llama.cpp
 
-**The engine behind Ollama and LM Studio, ready to use directly, with a built-in browser chat UI.**
+**The engine behind Ollama and LM Studio – ready to use directly, with a built-in chat interface in your browser.**
 
-llama.cpp runs language models in GGUF format on your own computer, on CPUs as well as Nvidia, AMD and Apple GPUs. With a single command, it downloads a model from Hugging Face and starts a server with its own web chat UI and an OpenAI-compatible API. You often get new models and features sooner than in the apps built on top of it, and you get more control over the settings.
+llama.cpp runs language models in GGUF format on your own computer, on CPUs as well as Nvidia, AMD and Apple graphics. A single command downloads a model from Hugging Face and starts a server with its own web chat interface and an OpenAI-compatible API. You often get new models and features sooner than in programs built on top of it, and you have more control over the settings.
 
 - **Level:** Some experience
-- **Hardware:** A CPU is enough for small models · large ones need a GPU or Apple Silicon with plenty of memory
+- **Hardware:** CPU is enough for small models · GPU or Apple Silicon with plenty of memory for large ones
 - **License:** MIT
 - **Links:** [Website](https://llama.app) · [GitHub](https://github.com/ggml-org/llama.cpp)
 
@@ -22,7 +22,7 @@ brew install llama.cpp
 # Download a small test model and chat right in the terminal
 llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF
 
-# Or start a server with a web chat UI (the address is shown in the terminal, usually http://localhost:8080)
+# Or start a server with a web chat interface (the address is shown in the terminal, usually http://localhost:8080)
 llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF
 ```
 
@@ -37,7 +37,7 @@ brew install llama.cpp
 # Download a small test model and chat right in the terminal
 llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF
 
-# Or start a server with a web chat UI (the address is shown in the terminal, usually http://localhost:8080)
+# Or start a server with a web chat interface (the address is shown in the terminal, usually http://localhost:8080)
 llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF
 ```
 
@@ -52,7 +52,7 @@ winget install llama.cpp
 # Download a small test model and chat right in the terminal
 llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF
 
-# Or start a server with a web chat UI (the address is shown in the terminal, usually http://localhost:8080)
+# Or start a server with a web chat interface (the address is shown in the terminal, usually http://localhost:8080)
 llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF
 ```
 

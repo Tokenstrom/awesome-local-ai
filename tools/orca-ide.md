@@ -1,11 +1,11 @@
 # Orca
 
-**A desktop app that runs multiple AI coding agents in parallel, each in its own workspace.**
+**Desktop app that runs multiple AI coding agents in parallel – each in its own workspace.**
 
-With Orca, you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep track of them in one interface. Each agent gets its own Git worktree so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run on your own accounts. To keep it free, use something like OpenCode with a local model. There's also a companion app for iOS and Android.
+Orca lets you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep an eye on them all in one interface. Each agent gets its own Git worktree, so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run through your own accounts – one way to keep things free is OpenCode with a local model. There's also a companion app for iOS and Android.
 
 - **Level:** Some experience
-- **Hardware:** A CPU is enough (the agents and their models do the heavy lifting)
+- **Hardware:** CPU is enough (the agents and their models do the heavy lifting)
 - **License:** MIT
 - **Links:** [Website](https://orca.dev) · [GitHub](https://github.com/stablyai/orca)
 
@@ -16,7 +16,7 @@ With Orca, you launch several coding agents at once, such as OpenCode, Continue,
 ```bash
 # Download the AppImage from the official release
 wget https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage
-# make it executable and launch it
+# Make it executable and launch it
 chmod +x orca-linux.AppImage
 ./orca-linux.AppImage
 
@@ -29,10 +29,10 @@ yay -S stably-orca-bin
 ```bash
 # Install via Homebrew
 brew install --cask stablyai/orca/orca
-# update later
+# Update later
 brew upgrade --cask stablyai/orca/orca
 
-# or download the DMG: Apple Silicon
+# Or download the DMG: Apple Silicon
 # https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg
 # Intel Mac
 # https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg

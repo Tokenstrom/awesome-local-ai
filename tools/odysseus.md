@@ -1,11 +1,11 @@
 # Odysseus
 
-**A self-hosted AI workspace with chat, agents, research, documents, email and notes.**
+**Self-hosted AI workspace with chat, agents, research, documents, email and notes.**
 
-Odysseus is PewDiePie's open-source alternative to paying for ChatGPT. You chat with local models or bring your own API keys, let agents run multi-step web research, and compare models blind, side by side. It also comes with a document editor, an email inbox that summarizes your mail, and notes, tasks and a calendar. The "Cookbook" recommends models that fit your hardware and downloads them for you. All your data stays on your machine.
+Odysseus is PewDiePie's open-source alternative to ChatGPT subscriptions. You chat with local models or through your own API keys, let agents carry out multi-step web research, and compare models blind, side by side. There's also a document editor, an email inbox with summaries, plus notes, tasks and a calendar. The “Cookbook” recommends models that suit your hardware and downloads them for you. All your data stays on your machine.
 
 - **Level:** Some experience
-- **Hardware:** A CPU is enough for small models · a GPU (NVIDIA/AMD) is much faster
+- **Hardware:** CPU is enough for small models · GPU (NVIDIA/AMD) is much faster
 - **License:** AGPL-3.0-or-later
 - **Links:** [GitHub](https://github.com/odysseus-dev/odysseus)
 
@@ -21,7 +21,7 @@ cp .env.example .env       # optional
 docker compose up -d --build
 # Get the admin password from the logs:
 docker compose logs odysseus
-# Then open your browser (the address is in the README and the setup guide)
+# Then open your browser (the address is in the README or the setup guide)
 
 # Option 2: native (requires Python 3.11+, plus tmux for the Cookbook)
 git clone https://github.com/odysseus-dev/odysseus.git
@@ -42,7 +42,7 @@ git clone https://github.com/odysseus-dev/odysseus.git
 cd odysseus
 ./start-macos.sh
 # Then open in your browser: http://127.0.0.1:7860
-# Note: Docker on a Mac can't use the Metal GPU, so the native setup is the better choice
+# Note: Docker on a Mac can't use the Metal GPU, so running natively is the better choice
 ```
 
 ### Windows
