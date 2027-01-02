@@ -1,11 +1,11 @@
 # Orca
 
-**Desktop app that runs multiple AI coding agents in parallel – each in its own workspace.**
+**Desktop app that lets multiple AI coding agents work in parallel – each in its own workspace.**
 
-Orca lets you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep an eye on them all in one interface. Each agent gets its own Git worktree, so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run through your own accounts – one way to keep things free is OpenCode with a local model. There's also a companion app for iOS and Android.
+With Orca, you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep an eye on them in a single interface. Each agent gets its own Git worktree so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run through your own accounts – one way to do it for free is OpenCode with a local model. There's also a companion app for iOS and Android.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough (the agents and their models do the heavy lifting)
+- **Hardware:** CPU is enough (the agents or their models do the heavy lifting)
 - **License:** MIT
 - **Links:** [Website](https://orca.dev) · [GitHub](https://github.com/stablyai/orca)
 

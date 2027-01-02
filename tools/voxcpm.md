@@ -1,8 +1,8 @@
 # VoxCPM2
 
-**Clone voices or invent new ones from a description – in 30 languages, including English and German, with a browser interface.**
+**Clone voices or invent them from a description – in 30 languages, including German, with a browser interface.**
 
-VoxCPM2 reads text aloud in a natural voice at 48 kHz quality. Simply describe the voice you want in words, or clone one from a short recording – only with the person's consent, please. You need Python 3.10 to 3.12 and Git. The interface runs locally in your browser, and the model, several GB in size, is downloaded on first launch.
+VoxCPM2 reads text aloud in a natural voice at 48 kHz quality. Simply describe the voice you want in words, or clone one from a short recording – but please only with the person's consent. You need Python 3.10 to 3.12 and Git; the interface runs locally in your browser, and the model, which is several GB in size, is downloaded on first launch.
 
 - **Level:** Some experience
 - **Hardware:** NVIDIA GPU with approx. 8 GB VRAM recommended · Apple Silicon possible · CPU works but is slow

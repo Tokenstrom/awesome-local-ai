@@ -1,8 +1,8 @@
 # FreeVideo
 
-**Generates AI video clips with MiniMax H3 on your own computer, starting at just 8 GB of VRAM.**
+**Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM.**
 
-FreeVideo is a launcher for the MiniMax H3 video model, running in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple Silicon Macs. Videos measure around 768 pixels on the short edge.
+FreeVideo is a launcher for the MiniMax H3 video model, which runs here in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple Silicon Macs. The videos measure about 768 pixels on the short side.
 
 - **Level:** Beginner
 - **Hardware:** NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB)
@@ -36,7 +36,7 @@ git clone https://github.com/FlashML-org/FreeVideo.git
 #    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg
 # 2. Drag FreeVideo.app into the "Applications" folder
 # 3. Open it and click "Install & launch"
-# The app isn't notarized yet, so macOS blocks it the first time you launch it.
+# The app isn't notarized yet, so macOS blocks it on first launch.
 # See docs/Mac.md in the repository for how to allow it.
 ```
 

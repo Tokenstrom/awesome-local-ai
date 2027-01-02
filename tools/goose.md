@@ -1,8 +1,8 @@
 # goose
 
-**Free AI agent for desktop and terminal that writes, runs and tests code – with local models, too.**
+**Free AI agent for desktop and terminal that writes, runs and tests code – with local models too.**
 
-goose handles coding and everyday tasks on its own: it writes and edits files, runs commands and tests the result. In the desktop app, choose “Use a Local Model” on first launch and the model runs right on your computer, with no API key or account. Alternatively, connect one of more than 85 providers; charges may apply.
+goose handles programming and everyday tasks on its own: it writes and edits files, runs commands and tests the result. In the desktop app, choose “Use a Local Model” on first launch, and the model runs directly on your computer with no API key or account. Alternatively, connect one of more than 85 providers; costs may apply there.
 
 - **Level:** Beginner
 - **Hardware:** Any PC will do with a cloud provider · local models: lots of RAM or a GPU, depending on model size

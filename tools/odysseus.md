@@ -2,10 +2,10 @@
 
 **Self-hosted AI workspace with chat, agents, research, documents, email and notes.**
 
-Odysseus is PewDiePie's open-source alternative to ChatGPT subscriptions. You chat with local models or through your own API keys, let agents carry out multi-step web research, and compare models blind, side by side. There's also a document editor, an email inbox with summaries, plus notes, tasks and a calendar. The “Cookbook” recommends models that suit your hardware and downloads them for you. All your data stays on your machine.
+Odysseus is PewDiePie's open-source alternative to ChatGPT subscriptions. You chat with local models or through your own API keys, have agents carry out multi-step web research and compare models blind, side by side. There's also a document editor, an email inbox with summaries, plus notes, tasks and a calendar. The “Cookbook” recommends models that suit your hardware and downloads them for you. All data stays on your machine.
 
 - **Level:** Some experience
-- **Hardware:** CPU is enough for small models · GPU (NVIDIA/AMD) is much faster
+- **Hardware:** CPU is enough for small models · GPU (NVIDIA/AMD) much faster
 - **License:** AGPL-3.0-or-later
 - **Links:** [GitHub](https://github.com/odysseus-dev/odysseus)
 
@@ -21,7 +21,7 @@ cp .env.example .env       # optional
 docker compose up -d --build
 # Get the admin password from the logs:
 docker compose logs odysseus
-# Then open your browser (the address is in the README or the setup guide)
+# Then open your browser (you'll find the address in the README or the setup guide)
 
 # Option 2: native (requires Python 3.11+, plus tmux for the Cookbook)
 git clone https://github.com/odysseus-dev/odysseus.git
@@ -51,9 +51,9 @@ cd odysseus
 # Requires Python 3.11+; Git for Windows recommended (for Cookbook downloads and the agent terminal)
 git clone https://github.com/odysseus-dev/odysseus.git
 cd odysseus
-# Launch script (safe to run as often as you like)
+# Launch script (you can run it as often as you like)
 powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1
-# Then open http://localhost:7000 and sign in with the generated admin password
+# Then open http://localhost:7000 and log in with the generated admin password
 ```
 
 Full guide with use cases, tips and common pitfalls: https://tokenstrom.com/tools/odysseus/

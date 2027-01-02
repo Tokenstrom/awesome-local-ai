@@ -2,13 +2,13 @@
 
 [English version](README.md)
 
-Eine kuratierte Liste von 78 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
+Eine kuratierte Liste von 79 KI-Tools, die auf deinem eigenen Rechner laufen, jeweils mit Installationsbefehlen für Linux, macOS und Windows zum Kopieren.
 
 Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar und läuft lokal; das meiste ist Open Source, die Lizenzspalte zeigt, was was ist. Zu jedem Tool gibt es eine Seite mit Kurzbeschreibung, Hardwarebedarf und den Befehlen zum Starten. Gepflegt wird die Liste von [Tokenstrom](https://tokenstrom.de). Dort hat jedes Tool zusätzlich eine längere Anleitung mit Anwendungen, Tipps und typischen Stolpersteinen.
 
 ## Inhalt
 
-- [Chat & Assistent](#chat--assistent) (32)
+- [Chat & Assistent](#chat--assistent) (33)
 - [Coding](#coding) (6)
 - [Bilder erzeugen](#bilder-erzeugen) (5)
 - [Bilder bearbeiten](#bilder-bearbeiten) (4)
@@ -19,7 +19,7 @@ Chat, Coding, Bilder, Video, Sprache und Musik. Alles hier ist kostenlos nutzbar
 - [Dokumente](#dokumente) (4)
 - [Ohne Installation ausprobieren](#ohne-installation-ausprobieren)
 
-**Neu dabei:** [goose](de/goose.md) (seit 2027-01-01), [VoxCPM2](de/voxcpm.md) (seit 2027-01-01), [Ultimate Music Studio (YuE2 Studio)](de/yue2-studio.md) (seit 2026-12-31), [Koharu](de/koharu.md) (seit 2026-12-31), [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25), [Krita AI Diffusion](de/krita-ai-diffusion.md) (seit 2026-12-25)
+**Neu dabei:** [llmfit](de/llmfit.md) (seit 2027-01-02), [goose](de/goose.md) (seit 2027-01-01), [VoxCPM2](de/voxcpm.md) (seit 2027-01-01), [Ultimate Music Studio (YuE2 Studio)](de/yue2-studio.md) (seit 2026-12-31), [Koharu](de/koharu.md) (seit 2026-12-31), [Invoke (InvokeAI)](de/invoke.md) (seit 2026-12-25)
 
 ## Chat & Assistent
 
@@ -59,6 +59,7 @@ Lokale Sprachmodelle – dein eigener ChatGPT, ohne dass Daten das Haus verlasse
 | [oMLX](de/omlx.md) | Lokaler KI-Server für Apple-Silicon-Macs mit Menüleisten-App, eingebautem Chat und Modell-Download | Einsteiger | Nur Mac mit Apple Silicon (M1–M5) und macOS 15 Sequoia oder neuer · 16 GB RAM oder mehr empfohlen | Apache-2.0 |
 | [Magnitude](de/magnitude.md) | Lokale KI-App, die große Sprachmodelle auf GPU, Arbeitsspeicher und SSD verteilt – auch ohne Profi-Hardware | Einsteiger | CPU reicht · Apple Silicon, NVIDIA, AMD oder Intel GPU deutlich schneller · schnelle NVMe-SSD hilft bei großen Modellen | Apache-2.0 |
 | [Hermes Agent](de/hermes-agent.md) | Persönlicher KI-Agent von Nous Research, der sich an dich erinnert und aus erledigten Aufgaben dazulernt. | Etwas Erfahrung | CPU reicht für den Agenten · für lokale Modelle mit Ollama GPU ab 8–12 GB VRAM oder Mac mit 16 GB+ empfohlen | MIT |
+| [llmfit](de/llmfit.md) | Zeigt dir, welche Sprachmodelle auf deinem Rechner wirklich flüssig laufen – bevor du sie herunterlädst. | Einsteiger | CPU reicht · erkennt NVIDIA-, AMD- und Intel-GPUs sowie Apple Silicon | MIT |
 
 ## Coding
 

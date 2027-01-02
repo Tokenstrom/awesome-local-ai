@@ -927,12 +927,12 @@
     "added": "2026-11-09",
     "colab": false,
     "en": {
-      "tagline": "Your own \"Deep Research\" AI: searches the web and your documents and writes reports with sources – locally.",
-      "description": "Local Deep Research breaks your question into sub-questions, searches the web (e.g. via SearXNG), academic sources and your own documents, and turns the results into a coherent report with citations. For the language model, it uses Ollama or another OpenAI-compatible service, so everything can run entirely on your machine. You control it through a web interface in your browser (http://localhost:5000). The easiest way to get started is Docker Compose.",
+      "tagline": "Your own “Deep Research” AI: searches the web and your documents and writes reports with sources – locally.",
+      "description": "Local Deep Research breaks your question into sub-questions, searches the web (e.g. via SearXNG), scientific sources and your own documents for answers, and turns the findings into a coherent report with citations. It uses Ollama or any other OpenAI-compatible service as its language model, so everything can run entirely on your machine. You control it through a web interface in your browser (http://localhost:5000). The easiest way to get started is with Docker Compose.",
       "hardware": "CPU is enough (slow) · GPU with 12–16 GB VRAM or more recommended for models like gpt-oss:20b",
-      "linux": "# Prerequisite: Docker with Docker Compose is installed\n# Download the Compose file and start everything (CPU only)\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && docker compose up -d\n\n# Alternatively, with an NVIDIA graphics card:\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && \\\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.gpu.override.yml && \\\ndocker compose -f docker-compose.yml -f docker-compose.gpu.override.yml up -d\n\n# Wait about 30 seconds, then open in your browser: http://localhost:5000",
-      "mac": "# Prerequisite: Docker Desktop is installed and running\n# Download the Compose file and start everything (CPU only)\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && docker compose up -d\n\n# Wait about 30 seconds, then open in your browser: http://localhost:5000",
-      "windows": "# Install via pip (Python must be installed)\n# Important: Ollama and SearXNG must also be running (see docs/install-pip.md in the repo)\npip install local-deep-research\npython -m local_deep_research.web.app\n\n# Then open in your browser: http://localhost:5000\n# Note: PDF export on Windows also requires Pango.\n# Alternatively, you can use Docker Desktop with the docker-compose.yml from the instructions.",
+      "linux": "# Prerequisite: Docker with Docker Compose is installed\n# Download the compose file and start everything (CPU only)\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && docker compose up -d\n\n# Alternatively, with an NVIDIA graphics card:\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && \\\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.gpu.override.yml && \\\ndocker compose -f docker-compose.yml -f docker-compose.gpu.override.yml up -d\n\n# Wait about 30 seconds, then open in your browser: http://localhost:5000",
+      "mac": "# Prerequisite: Docker Desktop is installed and running\n# Download the compose file and start everything (CPU only)\ncurl -O https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/docker-compose.yml && docker compose up -d\n\n# Wait about 30 seconds, then open in your browser: http://localhost:5000",
+      "windows": "# Installing via pip (Python must be installed)\n# Important: Ollama and SearXNG must also be running (see docs/install-pip.md in the repo)\npip install local-deep-research\npython -m local_deep_research.web.app\n\n# Then open in your browser: http://localhost:5000\n# Note: on Windows, PDF export also requires Pango.\n# Alternatively, you can use Docker Desktop with the docker-compose.yml from the instructions.",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/local-deep-research/"
     },
@@ -1449,11 +1449,11 @@
     "colab": false,
     "en": {
       "tagline": "Self-hosted AI workspace with chat, agents, research, documents, email and notes.",
-      "description": "Odysseus is PewDiePie's open-source alternative to ChatGPT subscriptions. You chat with local models or through your own API keys, let agents carry out multi-step web research, and compare models blind, side by side. There's also a document editor, an email inbox with summaries, plus notes, tasks and a calendar. The “Cookbook” recommends models that suit your hardware and downloads them for you. All your data stays on your machine.",
-      "hardware": "CPU is enough for small models · GPU (NVIDIA/AMD) is much faster",
-      "linux": "# Option 1: Docker (recommended)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\ncp .env.example .env       # optional\ndocker compose up -d --build\n# Get the admin password from the logs:\ndocker compose logs odysseus\n# Then open your browser (the address is in the README or the setup guide)\n\n# Option 2: native (requires Python 3.11+, plus tmux for the Cookbook)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython setup.py\npython -m uvicorn app:app --host 127.0.0.1 --port 7000\n# Then open in your browser: http://localhost:7000",
+      "description": "Odysseus is PewDiePie's open-source alternative to ChatGPT subscriptions. You chat with local models or through your own API keys, have agents carry out multi-step web research and compare models blind, side by side. There's also a document editor, an email inbox with summaries, plus notes, tasks and a calendar. The “Cookbook” recommends models that suit your hardware and downloads them for you. All data stays on your machine.",
+      "hardware": "CPU is enough for small models · GPU (NVIDIA/AMD) much faster",
+      "linux": "# Option 1: Docker (recommended)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\ncp .env.example .env       # optional\ndocker compose up -d --build\n# Get the admin password from the logs:\ndocker compose logs odysseus\n# Then open your browser (you'll find the address in the README or the setup guide)\n\n# Option 2: native (requires Python 3.11+, plus tmux for the Cookbook)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython setup.py\npython -m uvicorn app:app --host 127.0.0.1 --port 7000\n# Then open in your browser: http://localhost:7000",
       "mac": "# Quick route: the script installs the dependencies via Homebrew and starts everything\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\n./start-macos.sh\n# Then open in your browser: http://127.0.0.1:7860\n# Note: Docker on a Mac can't use the Metal GPU, so running natively is the better choice",
-      "windows": "# Requires Python 3.11+; Git for Windows recommended (for Cookbook downloads and the agent terminal)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\n# Launch script (safe to run as often as you like)\npowershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1\n# Then open http://localhost:7000 and sign in with the generated admin password",
+      "windows": "# Requires Python 3.11+; Git for Windows recommended (for Cookbook downloads and the agent terminal)\ngit clone https://github.com/odysseus-dev/odysseus.git\ncd odysseus\n# Launch script (you can run it as often as you like)\npowershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1\n# Then open http://localhost:7000 and log in with the generated admin password",
       "category": "Chat & Assistant",
       "guide": "https://tokenstrom.com/tools/odysseus/"
     },
@@ -1611,11 +1611,11 @@
     "added": "2026-11-23",
     "colab": false,
     "en": {
-      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, starting at just 8 GB of VRAM.",
-      "description": "FreeVideo is a launcher for the MiniMax H3 video model, running in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple Silicon Macs. Videos measure around 768 pixels on the short edge.",
+      "tagline": "Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM.",
+      "description": "FreeVideo is a launcher for the MiniMax H3 video model, which runs here in a fast 8-step version. The installer automatically sets up ComfyUI, the required extensions and the models, then opens an interface in your browser. On Windows, all it takes is a double-click on an .exe file. There's an AppImage for Linux and a preview version for Apple Silicon Macs. The videos measure about 768 pixels on the short side.",
       "hardware": "NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB)",
       "linux": "# Option 1: download the AppImage, make it executable and launch it\nwget https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Linux-x86_64.AppImage\nchmod +x FreeVideo-Linux-x86_64.AppImage\n./FreeVideo-Linux-x86_64.AppImage\n\n# Option 2: install in the terminal or on a server\ngit clone https://github.com/FlashML-org/FreeVideo.git && cd FreeVideo\n./setup.sh\n\n# Option 3: already have ComfyUI? Add it as a custom node\ncd ComfyUI/custom_nodes\ngit clone https://github.com/FlashML-org/FreeVideo.git",
-      "mac": "# Apple Silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it the first time you launch it.\n# See docs/Mac.md in the repository for how to allow it.",
+      "mac": "# Apple Silicon only, preview version:\n# 1. Download FreeVideo-Mac-arm64.dmg:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo-Mac-arm64.dmg\n# 2. Drag FreeVideo.app into the \"Applications\" folder\n# 3. Open it and click \"Install & launch\"\n# The app isn't notarized yet, so macOS blocks it on first launch.\n# See docs/Mac.md in the repository for how to allow it.",
       "windows": "# No terminal needed:\n# 1. Download FreeVideo.exe:\n#    https://github.com/FlashML-org/FreeVideo/releases/latest/download/FreeVideo.exe\n# 2. Launch it, then choose a ComfyUI folder or have it do a fresh install\n# 3. Click \"Install & launch\"",
       "category": "Video",
       "guide": "https://tokenstrom.com/tools/freevideo/"
@@ -2070,9 +2070,9 @@
     "added": "2026-12-05",
     "colab": false,
     "en": {
-      "tagline": "Desktop app that runs multiple AI coding agents in parallel – each in its own workspace.",
-      "description": "Orca lets you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep an eye on them all in one interface. Each agent gets its own Git worktree, so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run through your own accounts – one way to keep things free is OpenCode with a local model. There's also a companion app for iOS and Android.",
-      "hardware": "CPU is enough (the agents and their models do the heavy lifting)",
+      "tagline": "Desktop app that lets multiple AI coding agents work in parallel – each in its own workspace.",
+      "description": "With Orca, you launch several coding agents at once, such as OpenCode, Continue, Claude Code or Codex, and keep an eye on them in a single interface. Each agent gets its own Git worktree so they don't get in each other's way. Orca itself is free (MIT). The agents, however, run through your own accounts – one way to do it for free is OpenCode with a local model. There's also a companion app for iOS and Android.",
+      "hardware": "CPU is enough (the agents or their models do the heavy lifting)",
       "linux": "# Download the AppImage from the official release\nwget https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage\n# Make it executable and launch it\nchmod +x orca-linux.AppImage\n./orca-linux.AppImage\n\n# Alternative for Arch Linux (AUR)\nyay -S stably-orca-bin",
       "mac": "# Install via Homebrew\nbrew install --cask stablyai/orca/orca\n# Update later\nbrew upgrade --cask stablyai/orca/orca\n\n# Or download the DMG: Apple Silicon\n# https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg\n# Intel Mac\n# https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg",
       "windows": "# Download the installer and double-click to run it:\n# https://github.com/stablyai/orca/releases/latest/download/orca-windows-setup.exe",
@@ -2299,12 +2299,12 @@
     "added": "2026-12-18",
     "colab": false,
     "en": {
-      "tagline": "Full songs with vocals from a short description – local, and generated faster than they play.",
-      "description": "ACE Music V1 Flash turns a description and optional lyrics into complete songs, with vocals or purely instrumental, up to 10 minutes long. There's a desktop app for Windows, macOS and Linux, plus a web interface where you can listen to the song while it's still being generated. You need around 13 GB of disk space and a graphics card with at least 8 GB of memory. Runs on NVIDIA, AMD, Apple Silicon, Vulkan or, if need be, the CPU.",
-      "hardware": "GPU with at least 8 GB VRAM or Apple Silicon · CPU possible but slow · approx. 13 GB disk space",
-      "linux": "# One-liner from the official guide (Linux x86-64): installs the acemusic program, the Python environment and the right models\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Or use the desktop app: download ACE-Music-Linux-x86_64.AppImage from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (adjust the path to your model folder)\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
-      "mac": "# One-liner from the official guide (Apple Silicon only, uses MLX)\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Or use the desktop app: download ACE-Music-macOS-arm64.dmg from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (adjust the path to your model folder)\n# Note: the program is in ~/.local/bin – this must be in your PATH\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
-      "windows": "# One-liner from the official guide (PowerShell)\nirm https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.ps1 | iex\n\n# Or use the desktop app: download ACE-Music-Windows-x64-setup.exe from the release page and run it\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n# On first launch, the app guides you through hardware detection and the model download, then click \"Start\"\n\n# Set up in the terminal and start the service (adjust the path to your model folder)\nacemusic setup\nacemusic service start --models C:\\path\\to\\models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac",
+      "tagline": "Full songs with vocals from a short description – running locally and generated faster than they play.",
+      "description": "ACE Music V1 Flash turns a description and optional lyrics into complete songs, with vocals or purely instrumental, up to 10 minutes long. There's a desktop app for Windows, macOS and Linux, plus a web interface that lets you listen to the song while it's still being generated. You need around 13 GB of disk space and a graphics card with at least 8 GB of memory. It runs on NVIDIA, AMD, Apple Silicon, Vulkan or, if need be, on the CPU.",
+      "hardware": "GPU with 8 GB VRAM or more, or Apple Silicon · CPU possible but slow · approx. 13 GB disk space",
+      "linux": "# One-liner from the official guide (Linux x86-64): installs the acemusic program, the Python environment and the right models\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Or get the desktop app: download ACE-Music-Linux-x86_64.AppImage from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (change the path to your model folder)\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
+      "mac": "# One-liner from the official guide (Apple Silicon only, uses MLX)\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n\n# Or get the desktop app: download ACE-Music-macOS-arm64.dmg from the release page\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n\n# Set up in the terminal and start the service (change the path to your model folder)\n# Note: the program is installed in ~/.local/bin – this must be in your PATH\nacemusic setup\nacemusic service start --models /path/to/models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac\n\n# Stop the service again\nacemusic service stop",
+      "windows": "# One-liner from the official guide (PowerShell)\nirm https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.ps1 | iex\n\n# Or get the desktop app: download ACE-Music-Windows-x64-setup.exe from the release page and run it\n# https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest\n# On first launch, the app walks you through hardware detection and the model download, then click \"Start\"\n\n# Set up in the terminal and start the service (change the path to your model folder)\nacemusic setup\nacemusic service start --models C:\\path\\to\\models\n\n# Generate a song\nacemusic run \"Warm jazz piano\" -o piano.flac",
       "category": "Music",
       "guide": "https://tokenstrom.com/tools/ace-music-v1-flash/"
     },
@@ -2496,8 +2496,8 @@
     "added": "2027-01-01",
     "colab": false,
     "en": {
-      "tagline": "Free AI agent for desktop and terminal that writes, runs and tests code – with local models, too.",
-      "description": "goose handles coding and everyday tasks on its own: it writes and edits files, runs commands and tests the result. In the desktop app, choose “Use a Local Model” on first launch and the model runs right on your computer, with no API key or account. Alternatively, connect one of more than 85 providers; charges may apply.",
+      "tagline": "Free AI agent for desktop and terminal that writes, runs and tests code – with local models too.",
+      "description": "goose handles programming and everyday tasks on its own: it writes and edits files, runs commands and tests the result. In the desktop app, choose “Use a Local Model” on first launch, and the model runs directly on your computer with no API key or account. Alternatively, connect one of more than 85 providers; costs may apply there.",
       "hardware": "Any PC will do with a cloud provider · local models: lots of RAM or a GPU, depending on model size",
       "linux": "# Install the terminal version\ncurl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash\n\n# Set up provider and model\ngoose configure\n\n# Desktop app (offers “Use a Local Model”): download the .deb or .rpm from the installation page, then\n# Debian/Ubuntu (adjust the filename):\n# sudo dpkg -i (filename).deb\n# Fedora/RHEL (adjust the filename):\n# sudo dnf install (filename).rpm",
       "mac": "# Install the desktop app via Homebrew\nbrew install --cask block-goose\n\n# Then open goose and choose “Use a Local Model”\n\n# Optional: install and set up the terminal version\nbrew install block-goose-cli\ngoose configure",
@@ -2530,8 +2530,8 @@
     "added": "2027-01-01",
     "colab": false,
     "en": {
-      "tagline": "Clone voices or invent new ones from a description – in 30 languages, including English and German, with a browser interface.",
-      "description": "VoxCPM2 reads text aloud in a natural voice at 48 kHz quality. Simply describe the voice you want in words, or clone one from a short recording – only with the person's consent, please. You need Python 3.10 to 3.12 and Git. The interface runs locally in your browser, and the model, several GB in size, is downloaded on first launch.",
+      "tagline": "Clone voices or invent them from a description – in 30 languages, including German, with a browser interface.",
+      "description": "VoxCPM2 reads text aloud in a natural voice at 48 kHz quality. Simply describe the voice you want in words, or clone one from a short recording – but please only with the person's consent. You need Python 3.10 to 3.12 and Git; the interface runs locally in your browser, and the model, which is several GB in size, is downloaded on first launch.",
       "hardware": "NVIDIA GPU with approx. 8 GB VRAM recommended · Apple Silicon possible · CPU works but is slow",
       "linux": "# Download the project\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Install (Python 3.10 to 3.12)\npip install -e .\n\n# Start the interface, then open http://localhost:8808 in your browser\npython app.py --port 8808",
       "mac": "# Download the project\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Install (Python 3.10 to 3.12)\npip install -e .\n\n# Start the interface, then open http://localhost:8808 in your browser\npython app.py --port 8808\n\n# If you get errors on Apple Silicon, run it on the CPU instead:\n# python app.py --device cpu",
@@ -2548,6 +2548,38 @@
       "windows": "# Vorher FFmpeg installieren und zum PATH hinzufügen (laut offizieller FAQ nötig)\n\n# Projekt herunterladen\ngit clone https://github.com/OpenBMB/VoxCPM.git\ncd VoxCPM\n\n# Installieren (Python 3.10 bis 3.12)\npip install -e .\n\n# Oberfläche starten, dann http://localhost:8808 im Browser öffnen\npython app.py --port 8808\n\n# Bei Triton-Fehlern hilft die offizielle FAQ:\n# https://voxcpm.readthedocs.io/en/latest/faq.html",
       "category": "Text zu Sprache",
       "guide": "https://tokenstrom.de/werkzeugkasten/voxcpm/"
+    }
+  },
+  {
+    "id": "llmfit",
+    "name": "llmfit",
+    "category": "chat",
+    "level": "beginner",
+    "license": "MIT",
+    "links": {
+      "github": "AlexsJones/llmfit"
+    },
+    "added": "2027-01-02",
+    "colab": false,
+    "en": {
+      "tagline": "Shows you which language models will really run smoothly on your computer – before you download them.",
+      "description": "llmfit detects your processor, RAM, graphics card and VRAM, then rates language models by how well they fit, how fast they run and how good they are. All you need is a terminal; you navigate the list with your keyboard, and “llmfit serve” gives you a web interface too. It works with Ollama, llama.cpp, MLX, Docker Model Runner and LM Studio – that's where you do the chatting, because llmfit isn't a chat program itself.",
+      "hardware": "CPU is enough · detects NVIDIA, AMD and Intel GPUs as well as Apple Silicon",
+      "linux": "# Install llmfit (without sudo, to ~/.local/bin)\ncurl -fsSL https://llmfit.axjns.dev/install.sh | sh -s -- --local\n\n# Start: shows your hardware and a ranked list of all models\n# (/ = filter, h = help)\nllmfit\n\n# Or just print the recommendations\nllmfit recommend",
+      "mac": "# Install llmfit with Homebrew\nbrew install AlexsJones/llmfit/llmfit\n\n# Start: shows your hardware and a ranked list of all models\n# (/ = filter, h = help)\nllmfit\n\n# Or just print the recommendations\nllmfit recommend",
+      "windows": "# Install llmfit with WinGet\nwinget install --exact --id AlexsJones.llmfit\n\n# Start (preferably in a new terminal window)\n# (/ = filter, h = help)\nllmfit\n\n# Or just print the recommendations\nllmfit recommend",
+      "category": "Chat & Assistant",
+      "guide": "https://tokenstrom.com/tools/llmfit/"
+    },
+    "de": {
+      "tagline": "Zeigt dir, welche Sprachmodelle auf deinem Rechner wirklich flüssig laufen – bevor du sie herunterlädst.",
+      "description": "llmfit erkennt Prozessor, Arbeitsspeicher, Grafikkarte und VRAM und bewertet Sprachmodelle danach, wie gut sie passen, wie schnell sie laufen und wie gut sie sind. Du brauchst nur ein Terminal; die Liste bedienst du per Tastatur, mit „llmfit serve“ gibt es auch eine Weboberfläche. Es arbeitet mit Ollama, llama.cpp, MLX, Docker Model Runner und LM Studio zusammen – chatten kannst du dann dort, denn llmfit ist selbst kein Chatprogramm.",
+      "hardware": "CPU reicht · erkennt NVIDIA-, AMD- und Intel-GPUs sowie Apple Silicon",
+      "linux": "# llmfit installieren (ohne sudo, nach ~/.local/bin)\ncurl -fsSL https://llmfit.axjns.dev/install.sh | sh -s -- --local\n\n# Starten: zeigt deine Hardware und alle Modelle als Rangliste\n# (/ = filtern, h = Hilfe)\nllmfit\n\n# Oder nur die Empfehlungen ausgeben\nllmfit recommend",
+      "mac": "# llmfit mit Homebrew installieren\nbrew install AlexsJones/llmfit/llmfit\n\n# Starten: zeigt deine Hardware und alle Modelle als Rangliste\n# (/ = filtern, h = Hilfe)\nllmfit\n\n# Oder nur die Empfehlungen ausgeben\nllmfit recommend",
+      "windows": "# llmfit mit WinGet installieren\nwinget install --exact --id AlexsJones.llmfit\n\n# Starten (am besten in einem neuen Terminalfenster)\n# (/ = filtern, h = Hilfe)\nllmfit\n\n# Oder nur die Empfehlungen ausgeben\nllmfit recommend",
+      "category": "Chat & Assistent",
+      "guide": "https://tokenstrom.de/werkzeugkasten/llmfit/"
     }
   }
 ]

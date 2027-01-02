@@ -2,13 +2,13 @@
 
 [Deutsche Fassung](README.de.md)
 
-A curated list of 78 AI tools you can run on your own computer, each with install commands for Linux, macOS and Windows that you can copy and paste.
+A curated list of 79 AI tools you can run on your own computer, each with install commands for Linux, macOS and Windows that you can copy and paste.
 
 Chat, coding, images, video, speech and music. Everything here is free to use and runs locally; most of it is open source, and the license column tells you which is which. Each tool has a page with a short description, hardware needs and the commands to get it running. The list is maintained by [Tokenstrom](https://tokenstrom.com), where every tool also has a longer guide with use cases, tips and common pitfalls.
 
 ## Contents
 
-- [Chat & Assistant](#chat--assistant) (32)
+- [Chat & Assistant](#chat--assistant) (33)
 - [Coding](#coding) (6)
 - [Image generation](#image-generation) (5)
 - [Image editing](#image-editing) (4)
@@ -19,7 +19,7 @@ Chat, coding, images, video, speech and music. Everything here is free to use an
 - [Documents](#documents) (4)
 - [Try without installing](#try-without-installing)
 
-**Recently added:** [goose](tools/goose.md) (added 2027-01-01), [VoxCPM2](tools/voxcpm.md) (added 2027-01-01), [Ultimate Music Studio (YuE2 Studio)](tools/yue2-studio.md) (added 2026-12-31), [Koharu](tools/koharu.md) (added 2026-12-31), [Invoke (InvokeAI)](tools/invoke.md) (added 2026-12-25), [Krita AI Diffusion](tools/krita-ai-diffusion.md) (added 2026-12-25)
+**Recently added:** [llmfit](tools/llmfit.md) (added 2027-01-02), [goose](tools/goose.md) (added 2027-01-01), [VoxCPM2](tools/voxcpm.md) (added 2027-01-01), [Ultimate Music Studio (YuE2 Studio)](tools/yue2-studio.md) (added 2026-12-31), [Koharu](tools/koharu.md) (added 2026-12-31), [Invoke (InvokeAI)](tools/invoke.md) (added 2026-12-25)
 
 ## Chat & Assistant
 
@@ -36,7 +36,7 @@ Local language models – your own ChatGPT, with no data leaving your machine.
 | [Unsloth Studio](tools/unsloth-studio.md) | A local interface that lets you not only run language models but also fine-tune them on your own data | Some experience | CPU is enough for chatting (GGUF mode) · training needs a GPU (NVIDIA, AMD or Intel) | AGPL-3.0 (Studio interface), Apache 2.0 (Unsloth core) |
 | [LM Studio](tools/lm-studio.md) | A desktop app for local language models: find a model, download it and start chatting offline right away, no terminal required. | Beginner | 16 GB RAM recommended · Windows x64 with AVX2 or ARM, GPU with 4 GB+ VRAM recommended · Mac: Apple Silicon only (M1 or newer), macOS 14 or later · Linux x64/ARM64 as an AppImage | Proprietary, but free to use (LM Studio terms of use) |
 | [OpenClaw](tools/openclaw.md) | A personal AI agent on your own computer that you control from a chat app and that gets tasks done for you | Some experience | CPU is enough with a cloud model (your own API key) · GPU recommended for local models via Ollama | MIT |
-| [Local Deep Research](tools/local-deep-research.md) | Your own "Deep Research" AI: searches the web and your documents and writes reports with sources – locally. | Some experience | CPU is enough (slow) · GPU with 12–16 GB VRAM or more recommended for models like gpt-oss:20b | MIT |
+| [Local Deep Research](tools/local-deep-research.md) | Your own “Deep Research” AI: searches the web and your documents and writes reports with sources – locally. | Some experience | CPU is enough (slow) · GPU with 12–16 GB VRAM or more recommended for models like gpt-oss:20b | MIT |
 | [TextGen (formerly text-generation-webui)](tools/textgen.md) | A desktop app for local language models: unzip, double-click, chat – no installation, no cloud. | Beginner | CPU is enough for small models · GPU (NVIDIA/AMD/Vulkan) or Apple Silicon much faster | AGPL-3.0 |
 | [Nod](tools/nod-n8n.md) | An AI agent with its own computer: it gets things done for you on real websites and asks first. | Some experience | An ordinary PC is enough with a cloud model · local agent: approx. 2 GB download, virtualization (KVM/WSL 2) · local LLM needs a powerful GPU | Apache-2.0 |
 | [llama.cpp](tools/llama-cpp.md) | The engine behind Ollama and LM Studio – ready to use directly, with a built-in chat interface in your browser. | Some experience | CPU is enough for small models · GPU or Apple Silicon with plenty of memory for large ones | MIT |
@@ -45,7 +45,7 @@ Local language models – your own ChatGPT, with no data leaving your machine.
 | [LLM Hub](tools/llm-hub.md) | One app for local AI chat, images, video and music – on phone and PC, completely offline | Beginner | Recent smartphone or PC with 16 GB RAM · Mac only with Apple silicon and macOS 26 | PolyForm Noncommercial 1.0.0 (source available, free for personal use, commercial use only with permission) |
 | [Locally Uncensored](tools/locally-uncensored.md) | One desktop app for everything: chat, images, video and a coding agent powered by local AI, no terminal required | Beginner | Chat: CPU with 8 GB RAM is enough for 3B models · Images/video from 6–8 GB VRAM · Mac: Apple Silicon only (beta) | AGPL-3.0 |
 | [Project Maya](tools/project-maya.md) | Runs huge open language models like GLM-5.3-Flash on a single gaming graphics card – with chat in your browser. | Advanced | NVIDIA RTX 20 or newer (or some AMD cards with ROCm 7) · at least 32 GB RAM, ideally 88 GB+ of RAM and VRAM combined · fast NVMe SSD with 75–470 GB free | MIT (models have their own licenses) |
-| [Odysseus](tools/odysseus.md) | Self-hosted AI workspace with chat, agents, research, documents, email and notes. | Some experience | CPU is enough for small models · GPU (NVIDIA/AMD) is much faster | AGPL-3.0-or-later |
+| [Odysseus](tools/odysseus.md) | Self-hosted AI workspace with chat, agents, research, documents, email and notes. | Some experience | CPU is enough for small models · GPU (NVIDIA/AMD) much faster | AGPL-3.0-or-later |
 | [Atomic Chat](tools/atomic-chat.md) | Desktop app for local language models with built-in model search, an image and audio studio, and one-click agent launch | Beginner | CPU is enough for small models · 8 GB RAM for 3B, 16 GB for 7B, 32 GB for 13B · GPU (Vulkan/Metal) speeds things up | Apache-2.0 |
 | [LM Studio Bionic](tools/lm-studio-bionic.md) | An AI agent as a desktop app: local models work with your folders, PDFs, spreadsheets and presentations | Beginner | Runs on your own computer · 16 GB RAM or a GPU with 8 GB VRAM (video memory) for usable models; more memory = bigger models | Proprietary, free with local models (cloud models optional and paid) |
 | [InferSSD / WiCi Infer](tools/inferssd.md) | Streams the experts of giant MoE models from your SSD, so 800B models can run on ordinary PCs. | Some experience | Small models from about 8 GB RAM · Large MoE models need a fast NVMe SSD with 250–500 GB of free space and a GPU with 16 GB+ VRAM or a Mac with plenty of unified memory | Apache-2.0 |
@@ -59,6 +59,7 @@ Local language models – your own ChatGPT, with no data leaving your machine.
 | [oMLX](tools/omlx.md) | Local AI server for Apple Silicon Macs with a menu bar app, built-in chat and model downloads | Beginner | Apple Silicon Macs only (M1–M5) with macOS 15 Sequoia or later · 16 GB RAM or more recommended | Apache-2.0 |
 | [Magnitude](tools/magnitude.md) | Local AI app that spreads large language models across GPU, RAM and SSD – no professional hardware required | Beginner | CPU is enough · Apple Silicon, NVIDIA, AMD or Intel GPU much faster · fast NVMe SSD helps with large models | Apache-2.0 |
 | [Hermes Agent](tools/hermes-agent.md) | Personal AI agent from Nous Research that remembers you and learns from the tasks it completes. | Some experience | CPU is enough for the agent · for local models with Ollama, a GPU with at least 8–12 GB VRAM or a Mac with 16 GB+ is recommended | MIT |
+| [llmfit](tools/llmfit.md) | Shows you which language models will really run smoothly on your computer – before you download them. | Beginner | CPU is enough · detects NVIDIA, AMD and Intel GPUs as well as Apple Silicon | MIT |
 
 ## Coding
 
@@ -70,8 +71,8 @@ AI assistants that code with you – in the terminal or in your editor.
 | [OpenCode](tools/opencode.md) | The most popular open coding agent: plans, writes and tests code right inside your project. | Some experience | qwen3-coder:30b needs about 20 GB of (V)RAM · Cloud models work on any computer | MIT |
 | [Continue](tools/continue.md) | AI autocomplete and chat right inside VS Code – with local models. | Beginner | Autocomplete: qwen2.5-coder:1.5b runs almost anywhere | Apache-2.0 |
 | [T3 Code](tools/t3-code.md) | One interface for all your coding agents: run Claude Code, Codex, OpenCode and more from a single window. | Some experience | CPU is enough · the connected agent does the heavy lifting | MIT |
-| [Orca](tools/orca-ide.md) | Desktop app that runs multiple AI coding agents in parallel – each in its own workspace. | Some experience | CPU is enough (the agents and their models do the heavy lifting) | MIT |
-| [goose](tools/goose.md) | Free AI agent for desktop and terminal that writes, runs and tests code – with local models, too. | Beginner | Any PC will do with a cloud provider · local models: lots of RAM or a GPU, depending on model size | Apache-2.0 |
+| [Orca](tools/orca-ide.md) | Desktop app that lets multiple AI coding agents work in parallel – each in its own workspace. | Some experience | CPU is enough (the agents or their models do the heavy lifting) | MIT |
+| [goose](tools/goose.md) | Free AI agent for desktop and terminal that writes, runs and tests code – with local models too. | Beginner | Any PC will do with a cloud provider · local models: lots of RAM or a GPU, depending on model size | Apache-2.0 |
 
 ## Image generation
 
@@ -107,7 +108,7 @@ Generate short video clips from text or a still image.
 | [Phosphene](tools/phosphene.md) | Mac app for AI videos with sound, images, voices and songs – runs completely offline once the models are downloaded. | Beginner | Macs with Apple silicon only (M1 or later) · 16 GB RAM or more, 32 GB+ for everything · approx. 40 GB of free storage | MIT (app); models have their own licenses |
 | [MoneyPrinterTurbo](tools/moneyprinterturbo.md) | Enter a topic and get a finished short video with script, voice, subtitles and music. | Some experience | CPU is enough (at least 4 cores, 4 GB RAM) · no GPU needed | MIT |
 | [AutoClip](tools/autoclip.md) | Turns long podcasts, interviews and talks into finished short clips with subtitles, straight from a link. | Beginner | CPU is enough · GPU speeds up transcription and local models | MIT |
-| [FreeVideo](tools/freevideo.md) | Generates AI video clips with MiniMax H3 on your own computer, starting at just 8 GB of VRAM. | Beginner | NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB) | Apache 2.0 (code) · MiniMax H3 Community License (model, with usage restrictions) |
+| [FreeVideo](tools/freevideo.md) | Generates AI video clips with MiniMax H3 on your own computer, with as little as 8 GB of VRAM. | Beginner | NVIDIA GPU with 8 GB VRAM or more + 16 GB RAM · Mac with Apple Silicon (preview version, tested with 24 GB) | Apache 2.0 (code) · MiniMax H3 Community License (model, with usage restrictions) |
 | [HyperFrames](tools/hyperframes.md) | HeyGen's open-source video toolkit: your AI agent builds clips in HTML, and you render them locally as MP4. | Advanced | A CPU is enough · requires Node.js 22.19+ and FFmpeg | Apache-2.0 |
 
 ## Text to speech
@@ -121,7 +122,7 @@ Natural-sounding voices that read text aloud, including in German.
 | [Voicebox](tools/voicebox.md) | A local AI voice studio: clone voices, have text read aloud and dictate, all without the cloud | Some experience | CPU is enough (e.g. with Kokoro) · GPU or Apple Silicon is much faster | MIT |
 | [VoiceStudio](tools/voicestudio.md) | A local ElevenLabs alternative: clone voices, create audiobooks and dub videos, all on your own machine | Beginner | CPU is enough (slower) · NVIDIA GPU or Apple Silicon (M-series chip) much faster | AGPL-3.0 (app), models under their own licenses |
 | [Yovoice](tools/yovoice.md) | Offline voice studio: read text aloud, clone voices and even generate songs – no cloud, no per-character fees | Beginner | CPU is enough (Linux uses CPU by default, Vulkan GPU optional) · Mac with Apple Silicon via Metal · NVIDIA GPU on Windows much faster · Song model approx. 10 GB | Apache-2.0 (some models have their own license) |
-| [VoxCPM2](tools/voxcpm.md) | Clone voices or invent new ones from a description – in 30 languages, including English and German, with a browser interface. | Some experience | NVIDIA GPU with approx. 8 GB VRAM recommended · Apple Silicon possible · CPU works but is slow | Apache-2.0 |
+| [VoxCPM2](tools/voxcpm.md) | Clone voices or invent them from a description – in 30 languages, including German, with a browser interface. | Some experience | NVIDIA GPU with approx. 8 GB VRAM recommended · Apple Silicon possible · CPU works but is slow | Apache-2.0 |
 
 ## Speech to text
 
@@ -148,7 +149,7 @@ Full songs with vocals from a short description.
 | Tool | What it does | Level | Hardware | License |
 |---|---|---|---|---|
 | [ACE-Step 1.5](tools/ace-step.md) | Generate complete songs with vocals from a text prompt. | Some experience | NVIDIA GPU recommended, XL models need 12 GB VRAM or more | MIT |
-| [ACE Music V1 Flash](tools/ace-music-v1-flash.md) | Full songs with vocals from a short description – local, and generated faster than they play. | Some experience | GPU with at least 8 GB VRAM or Apple Silicon · CPU possible but slow · approx. 13 GB disk space | Apache-2.0 (code) · Model weights: ACE Music v1 Flash Community License |
+| [ACE Music V1 Flash](tools/ace-music-v1-flash.md) | Full songs with vocals from a short description – running locally and generated faster than they play. | Some experience | GPU with 8 GB VRAM or more, or Apple Silicon · CPU possible but slow · approx. 13 GB disk space | Apache-2.0 (code) · Model weights: ACE Music v1 Flash Community License |
 | [Ultimate Music Studio (YuE2 Studio)](tools/yue2-studio.md) | A music studio for your own PC: full songs with vocals from a style and lyrics, complete with an editable score. | Beginner | GPU with 6 GB VRAM or more recommended (NVIDIA fastest, AMD/Intel experimental) · CPU very slow · 4–10 GB of storage per model set | App: MIT · YuE2 models: CC BY-NC 4.0 with additional permission for individual creators |
 
 ## Documents
